@@ -80,12 +80,35 @@ def build_plan():
                          "scenes": scenes, "end": end, "track": tr, "ms": ms, "mirror": n % 3 == 0})
     return plan
 
+# 30.11: сирі відео — склейки кількох сцен; шматок не має захоплювати сусідню сцену (спалахи <1 с).
+_CUTS = {}
+def shot_bounds(v):
+    if v not in _CUTS:
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-i", R + v + ".mp4", "-vf", "select='gt(scene,0.3)',showinfo", "-f", "null", "-"],
+                           capture_output=True, text=True).stderr
+        import re as _re
+        c = [float(x) for x in _re.findall(r"pts_time:([0-9.]+)", r)]
+        d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", R + v + ".mp4"],
+                                 capture_output=True, text=True).stdout)
+        _CUTS[v] = [0.0] + c + [d]
+    return _CUTS[v]
+
+def snap(v, s, e):
+    """Обрізати шматок до однієї сцени: беремо сцену, де лежить більша частина [s,e]."""
+    b = shot_bounds(v); best = None
+    for a, z in zip(b, b[1:]):
+        ov = min(e, z) - max(s, a)
+        if best is None or ov > best[0]: best = (ov, a, z)
+    _, a, z = best
+    return max(s, a + 0.05), min(e, z - 0.05)
+
 def render(p):
     out = f"{O}r{p['n']:02d}_{p['date'][5:]}_{p['hour']:02d}.mp4"
     clips = []; t = 0
     for i, (v, s, e) in enumerate(p["scenes"]):
+        s, e = snap(v, s, e)
         clips.append({"src": R + v + ".mp4", "start": s, "end": e, **({"mirror": True} if p["mirror"] and i == 1 else {})}); t += e - s
-    v, s, e = p["end"]; clips.append({"src": R + v + ".mp4", "start": s, "end": e}); t += e - s
+    v, s, e = p["end"]; s, e = snap(v, s, e); clips.append({"src": R + v + ".mp4", "start": s, "end": e}); t += e - s
     proj = {"out": out, "clips": clips, "audio": "music", "music": M + p["track"], "music_start": p["ms"],
             "texts": [{"text": p["hook"], "start": 0, "end": 99, "pos": "top"},
                       {"text": CTA.replace(" 👇", ""), "start": max(3.5, t - 4), "end": 99, "pos": "bottom"}]}
