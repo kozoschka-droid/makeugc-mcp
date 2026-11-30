@@ -1,0 +1,649 @@
+{
+ "brand": "flame",
+ "metricool_brand_id": "7726937",
+ "timezone": "America/Chicago",
+ "period": "2027-01-02..2027-01-08",
+ "media_commit": "b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2",
+ "status": "awaiting_approval",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "pinterest",
+  "tiktok",
+  "youtube"
+ ],
+ "pinterest_board_id": "905927349984171958",
+ "posts": [
+  {
+   "date": "2027-01-02",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f01_01-02_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f01_01-02_10.mp4",
+   "hook": "Just water. Watch what happens next 💧👀",
+   "text": "Just water. Watch what happens next 💧👀\n7 flame colors and a remote 🎛\nLink in bio 🔗\n#diffuser #aromatherapy #fireplace #cozyvibes #bedroomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f02_01-02_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f02_01-02_14.mp4",
+   "hook": "Peeling the film off my new fireplace 🥹",
+   "text": "Peeling the film off my new fireplace 🥹\nCool mist, no smoke, no ash 💨\nLink in bio 🔗\n#humidifier #cozynight #fireplacevibes #homedecor #satisfying",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f03_01-02_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f03_01-02_19.mp4",
+   "hook": "Is this water or fire? 🤔",
+   "text": "Is this water or fire? 🤔\nFits on a nightstand, desk or shelf 🌙\nLink in bio 🔗\n#diffuser #essentialoils #cozyhome #winter #relax",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f04_01-03_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f04_01-03_10.mp4",
+   "hook": "A few drops and my room feels like a cabin 🥹",
+   "text": "A few drops and my room feels like a cabin 🥹\nAdd a few drops of oil for a cozy scent 🌿\nLink in bio 🔗\n#fireplacediffuser #humidifier #cozyhome #winterdecor #roomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f05_01-03_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f05_01-03_14.mp4",
+   "hook": "I poured water in… and this happened 😳",
+   "text": "I poured water in… and this happened 😳\nFill with water, press on, done 💧\nLink in bio 🔗\n#diffuser #aromatherapy #fireplace #cozyvibes #bedroomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f06_01-03_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f06_01-03_19.mp4",
+   "hook": "Nobody believes this is just water 😳",
+   "text": "Nobody believes this is just water 😳\nIt's just mist and light, no real fire 🔥\nLink in bio 🔗\n#humidifier #cozynight #fireplacevibes #homedecor #satisfying",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f07_01-04_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f07_01-04_10.mp4",
+   "hook": "First time turning it on, I'm nervous 😅",
+   "text": "First time turning it on, I'm nervous 😅\n7 flame colors and a remote 🎛\nLink in bio 🔗\n#diffuser #essentialoils #cozyhome #winter #relax",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f08_01-04_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f08_01-04_14.mp4",
+   "hook": "The last step is my favourite 🔥",
+   "text": "The last step is my favourite 🔥\nCool mist, no smoke, no ash 💨\nLink in bio 🔗\n#fireplacediffuser #humidifier #cozyhome #winterdecor #roomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f09_01-04_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f09_01-04_19.mp4",
+   "hook": "It all starts with a glass of water 💧",
+   "text": "It all starts with a glass of water 💧\nFits on a nightstand, desk or shelf 🌙\nLink in bio 🔗\n#diffuser #aromatherapy #fireplace #cozyvibes #bedroomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f10_01-05_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f10_01-05_10.mp4",
+   "hook": "Watch the water turn into flames 🔥",
+   "text": "Watch the water turn into flames 🔥\nAdd a few drops of oil for a cozy scent 🌿\nLink in bio 🔗\n#humidifier #cozynight #fireplacevibes #homedecor #satisfying",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f11_01-05_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f11_01-05_14.mp4",
+   "hook": "Guess what happens after the drops 👀",
+   "text": "Guess what happens after the drops 👀\nFill with water, press on, done 💧\nLink in bio 🔗\n#diffuser #essentialoils #cozyhome #winter #relax",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f12_01-05_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f12_01-05_19.mp4",
+   "hook": "Unboxing the thing everyone asks about 👀",
+   "text": "Unboxing the thing everyone asks about 👀\nIt's just mist and light, no real fire 🔥\nLink in bio 🔗\n#fireplacediffuser #humidifier #cozyhome #winterdecor #roomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f13_01-06_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f13_01-06_10.mp4",
+   "hook": "Pour, press, relax 🥹",
+   "text": "Pour, press, relax 🥹\n7 flame colors and a remote 🎛\nLink in bio 🔗\n#diffuser #aromatherapy #fireplace #cozyvibes #bedroomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f14_01-06_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f14_01-06_14.mp4",
+   "hook": "No wood, no matches, no smoke 💧",
+   "text": "No wood, no matches, no smoke 💧\nCool mist, no smoke, no ash 💨\nLink in bio 🔗\n#humidifier #cozynight #fireplacevibes #homedecor #satisfying",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f15_01-06_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f15_01-06_19.mp4",
+   "hook": "My 10 pm ritual starts like this 🌙",
+   "text": "My 10 pm ritual starts like this 🌙\nFits on a nightstand, desk or shelf 🌙\nLink in bio 🔗\n#diffuser #essentialoils #cozyhome #winter #relax",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f16_01-07_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f16_01-07_10.mp4",
+   "hook": "Wait for it… 👀🔥",
+   "text": "Wait for it… 👀🔥\nAdd a few drops of oil for a cozy scent 🌿\nLink in bio 🔗\n#fireplacediffuser #humidifier #cozyhome #winterdecor #roomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f17_01-07_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f17_01-07_14.mp4",
+   "hook": "New fireplace, who dis 🥹",
+   "text": "New fireplace, who dis 🥹\nFill with water, press on, done 💧\nLink in bio 🔗\n#diffuser #aromatherapy #fireplace #cozyvibes #bedroomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f18_01-07_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f18_01-07_19.mp4",
+   "hook": "You won't guess what this is 👀",
+   "text": "You won't guess what this is 👀\nIt's just mist and light, no real fire 🔥\nLink in bio 🔗\n#humidifier #cozynight #fireplacevibes #homedecor #satisfying",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f19_01-08_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f19_01-08_10.mp4",
+   "hook": "Add your favourite oil and… 🥹",
+   "text": "Add your favourite oil and… 🥹\n7 flame colors and a remote 🎛\nLink in bio 🔗\n#diffuser #essentialoils #cozyhome #winter #relax",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f20_01-08_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f20_01-08_14.mp4",
+   "hook": "Water in, cabin vibes out 🪵🥹",
+   "text": "Water in, cabin vibes out 🪵🥹\nCool mist, no smoke, no ash 💨\nLink in bio 🔗\n#fireplacediffuser #humidifier #cozyhome #winterdecor #roomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/reels_jan/f21_01-08_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/reels_jan/f21_01-08_19.mp4",
+   "hook": "Don't scroll before the flame 🔥",
+   "text": "Don't scroll before the flame 🔥\nFits on a nightstand, desk or shelf 🌙\nLink in bio 🔗\n#diffuser #aromatherapy #fireplace #cozyvibes #bedroomdecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-02_0900_pov.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-02_0900_pov.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-02_1300_faq.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-02_1300_faq.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-03_0900_split.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-03_0900_split.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-03_1300_poll.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-03_1300_poll.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-04_0900_list.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-04_0900_list.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-04_1300_shop.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-04_1300_shop.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-05_0900_serif.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-05_0900_serif.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-05_1300_chat.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-05_1300_chat.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-06_0900_typewriter.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-06_0900_typewriter.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-06_1300_quote.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-06_1300_quote.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-07_0900_captions.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-07_0900_captions.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-07_1300_polaroid.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-07_1300_polaroid.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-08_0900_cinema.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-08_0900_cinema.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/flame/stories_jan/p_01-08_1300_letters.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/p_01-08_1300_letters.jpg",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/flame/stories_jan/v_01-02_1900_list.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/v_01-02_1900_list.mp4",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/flame/stories_jan/v_01-03_1900_reveal.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/v_01-03_1900_reveal.mp4",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/flame/stories_jan/v_01-04_1900_split.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/v_01-04_1900_split.mp4",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/flame/stories_jan/v_01-05_1900_cinema.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/v_01-05_1900_cinema.mp4",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/flame/stories_jan/v_01-06_1900_typewriter.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/v_01-06_1900_typewriter.mp4",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/flame/stories_jan/v_01-07_1900_chat.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/v_01-07_1900_chat.mp4",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/flame/stories_jan/v_01-08_1900_serif.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/b0c5bb7ebf57c960c0abd0c2b4daecc8c421efd2/media/flame/stories_jan/v_01-08_1900_serif.mp4",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  }
+ ]
+}
