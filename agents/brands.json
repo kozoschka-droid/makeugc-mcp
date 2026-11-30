@@ -1,0 +1,51 @@
+{
+  "_note": "Картка товарів для всіх агентів. Агенти працюють ЛИШЕ з товарами status=active. Час у Metricool — America/Chicago.",
+  "panel_url": "https://claude.ai/artifact/SLqYYEa6sQep2ZQKYnzSQQ",
+  "handoff_doc": "1x2c0sC83qODvUPeGmdcUaL1B02aDbAUHz61292buPgo",
+  "store": "https://luvinor.store",
+  "brands": [
+    {
+      "id": "steam", "name": "Steam Cleaner", "status": "active", "season": "all-year",
+      "metricool_brand_id": "7798482", "timezone": "America/Chicago",
+      "networks": ["facebook", "instagram", "threads", "pinterest", "tiktok", "youtube"],
+      "pinterest_board_id": "272890127360447057",
+      "product_url": "https://luvinor.store/products/handheld-steam-cleaner",
+      "cta": "Comment \"STEAM\" for the link 👇", "cta_keyword": "STEAM",
+      "raw_videos": "assets/steam/raw", "music": "assets/music",
+      "scripts": {"reels": "projects/steam_dec/gen_reels.py", "reels_jan": "projects/steam_jan/gen_reels_jan.py",
+                  "photo_stories": "projects/steam_dec/gen_stories_v2.py", "video_stories": "projects/steam_dec/gen_vstories_v2.py"},
+      "slots": {"reels": ["10:00", "14:00", "19:00"], "stories": ["09:00", "13:00", "19:00"]},
+      "scheduled_until": "2027-01-01",
+      "style_rules": [
+        "Перший кадр рілса — бруд крупним планом (STRONG у gen_reels.py); хук відповідає першому кадру.",
+        "Кожен шматок — лише одна сцена сирого відео (snap у gen_reels.py), без спалахів < 1 с.",
+        "Історії — стиль «стікери» (gen_highlights.py), 3 на день IG+FB.",
+        "Без цін у текстах. Факти: лише вода, без хімії, ручний, насадки."
+      ],
+      "competitors_ig": ["thecarsden88", "huntingdirty", "rfcleaning2025", "katelynn.young"],
+      "ig_link_ban_until": "2026-12-04"
+    },
+    {
+      "id": "flame", "name": "Flame Fireplace Diffuser", "status": "active", "season": "winter (Nov–Feb)",
+      "metricool_brand_id": "7726937", "timezone": "America/Chicago",
+      "networks": ["facebook", "instagram", "pinterest", "tiktok", "youtube"],
+      "pinterest_board_id": "905927349984171958",
+      "product_url": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine",
+      "cta": "Link in bio", "cta_keyword": null,
+      "raw_videos": "assets/flame/raw", "music": "assets/music",
+      "scripts": {"reels": "projects/flame_dec/gen_reels_v3.py", "stories": "projects/flame_dec/gen_stories.py"},
+      "slots": {"reels": ["10:00", "14:00", "19:00"], "stories": ["09:00", "13:00", "19:00"]},
+      "scheduled_until": "2027-01-01",
+      "style_rules": [
+        "Аналітика 23–29.11: перший кадр — ДІЯ крупним планом (наливають воду/олію, знімають плівку, камін ще не горить) + хук-цікавість. Не починати з загального плану кімнати з ялинкою.",
+        "Без олій у кадрі як головного героя не показувати брендів; ціна в тексті не обов'язкова."
+      ],
+      "competitors_ig": []
+    },
+    {"id": "cozy", "name": "Cozy Fireplace Diffuser (Камін 2)", "status": "paused", "metricool_brand_id": "8247119",
+     "note": "Останній у черзі: потрібні нові акаунти."},
+    {"id": "santa", "name": "Bubble Blowing Santa", "status": "paused", "metricool_brand_id": "7741888", "season": "Christmas (до ~10.12)"},
+    {"id": "christmaslight", "name": "Christmas Wall Lights", "status": "paused", "metricool_brand_id": "7581386", "season": "Christmas (до ~10.12)"},
+    {"id": "galaxy", "name": "Galaxy Projector", "status": "paused", "metricool_brand_id": "7681513"}
+  ]
+}
