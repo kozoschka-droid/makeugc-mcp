@@ -46,6 +46,11 @@
      "note": "Останній у черзі: потрібні нові акаунти."},
     {"id": "santa", "name": "Bubble Blowing Santa", "status": "paused", "metricool_brand_id": "7741888", "season": "Christmas (до ~10.12)"},
     {"id": "christmaslight", "name": "Christmas Wall Lights", "status": "paused", "metricool_brand_id": "7581386", "season": "Christmas (до ~10.12)"},
-    {"id": "galaxy", "name": "Galaxy Projector", "status": "paused", "metricool_brand_id": "7681513"}
+    {"id": "galaxy", "name": "Galaxy Projector", "status": "paused", "metricool_brand_id": "7681513"},
+    {"id": "curtain", "name": "Smart RGB Curtain Lights", "status": "draft", "metricool_brand_id": null,
+     "shopify_product_id": "gid://shopify/Product/11392766378326", "product_url": "https://luvinor.store/products/smart-rgb-curtain-lights",
+     "season": "all-year (bedroom decor) + Christmas", "cta": "Comment \"GLOW\" for the link 👇", "cta_keyword": "GLOW",
+     "brief": "agents/launch/curtain/brief.md", "raw_videos": "Google Drive Luvinor/curtain/raw",
+     "note": "Стратег 30.11: DRAFT у Shopify, 0 фото і немає опису — додати перед запуском. Потрібні акаунти + Metricool-бренд."}
   ]
 }
