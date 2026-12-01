@@ -57,7 +57,8 @@
     "katelynn.young"
    ],
    "ig_link_ban_until": "2026-12-04",
-   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Steam Cleaner (пароочищувач) (id 19j0UmM5-eSsrjqPmTSXREcIEP24drvUQ) — сирі відео в підпапці Video"
+   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Steam Cleaner (пароочищувач) (id 19j0UmM5-eSsrjqPmTSXREcIEP24drvUQ) — сирі відео в підпапці Video",
+   "owner_approved": true
   },
   {
    "id": "flame",
@@ -101,7 +102,8 @@
     "Без олій у кадрі як головного героя не показувати брендів; ціна в тексті не обов'язкова."
    ],
    "competitors_ig": [],
-   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Aromatherapy Flame Machine (камін) (id 1UCSap0seBLAc20MDeGvsnWqAz5WMS6VO) — сирі відео в підпапці Video"
+   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Aromatherapy Flame Machine (камін) (id 1UCSap0seBLAc20MDeGvsnWqAz5WMS6VO) — сирі відео в підпапці Video",
+   "owner_approved": true
   },
   {
    "id": "cozy",
@@ -121,7 +123,8 @@
      "19:00"
     ]
    },
-   "timezone": "America/Chicago"
+   "timezone": "America/Chicago",
+   "owner_approved": false
   },
   {
    "id": "santa",
@@ -148,7 +151,8 @@
     ]
    },
    "timezone": "America/Chicago",
-   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Bubble Blowing Santa (Санта з бульбашками) (id 1PG2TWv2KFMwHPqmBT1yBqGXzhC_LzxRC) — сирі відео в підпапці Video"
+   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Bubble Blowing Santa (Санта з бульбашками) (id 1PG2TWv2KFMwHPqmBT1yBqGXzhC_LzxRC) — сирі відео в підпапці Video",
+   "owner_approved": false
   },
   {
    "id": "christmaslight",
@@ -176,7 +180,8 @@
     ]
    },
    "timezone": "America/Chicago",
-   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Magic Trail Wall Light (стіна) (id 1nEpdbJnM6EWM7Fp0ur9ZiragRLT09yPK) — сирі відео в підпапці Video"
+   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Magic Trail Wall Light (стіна) (id 1nEpdbJnM6EWM7Fp0ur9ZiragRLT09yPK) — сирі відео в підпапці Video",
+   "owner_approved": false
   },
   {
    "id": "galaxy",
@@ -203,7 +208,8 @@
     ]
    },
    "timezone": "America/Chicago",
-   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Sky Projector Lamp (галактичний проєктор) (id 18ajzIM092R8AT4W-O6PvdJol4fEmh-q_) — сирі відео в підпапці Video"
+   "drive_folder": "Google Drive: Luvinor/Відео по товарах/Sky Projector Lamp (галактичний проєктор) (id 18ajzIM092R8AT4W-O6PvdJol4fEmh-q_) — сирі відео в підпапці Video",
+   "owner_approved": false
   },
   {
    "id": "curtain",
@@ -231,5 +237,6 @@
   "valentine_start": "2026-12-25: того ж дня стартують у соцмережах товари до Валентина. Вони мають бути ГОТОВІ в Shopify (фото, опис) — власниця готує сама; агенти лише запускають соцмережі.",
   "valentine_prep": "Стратег до 15.12 знаходить у Shopify товари до Валентина і пише сценарії (сценарист); власниця генерує відео до ~20.12 у Drive Luvinor/<товар>/raw; Монтажер монтує, Планувальник ставить з 25.12."
  },
- "drive_rule": "Сирі відео кожного товару: Google Drive Luvinor/Відео по товарах/<товар>/Video. Музика: Luvinor/Музика (можна використовувати). Якщо папка порожня — бери з репозиторію (raw_videos) або з минулих постів бренду в Metricool; не вигадуй."
+ "drive_rule": "Сирі відео кожного товару: Google Drive Luvinor/Відео по товарах/<товар>/Video. Музика: Luvinor/Музика (можна використовувати). Якщо папка порожня — бери з репозиторію (raw_videos) або з минулих постів бренду в Metricool; не вигадуй.",
+ "approval_rule": "Власниця затверджує монтаж ЛИШЕ перший раз для бренду (owner_approved=false). Після її ✅ — owner_approved=true, і далі щотижневий монтаж перевіряє і затверджує Директор (approvedBy=\"dyrektor\"). Власницю питають лише про нові товари або якщо Директор бачить серйозну проблему."
 }
