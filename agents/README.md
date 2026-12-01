@@ -11,6 +11,7 @@
 3. Панель: https://claude.ai/artifact/SLqYYEa6sQep2ZQKYnzSQQ — колекція `agents`, документ = твій id.
    На початку: `status: "working"`, `lastRun`; в кінці: `status` done/waiting/error, `report` (коротко),
    за потреби `samples` [{label,url}] (відео завантажуй як asset панелі) і `question`.
+   Власниці напряму не пиши — Директор збирає всі питання в один список «Твої справи».
    Пиши через ArtifactData (знайди ToolSearch "ArtifactData"); якщо недоступно — лише HANDOFF.
 4. HANDOFF (Google Doc `1x2c0sC83qODvUPeGmdcUaL1B02aDbAUHz61292buPgo`): допиши 1–3 рядки в кінець.
 5. Медіа для Metricool: файл закомічений і запушений, URL
@@ -25,6 +26,7 @@
 ## Ролі
 | id | файл | коли |
 |---|---|---|
+| dyrektor | dyrektor.md | щодня 18:07 — головний: контролює всіх, веде список справ власниці (документ панелі `dyrektor`) |
 | menedzher | menedzher.md | щодня |
 | analityk | analityk.md | неділя |
 | montazher | montazher.md | неділя після аналітика |
