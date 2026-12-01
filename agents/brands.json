@@ -1,56 +1,223 @@
 {
-  "_note": "Картка товарів для всіх агентів. Агенти працюють ЛИШЕ з товарами status=active. Час у Metricool — America/Chicago.",
-  "panel_url": "https://claude.ai/artifact/SLqYYEa6sQep2ZQKYnzSQQ",
-  "handoff_doc": "1x2c0sC83qODvUPeGmdcUaL1B02aDbAUHz61292buPgo",
-  "store": "https://luvinor.store",
-  "brands": [
-    {
-      "id": "steam", "name": "Steam Cleaner", "status": "active", "season": "all-year",
-      "metricool_brand_id": "7798482", "timezone": "America/Chicago",
-      "networks": ["facebook", "instagram", "threads", "pinterest", "tiktok", "youtube"],
-      "pinterest_board_id": "272890127360447057",
-      "product_url": "https://luvinor.store/products/handheld-steam-cleaner",
-      "cta": "Comment \"STEAM\" for the link 👇", "cta_keyword": "STEAM",
-      "raw_videos": "assets/steam/raw", "music": "assets/music",
-      "scripts": {"reels": "projects/steam_dec/gen_reels.py", "reels_jan": "projects/steam_jan/gen_reels_jan.py",
-                  "photo_stories": "projects/steam_dec/gen_stories_v2.py", "video_stories": "projects/steam_dec/gen_vstories_v2.py"},
-      "slots": {"reels": ["10:00", "14:00", "19:00"], "stories": ["09:00", "13:00", "19:00"]},
-      "scheduled_until": "2027-01-01",
-      "style_rules": [
-        "Перший кадр рілса — бруд крупним планом (STRONG у gen_reels.py); хук відповідає першому кадру.",
-        "Кожен шматок — лише одна сцена сирого відео (snap у gen_reels.py), без спалахів < 1 с.",
-        "Історії — стиль «стікери» (gen_highlights.py), 3 на день IG+FB.",
-        "Без цін у текстах. Факти: лише вода, без хімії, ручний, насадки."
-      ],
-      "competitors_ig": ["thecarsden88", "huntingdirty", "rfcleaning2025", "katelynn.young"],
-      "ig_link_ban_until": "2026-12-04"
-    },
-    {
-      "id": "flame", "name": "Flame Fireplace Diffuser", "status": "active", "season": "winter (Nov–Feb)",
-      "metricool_brand_id": "7726937", "timezone": "America/Chicago",
-      "networks": ["facebook", "instagram", "pinterest", "tiktok", "youtube"],
-      "pinterest_board_id": "905927349984171958",
-      "product_url": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine",
-      "cta": "Link in bio", "cta_keyword": null,
-      "raw_videos": "assets/flame/raw", "music": "assets/music",
-      "scripts": {"reels": "projects/flame_dec/gen_reels_v3.py", "stories": "projects/flame_dec/gen_stories.py"},
-      "slots": {"reels": ["10:00", "14:00", "19:00"], "stories": ["09:00", "13:00", "19:00"]},
-      "scheduled_until": "2027-01-01",
-      "style_rules": [
-        "Аналітика 23–29.11: перший кадр — ДІЯ крупним планом (наливають воду/олію, знімають плівку, камін ще не горить) + хук-цікавість. Не починати з загального плану кімнати з ялинкою.",
-        "Без олій у кадрі як головного героя не показувати брендів; ціна в тексті не обов'язкова."
-      ],
-      "competitors_ig": []
-    },
-    {"id": "cozy", "name": "Cozy Fireplace Diffuser (Камін 2)", "status": "paused", "metricool_brand_id": "8247119",
-     "note": "Останній у черзі: потрібні нові акаунти."},
-    {"id": "santa", "name": "Bubble Blowing Santa", "status": "paused", "metricool_brand_id": "7741888", "season": "Christmas (до ~10.12)"},
-    {"id": "christmaslight", "name": "Christmas Wall Lights", "status": "paused", "metricool_brand_id": "7581386", "season": "Christmas (до ~10.12)"},
-    {"id": "galaxy", "name": "Galaxy Projector", "status": "paused", "metricool_brand_id": "7681513"},
-    {"id": "curtain", "name": "Smart RGB Curtain Lights", "status": "draft", "metricool_brand_id": null,
-     "shopify_product_id": "gid://shopify/Product/11392766378326", "product_url": "https://luvinor.store/products/smart-rgb-curtain-lights",
-     "season": "all-year (bedroom decor) + Christmas", "cta": "Comment \"GLOW\" for the link 👇", "cta_keyword": "GLOW",
-     "brief": "agents/launch/curtain/brief.md", "raw_videos": "Google Drive Luvinor/curtain/raw",
-     "note": "Стратег 30.11: DRAFT у Shopify, 0 фото і немає опису — додати перед запуском. Потрібні акаунти + Metricool-бренд."}
-  ]
+ "_note": "Картка товарів для всіх агентів. Власниця 01.12: ВСІ бренди ведуться (по 3 рілси на всіх мережах + 3 історії IG+FB щодня). Різдвяні — до 24.12, з 25.12 — Валентин. Час у Metricool — America/Chicago.",
+ "panel_url": "https://claude.ai/artifact/SLqYYEa6sQep2ZQKYnzSQQ",
+ "handoff_doc": "1x2c0sC83qODvUPeGmdcUaL1B02aDbAUHz61292buPgo",
+ "store": "https://luvinor.store",
+ "brands": [
+  {
+   "id": "steam",
+   "name": "Steam Cleaner",
+   "status": "active",
+   "season": "all-year",
+   "metricool_brand_id": "7798482",
+   "timezone": "America/Chicago",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "pinterest_board_id": "272890127360447057",
+   "product_url": "https://luvinor.store/products/handheld-steam-cleaner",
+   "cta": "Comment \"STEAM\" for the link 👇",
+   "cta_keyword": "STEAM",
+   "raw_videos": "assets/steam/raw",
+   "music": "assets/music",
+   "scripts": {
+    "reels": "projects/steam_dec/gen_reels.py",
+    "reels_jan": "projects/steam_jan/gen_reels_jan.py",
+    "photo_stories": "projects/steam_dec/gen_stories_v2.py",
+    "video_stories": "projects/steam_dec/gen_vstories_v2.py"
+   },
+   "slots": {
+    "reels": [
+     "10:00",
+     "14:00",
+     "19:00"
+    ],
+    "stories": [
+     "09:00",
+     "13:00",
+     "19:00"
+    ]
+   },
+   "scheduled_until": "2027-01-01",
+   "style_rules": [
+    "Перший кадр рілса — бруд крупним планом (STRONG у gen_reels.py); хук відповідає першому кадру.",
+    "Кожен шматок — лише одна сцена сирого відео (snap у gen_reels.py), без спалахів < 1 с.",
+    "Історії — стиль «стікери» (gen_highlights.py), 3 на день IG+FB.",
+    "Без цін у текстах. Факти: лише вода, без хімії, ручний, насадки."
+   ],
+   "competitors_ig": [
+    "thecarsden88",
+    "huntingdirty",
+    "rfcleaning2025",
+    "katelynn.young"
+   ],
+   "ig_link_ban_until": "2026-12-04"
+  },
+  {
+   "id": "flame",
+   "name": "Flame Fireplace Diffuser",
+   "status": "active",
+   "season": "winter (Nov–Feb)",
+   "metricool_brand_id": "7726937",
+   "timezone": "America/Chicago",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "pinterest_board_id": "905927349984171958",
+   "product_url": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine",
+   "cta": "Link in bio",
+   "cta_keyword": null,
+   "raw_videos": "assets/flame/raw",
+   "music": "assets/music",
+   "scripts": {
+    "reels": "projects/flame_dec/gen_reels_v3.py",
+    "stories": "projects/flame_dec/gen_stories.py"
+   },
+   "slots": {
+    "reels": [
+     "10:00",
+     "14:00",
+     "19:00"
+    ],
+    "stories": [
+     "09:00",
+     "13:00",
+     "19:00"
+    ]
+   },
+   "scheduled_until": "2027-01-01",
+   "style_rules": [
+    "Аналітика 23–29.11: перший кадр — ДІЯ крупним планом (наливають воду/олію, знімають плівку, камін ще не горить) + хук-цікавість. Не починати з загального плану кімнати з ялинкою.",
+    "Без олій у кадрі як головного героя не показувати брендів; ціна в тексті не обов'язкова."
+   ],
+   "competitors_ig": []
+  },
+  {
+   "id": "cozy",
+   "name": "Cozy Fireplace Diffuser (Камін 2)",
+   "status": "active",
+   "metricool_brand_id": "8247119",
+   "note": "Власниця 01.12: вести як усі. Перевір у getBrandSettings, які мережі підключені; планувати лише в підключені.",
+   "slots": {
+    "reels": [
+     "10:00",
+     "14:00",
+     "19:00"
+    ],
+    "stories": [
+     "09:00",
+     "13:00",
+     "19:00"
+    ]
+   },
+   "timezone": "America/Chicago"
+  },
+  {
+   "id": "santa",
+   "name": "Bubble Blowing Santa",
+   "status": "active",
+   "metricool_brand_id": "7741888",
+   "season": "Christmas (до ~10.12)",
+   "active_until": "2026-12-24",
+   "product_url": "https://luvinor.store/products/bubble-blowing-santa",
+   "pinterest_board_id": "1084171378987084783",
+   "cta": "Link in bio",
+   "raw_videos": "Google Drive: Luvinor/Bubble Blowing Santa (Санта з бульбашками) (id 1PG2TWv2KFMwHPqmBT1yBqGXzhC_LzxRC); якщо порожньо — відео з минулих постів бренду в Metricool (static.metricool.com)",
+   "scheduled_until": "2026-12-01",
+   "slots": {
+    "reels": [
+     "10:00",
+     "14:00",
+     "19:00"
+    ],
+    "stories": [
+     "09:00",
+     "13:00",
+     "19:00"
+    ]
+   },
+   "timezone": "America/Chicago"
+  },
+  {
+   "id": "christmaslight",
+   "name": "Christmas Wall Lights",
+   "status": "active",
+   "metricool_brand_id": "7581386",
+   "season": "Christmas (до ~10.12)",
+   "active_until": "2026-12-24",
+   "product_url": "https://luvinor.store",
+   "pinterest_board_id": "887350001521291355",
+   "cta": "Link in bio",
+   "raw_videos": "Google Drive: Luvinor/Magic Trail Wall Light (стіна) (id 1nEpdbJnM6EWM7Fp0ur9ZiragRLT09yPK); також відео з минулих постів бренду в Metricool",
+   "scheduled_until": "2026-12-01",
+   "note": "Pinterest pinLink зараз веде на головну — краще посилання на сам товар (знайти в Shopify).",
+   "slots": {
+    "reels": [
+     "10:00",
+     "14:00",
+     "19:00"
+    ],
+    "stories": [
+     "09:00",
+     "13:00",
+     "19:00"
+    ]
+   },
+   "timezone": "America/Chicago"
+  },
+  {
+   "id": "galaxy",
+   "name": "Galaxy Projector",
+   "status": "active",
+   "metricool_brand_id": "7681513",
+   "season": "all-year",
+   "product_url": "https://luvinor.store/products/sky-projector-lamp",
+   "pinterest_board_id": "1123859350703296654",
+   "cta": "Link in bio",
+   "raw_videos": "Google Drive Luvinor/<galaxy>/raw; якщо нема — відео з минулих постів бренду в Metricool",
+   "scheduled_until": "2026-12-01",
+   "note": "До 24.12 — різдвяні хуки (подарунок), після 25.12 — без свят (затишок, спальня), з 25.12 можна Валентин-кут.",
+   "slots": {
+    "reels": [
+     "10:00",
+     "14:00",
+     "19:00"
+    ],
+    "stories": [
+     "09:00",
+     "13:00",
+     "19:00"
+    ]
+   },
+   "timezone": "America/Chicago"
+  },
+  {
+   "id": "curtain",
+   "name": "Smart RGB Curtain Lights",
+   "status": "draft",
+   "metricool_brand_id": null,
+   "shopify_product_id": "gid://shopify/Product/11392766378326",
+   "product_url": "https://luvinor.store/products/smart-rgb-curtain-lights",
+   "season": "all-year (bedroom decor) + Christmas",
+   "cta": "Comment \"GLOW\" for the link 👇",
+   "cta_keyword": "GLOW",
+   "brief": "agents/launch/curtain/brief.md",
+   "raw_videos": "Google Drive Luvinor/curtain/raw",
+   "note": "Стратег 30.11: DRAFT у Shopify, 0 фото і немає опису — додати перед запуском. Потрібні акаунти + Metricool-бренд."
+  }
+ ],
+ "season_rules": {
+  "christmas_end": "2026-12-24: останній день постів для товарів з active_until=2026-12-24 (Santa, Christmas Lights). Після — status paused.",
+  "valentine_start": "2026-12-25: того ж дня стартують у соцмережах товари до Валентина. Вони мають бути ГОТОВІ в Shopify (фото, опис) — власниця готує сама; агенти лише запускають соцмережі.",
+  "valentine_prep": "Стратег до 15.12 знаходить у Shopify товари до Валентина і пише сценарії (сценарист); власниця генерує відео до ~20.12 у Drive Luvinor/<товар>/raw; Монтажер монтує, Планувальник ставить з 25.12."
+ }
 }
