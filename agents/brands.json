@@ -43,7 +43,7 @@
      "19:00"
     ]
    },
-   "scheduled_until": "2027-01-01",
+   "scheduled_until": "2027-01-08",
    "style_rules": [
     "Перший кадр рілса — бруд крупним планом (STRONG у gen_reels.py); хук відповідає першому кадру.",
     "Кожен шматок — лише одна сцена сирого відео (snap у gen_reels.py), без спалахів < 1 с.",
@@ -96,7 +96,7 @@
      "19:00"
     ]
    },
-   "scheduled_until": "2027-01-01",
+   "scheduled_until": "2027-01-08",
    "style_rules": [
     "Аналітика 23–29.11: перший кадр — ДІЯ крупним планом (наливають воду/олію, знімають плівку, камін ще не горить) + хук-цікавість. Не починати з загального плану кімнати з ялинкою.",
     "Без олій у кадрі як головного героя не показувати брендів; ціна в тексті не обов'язкова."
@@ -124,7 +124,8 @@
     ]
    },
    "timezone": "America/Chicago",
-   "owner_approved": false
+   "owner_approved": true,
+   "scheduled_until": "2027-01-08"
   },
   {
    "id": "santa",
@@ -137,7 +138,7 @@
    "pinterest_board_id": "1084171378987084783",
    "cta": "Link in bio",
    "raw_videos": "Google Drive: Luvinor/Bubble Blowing Santa (Санта з бульбашками) (id 1PG2TWv2KFMwHPqmBT1yBqGXzhC_LzxRC); якщо порожньо — відео з минулих постів бренду в Metricool (static.metricool.com)",
-   "scheduled_until": "2026-12-01",
+   "scheduled_until": "2026-12-24",
    "slots": {
     "reels": [
      "10:00",
@@ -152,7 +153,7 @@
    },
    "timezone": "America/Chicago",
    "drive_folder": "Google Drive: Luvinor/Відео по товарах/Bubble Blowing Santa (Санта з бульбашками) (id 1PG2TWv2KFMwHPqmBT1yBqGXzhC_LzxRC) — сирі відео в підпапці Video",
-   "owner_approved": false
+   "owner_approved": true
   },
   {
    "id": "christmaslight",
@@ -165,7 +166,7 @@
    "pinterest_board_id": "887350001521291355",
    "cta": "Link in bio",
    "raw_videos": "Google Drive: Luvinor/Magic Trail Wall Light (стіна) (id 1nEpdbJnM6EWM7Fp0ur9ZiragRLT09yPK); також відео з минулих постів бренду в Metricool",
-   "scheduled_until": "2026-12-01",
+   "scheduled_until": "2026-12-24",
    "note": "Pinterest pinLink зараз веде на головну — краще посилання на сам товар (знайти в Shopify).",
    "slots": {
     "reels": [
@@ -181,7 +182,7 @@
    },
    "timezone": "America/Chicago",
    "drive_folder": "Google Drive: Luvinor/Відео по товарах/Magic Trail Wall Light (стіна) (id 1nEpdbJnM6EWM7Fp0ur9ZiragRLT09yPK) — сирі відео в підпапці Video",
-   "owner_approved": false
+   "owner_approved": true
   },
   {
    "id": "galaxy",
@@ -193,7 +194,7 @@
    "pinterest_board_id": "1123859350703296654",
    "cta": "Link in bio",
    "raw_videos": "Google Drive Luvinor/<galaxy>/raw; якщо нема — відео з минулих постів бренду в Metricool",
-   "scheduled_until": "2026-12-01",
+   "scheduled_until": "2027-01-01",
    "note": "До 24.12 — різдвяні хуки (подарунок), після 25.12 — без свят (затишок, спальня), з 25.12 можна Валентин-кут.",
    "slots": {
     "reels": [
@@ -209,7 +210,7 @@
    },
    "timezone": "America/Chicago",
    "drive_folder": "Google Drive: Luvinor/Відео по товарах/Sky Projector Lamp (галактичний проєктор) (id 18ajzIM092R8AT4W-O6PvdJol4fEmh-q_) — сирі відео в підпапці Video",
-   "owner_approved": false
+   "owner_approved": true
   },
   {
    "id": "curtain",
