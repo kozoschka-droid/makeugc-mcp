@@ -231,6 +231,30 @@
    "name": "Christmas Character Railing Lights (фігурки на перила)",
    "status": "off",
    "note": "Власниця 01.12: не ведемо — до кінця сезону 9 днів, не розкрутимо."
+  },
+  {
+   "id": "steam_tt2",
+   "name": "Steam Cleaner — другий TikTok (без Metricool)",
+   "status": "active",
+   "metricool_brand_id": null,
+   "networks": [
+    "tiktok"
+   ],
+   "managed_via": "ПК власниці: TikTok Studio (tiktok.com/tiktokstudio) — аналітика + планування",
+   "music_rule": "Музику НЕ вшивати. Звук обирати при плануванні з «Збережених» власниці; чергувати.",
+   "plan": "projects/tiktok2_steam/plan.json",
+   "media": "media/steam/tiktok2/ (відео без звуку)",
+   "slots": {
+    "reels": [
+     "10:00",
+     "14:00",
+     "19:00"
+    ]
+   },
+   "timezone": "America/Chicago",
+   "competitors": "ті самі, що в Steam",
+   "owner_approved": true,
+   "note": "Аналітика й конкуренти — як для Steam. Монтажер щотижня робить для нього версії без музики (не ті самі ролики, що в основному акаунті того ж тижня)."
   }
  ],
  "season_rules": {
