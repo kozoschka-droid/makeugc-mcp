@@ -42,13 +42,13 @@ def label_chip(txt, t0, t1, y=1040):
             f"x=(w-text_w)/2:y={y}:enable='between(t,{t0:.3f},{t1:.3f})'")
 
 
-def cut_times(beats, mstart, durs):
+def cut_times(beats, mstart, durs, minf=0.0):
     """durs — бажані тривалості шматків; повертає межі, прив'язані до ударів (у часі ролика)."""
     bt = [b - mstart for b in beats if b - mstart > 0.05]
     t, cuts = 0.0, [0.0]
     for d in durs:
         target = t + d
-        cand = [b for b in bt if b >= t + MIN_PIECE]
+        cand = [b for b in bt if b >= t + max(MIN_PIECE, d * minf)]
         nb = min(cand, key=lambda b: abs(b - target)) if cand else target
         cuts.append(round(nb, 3)); t = nb
     return cuts
@@ -61,7 +61,9 @@ def render(spec, beats_db):
     pace = spec.get("pace", 1.5)
     want = [min(n * 1.15, max(MIN_PIECE, n / pace)) for n in nat]           # пришвидшуємо ~1.5x — динамічніше, але видно всю дію
     want[-1] = spec.get("end_len", max(1.6, min(nat[-1], 2.2)))
-    cuts = cut_times(tr["beats"], spec["mstart"], want)
+    if spec.get("durs"):                                                       # v3 (01.12): різний ритм — довгі кадри + короткі акценти
+        want = list(spec["durs"])
+    cuts = cut_times(tr["beats"], spec["mstart"], want, 0.85 if spec.get("durs") else 0.0)
     total = cuts[-1]
     if spec["mstart"] + total > tr["dur"] - 0.1:
         raise SystemExit(f"трек закороткий для {spec['out']}")
@@ -70,7 +72,7 @@ def render(spec, beats_db):
     for i, p in enumerate(pieces):
         d = cuts[i + 1] - cuts[i]
         n = p["b"] - p["a"]
-        speed = max(min(n / d, MAX_SPEED), 0.85)
+        speed = max(min(n / d, spec.get("max_speed", MAX_SPEED)), 0.85)
         src_len = d * speed
         a = p["a"] + max(0.0, (n - src_len)) * (0.0 if p.get("keep_start") else 0.5 if p.get("end") else 1.0) if n > src_len else p["a"]
         # для дії беремо КІНЕЦЬ шматка (видно результат), для фіналу — середину
