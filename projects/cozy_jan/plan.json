@@ -1,0 +1,653 @@
+{
+ "brand": "cozy",
+ "metricool_brand_id": "8247119",
+ "timezone": "America/Chicago",
+ "period": "2027-01-02..2027-01-08",
+ "media_commit": "2c796c77718adf9bd95f41e07d9384a0d28a5714",
+ "status": "awaiting_approval",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "threads"
+ ],
+ "story_networks": [
+  "instagram",
+  "facebook"
+ ],
+ "pinterest_board_id": null,
+ "pinterest_link": null,
+ "notes": "Рілси: перший кадр — вау-момент, хук = кадр; шматки ≥1.5 с у межах однієї сцени. Threads у Santa/Lights/Galaxy не включено (authentication failure в Metricool). Не чіпати пости до 01.12 включно.",
+ "posts": [
+  {
+   "date": "2027-01-02",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r01_01-02_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r01_01-02_10.mp4",
+   "hook": "Just water... and this flame 🔥",
+   "opener": "cozy/c01.mp4@0.00",
+   "text": "Just water... and this flame 🔥\nJust add water for the flame-like mist 💧\nComment COZY and I'll send you the link 👇\n#cozy #fireplace #cozyhome #cozyseason #winteraesthetic",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r02_01-02_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r02_01-02_14.mp4",
+   "hook": "This flame isn't real. The cozy is 🥹",
+   "opener": "cozy/c11.mp4@7.30",
+   "text": "This flame isn't real. The cozy is 🥹\nAdd a few drops of essential oil 🌿\nComment COZY and I'll send you the link 👇\n#aromadiffuser #cozycorner #selfcare #bedroomdecor #wintervibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r03_01-02_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r03_01-02_19.mp4",
+   "hook": "January needs this kind of cozy ❄️🔥",
+   "opener": "cozy/c08.mp4@5.63",
+   "text": "January needs this kind of cozy ❄️🔥\n7 colors for any mood 🌈\nComment COZY and I'll send you the link 👇\n#diffuser #humidifier #cozyvibes #fireplacediffuser #homedecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-02_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-02_0900.jpg",
+   "sticker": "Would you put this in your bedroom?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-02_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-02_1300.jpg",
+   "sticker": "Rate the cozy 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/cozy_jan/stories/v_01-02_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/v_01-02_1900.mp4",
+   "sticker": "It's not fire. It's mist.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r04_01-03_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r04_01-03_10.mp4",
+   "hook": "Fireplace vibes, no fireplace 🔥",
+   "opener": "cozy/c03.mp4@2.40",
+   "text": "Fireplace vibes, no fireplace 🔥\nA cozy glow for any room 🏡\nComment COZY and I'll send you the link 👇\n#cozy #fireplace #cozyhome #cozyseason #winteraesthetic",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r05_01-03_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r05_01-03_14.mp4",
+   "hook": "Watch the mist turn into flames 😍",
+   "opener": "cozy/c09.mp4@6.37",
+   "text": "Watch the mist turn into flames 😍\nFlame-effect diffuser and humidifier in one 🔥💧\nComment COZY and I'll send you the link 👇\n#aromadiffuser #cozycorner #selfcare #bedroomdecor #wintervibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r06_01-03_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r06_01-03_19.mp4",
+   "hook": "My desk got a fireplace 🔥",
+   "opener": "cozy/c12.mp4@4.70",
+   "text": "My desk got a fireplace 🔥\nJust add water for the flame-like mist 💧\nComment COZY and I'll send you the link 👇\n#diffuser #humidifier #cozyvibes #fireplacediffuser #homedecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-03_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-03_0900.jpg",
+   "sticker": "Your evening, but cozier",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-03_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-03_1300.jpg",
+   "sticker": "Desk or bedside?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/cozy_jan/stories/v_01-03_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/v_01-03_1900.mp4",
+   "sticker": "Tag someone who's always cold",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r07_01-04_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r07_01-04_10.mp4",
+   "hook": "Cold mornings, warm glow ☕🔥",
+   "opener": "cozy/c13.mp4@0.23",
+   "text": "Cold mornings, warm glow ☕🔥\nAdd a few drops of essential oil 🌿\nComment COZY and I'll send you the link 👇\n#cozy #fireplace #cozyhome #cozyseason #winteraesthetic",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r08_01-04_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r08_01-04_14.mp4",
+   "hook": "Rainy day, flame on 🌧️🔥",
+   "opener": "cozy/c15.mp4@5.80",
+   "text": "Rainy day, flame on 🌧️🔥\n7 colors for any mood 🌈\nComment COZY and I'll send you the link 👇\n#aromadiffuser #cozycorner #selfcare #bedroomdecor #wintervibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r09_01-04_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r09_01-04_19.mp4",
+   "hook": "Can't stop staring at this 😍",
+   "opener": "cozy/c20.mp4@4.93",
+   "text": "Can't stop staring at this 😍\nA cozy glow for any room 🏡\nComment COZY and I'll send you the link 👇\n#diffuser #humidifier #cozyvibes #fireplacediffuser #homedecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-04_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-04_0900.jpg",
+   "sticker": "Flame or no flame?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-04_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-04_1300.jpg",
+   "sticker": "Would you put this in your bedroom?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/cozy_jan/stories/v_01-04_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/v_01-04_1900.mp4",
+   "sticker": "Rate the cozy 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r10_01-05_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r10_01-05_10.mp4",
+   "hook": "Cozy corner unlocked 🔥",
+   "opener": "cozy/c15.mp4@0.23",
+   "text": "Cozy corner unlocked 🔥\nFlame-effect diffuser and humidifier in one 🔥💧\nComment COZY and I'll send you the link 👇\n#cozy #fireplace #cozyhome #cozyseason #winteraesthetic",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r11_01-05_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r11_01-05_14.mp4",
+   "hook": "Small room, big cozy 🥹",
+   "opener": "cozy/c04.mp4@0.00",
+   "text": "Small room, big cozy 🥹\nJust add water for the flame-like mist 💧\nComment COZY and I'll send you the link 👇\n#aromadiffuser #cozycorner #selfcare #bedroomdecor #wintervibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r12_01-05_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r12_01-05_19.mp4",
+   "hook": "Winter blues? Try this 🔥",
+   "opener": "cozy/c06.mp4@4.70",
+   "text": "Winter blues? Try this 🔥\nAdd a few drops of essential oil 🌿\nComment COZY and I'll send you the link 👇\n#diffuser #humidifier #cozyvibes #fireplacediffuser #homedecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-05_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-05_0900.jpg",
+   "sticker": "It's not fire. It's mist.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-05_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-05_1300.jpg",
+   "sticker": "Your evening, but cozier",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/cozy_jan/stories/v_01-05_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/v_01-05_1900.mp4",
+   "sticker": "Desk or bedside?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r13_01-06_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r13_01-06_10.mp4",
+   "hook": "The fake fire everyone falls for 😳",
+   "opener": "cozy/c11.mp4@0.00",
+   "text": "The fake fire everyone falls for 😳\n7 colors for any mood 🌈\nComment COZY and I'll send you the link 👇\n#cozy #fireplace #cozyhome #cozyseason #winteraesthetic",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r14_01-06_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r14_01-06_14.mp4",
+   "hook": "Movie night glow 🍿🔥",
+   "opener": "cozy/c18.mp4@0.00",
+   "text": "Movie night glow 🍿🔥\nA cozy glow for any room 🏡\nComment COZY and I'll send you the link 👇\n#aromadiffuser #cozycorner #selfcare #bedroomdecor #wintervibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r15_01-06_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r15_01-06_19.mp4",
+   "hook": "This is my evening reset 🧘",
+   "opener": "cozy/c01.mp4@0.00",
+   "text": "This is my evening reset 🧘\nFlame-effect diffuser and humidifier in one 🔥💧\nComment COZY and I'll send you the link 👇\n#diffuser #humidifier #cozyvibes #fireplacediffuser #homedecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-06_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-06_0900.jpg",
+   "sticker": "Tag someone who's always cold",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-06_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-06_1300.jpg",
+   "sticker": "Flame or no flame?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/cozy_jan/stories/v_01-06_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/v_01-06_1900.mp4",
+   "sticker": "Would you put this in your bedroom?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r16_01-07_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r16_01-07_10.mp4",
+   "hook": "Self-care looks like this 🕯️",
+   "opener": "cozy/c11.mp4@7.30",
+   "text": "Self-care looks like this 🕯️\nJust add water for the flame-like mist 💧\nComment COZY and I'll send you the link 👇\n#cozy #fireplace #cozyhome #cozyseason #winteraesthetic",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r17_01-07_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r17_01-07_14.mp4",
+   "hook": "It's not fire. It's mist 😳",
+   "opener": "cozy/c08.mp4@5.63",
+   "text": "It's not fire. It's mist 😳\nAdd a few drops of essential oil 🌿\nComment COZY and I'll send you the link 👇\n#aromadiffuser #cozycorner #selfcare #bedroomdecor #wintervibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r18_01-07_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r18_01-07_19.mp4",
+   "hook": "Bedroom vibe check ✅🔥",
+   "opener": "cozy/c03.mp4@2.40",
+   "text": "Bedroom vibe check ✅🔥\n7 colors for any mood 🌈\nComment COZY and I'll send you the link 👇\n#diffuser #humidifier #cozyvibes #fireplacediffuser #homedecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-07_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-07_0900.jpg",
+   "sticker": "Rate the cozy 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-07_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-07_1300.jpg",
+   "sticker": "It's not fire. It's mist.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/cozy_jan/stories/v_01-07_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/v_01-07_1900.mp4",
+   "sticker": "Your evening, but cozier",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r19_01-08_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r19_01-08_10.mp4",
+   "hook": "Dry winter air? Meet my humidifier 💧🔥",
+   "opener": "cozy/c09.mp4@6.37",
+   "text": "Dry winter air? Meet my humidifier 💧🔥\nA cozy glow for any room 🏡\nComment COZY and I'll send you the link 👇\n#cozy #fireplace #cozyhome #cozyseason #winteraesthetic",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r20_01-08_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r20_01-08_14.mp4",
+   "hook": "Work-from-home cozy upgrade 💻🔥",
+   "opener": "cozy/c12.mp4@4.70",
+   "text": "Work-from-home cozy upgrade 💻🔥\nFlame-effect diffuser and humidifier in one 🔥💧\nComment COZY and I'll send you the link 👇\n#aromadiffuser #cozycorner #selfcare #bedroomdecor #wintervibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/cozy_jan/reels/r21_01-08_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/reels/r21_01-08_19.mp4",
+   "hook": "Weekend plans: blanket + this 🛋️",
+   "opener": "cozy/c13.mp4@0.23",
+   "text": "Weekend plans: blanket + this 🛋️\nJust add water for the flame-like mist 💧\nComment COZY and I'll send you the link 👇\n#diffuser #humidifier #cozyvibes #fireplacediffuser #homedecor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-08_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-08_0900.jpg",
+   "sticker": "Desk or bedside?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/cozy_jan/stories/p_01-08_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/p_01-08_1300.jpg",
+   "sticker": "Tag someone who's always cold",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/cozy_jan/stories/v_01-08_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/cozy_jan/stories/v_01-08_1900.mp4",
+   "sticker": "Flame or no flame?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  }
+ ]
+}

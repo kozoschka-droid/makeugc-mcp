@@ -1,0 +1,2163 @@
+{
+ "brand": "santa",
+ "metricool_brand_id": "7741888",
+ "timezone": "America/Chicago",
+ "period": "2026-12-02..2026-12-24",
+ "media_commit": "2c796c77718adf9bd95f41e07d9384a0d28a5714",
+ "status": "awaiting_approval",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "pinterest",
+  "youtube"
+ ],
+ "story_networks": [
+  "instagram",
+  "facebook"
+ ],
+ "pinterest_board_id": "1084171378987084783",
+ "pinterest_link": "https://luvinor.store/products/bubble-blowing-santa",
+ "notes": "Рілси: перший кадр — вау-момент, хук = кадр; шматки ≥1.5 с у межах однієї сцени. Threads у Santa/Lights/Galaxy не включено (authentication failure в Metricool). Не чіпати пости до 01.12 включно.",
+ "posts": [
+  {
+   "date": "2026-12-02",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r01_12-02_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r01_12-02_10.mp4",
+   "hook": "Santa ate too many cookies 🍪💨",
+   "opener": "santa/s08.mp4@0.00",
+   "text": "Santa ate too many cookies 🍪💨\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r02_12-02_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r02_12-02_14.mp4",
+   "hook": "This gnome has no manners 🫧😂",
+   "opener": "santa/s03.mp4@2.40",
+   "text": "This gnome has no manners 🫧😂\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r03_12-02_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r03_12-02_19.mp4",
+   "hook": "When Santa says excuse me 🫧😂",
+   "opener": "santa/s07.mp4@2.40",
+   "text": "When Santa says excuse me 🫧😂\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-02_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-02_0900.jpg",
+   "sticker": "Would you gift this? YES or NO",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-02_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-02_1300.jpg",
+   "sticker": "Rate this gag gift 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-02_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-02_1900.mp4",
+   "sticker": "Tag someone who needs this Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r04_12-03_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r04_12-03_10.mp4",
+   "hook": "The bubbles come out WHERE? 😳",
+   "opener": "santa/s01.mp4@7.20",
+   "text": "The bubbles come out WHERE? 😳\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r05_12-03_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r05_12-03_14.mp4",
+   "hook": "My kids can't stop laughing at this 😂",
+   "opener": "santa/s12.mp4@7.20",
+   "text": "My kids can't stop laughing at this 😂\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r06_12-03_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r06_12-03_19.mp4",
+   "hook": "Gnome mode: bubbles 🫧",
+   "opener": "santa/s03.mp4@7.20",
+   "text": "Gnome mode: bubbles 🫧\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-03_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-03_0900.jpg",
+   "sticker": "Secret Santa idea: sorted",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-03_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-03_1300.jpg",
+   "sticker": "The funniest Christmas decor",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-03_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-03_1900.mp4",
+   "sticker": "He blows bubbles. From there.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r07_12-04_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r07_12-04_10.mp4",
+   "hook": "Grandma did not expect this 🫢🫧",
+   "opener": "santa/s02.mp4@0.00",
+   "text": "Grandma did not expect this 🫢🫧\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r08_12-04_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r08_12-04_14.mp4",
+   "hook": "Secret Santa winner, no contest 🏆",
+   "opener": "santa/s08.mp4@7.20",
+   "text": "Secret Santa winner, no contest 🏆\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r09_12-04_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r09_12-04_19.mp4",
+   "hook": "White elephant gift that steals the show 🐘🎁",
+   "opener": "santa/s12.mp4@4.80",
+   "text": "White elephant gift that steals the show 🐘🎁\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-04_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-04_0900.jpg",
+   "sticker": "Christmas Eve plan: this",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-04_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-04_1300.jpg",
+   "sticker": "Gift for the person who has everything",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-04_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-04_1900.mp4",
+   "sticker": "Santa or gnome?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r10_12-05_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r10_12-05_10.mp4",
+   "hook": "Our gnome ate too much again 😳",
+   "opener": "santa/s09.mp4@0.00",
+   "text": "Our gnome ate too much again 😳\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r11_12-05_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r11_12-05_14.mp4",
+   "hook": "Santa's been holding this in all year 😅",
+   "opener": "santa/s10.mp4@4.80",
+   "text": "Santa's been holding this in all year 😅\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r12_12-05_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r12_12-05_19.mp4",
+   "hook": "Ho ho ho... oh no 🫧",
+   "opener": "santa/s02.mp4@2.40",
+   "text": "Ho ho ho... oh no 🫧\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-05_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-05_0900.jpg",
+   "sticker": "Too silly or perfect?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-05_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-05_1300.jpg",
+   "sticker": "Kids vs. Bubble Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-05_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-05_1900.mp4",
+   "sticker": "White elephant winner?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r13_12-06_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r13_12-06_10.mp4",
+   "hook": "Proof Santa skipped the veggies 🥕😂",
+   "opener": "santa/s07.mp4@7.20",
+   "text": "Proof Santa skipped the veggies 🥕😂\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r14_12-06_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r14_12-06_14.mp4",
+   "hook": "The gnome's secret talent 🫧",
+   "opener": "santa/s03.mp4@4.80",
+   "text": "The gnome's secret talent 🫧\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r15_12-06_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r15_12-06_19.mp4",
+   "hook": "The office gift exchange won't recover 😂",
+   "opener": "santa/s05.mp4@7.20",
+   "text": "The office gift exchange won't recover 😂\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-06_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-06_0900.jpg",
+   "sticker": "Would you gift this? YES or NO",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-06_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-06_1300.jpg",
+   "sticker": "Rate this gag gift 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-06_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-06_1900.mp4",
+   "sticker": "Tag someone who needs this Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r16_12-07_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r16_12-07_10.mp4",
+   "hook": "This is why Santa travels alone 🛷💨",
+   "opener": "santa/s04.mp4@2.40",
+   "text": "This is why Santa travels alone 🛷💨\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r17_12-07_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r17_12-07_14.mp4",
+   "hook": "Funniest decoration on our street 🏆",
+   "opener": "santa/s11.mp4@4.80",
+   "text": "Funniest decoration on our street 🏆\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r18_12-07_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r18_12-07_19.mp4",
+   "hook": "Garden gnome? No. Bubble gnome 😂",
+   "opener": "santa/s09.mp4@4.80",
+   "text": "Garden gnome? No. Bubble gnome 😂\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-07_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-07_0900.jpg",
+   "sticker": "Secret Santa idea: sorted",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-07_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-07_1300.jpg",
+   "sticker": "The funniest Christmas decor",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-07_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-07_1900.mp4",
+   "sticker": "He blows bubbles. From there.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r19_12-08_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r19_12-08_10.mp4",
+   "hook": "Put this on the dinner table. Trust me 😂",
+   "opener": "santa/s06.mp4@7.20",
+   "text": "Put this on the dinner table. Trust me 😂\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r20_12-08_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r20_12-08_14.mp4",
+   "hook": "Every family needs one silly decoration 🎄",
+   "opener": "santa/s08.mp4@0.00",
+   "text": "Every family needs one silly decoration 🎄\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r21_12-08_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r21_12-08_19.mp4",
+   "hook": "Bubbles + Santa = chaos 🫧🎅",
+   "opener": "santa/s07.mp4@2.40",
+   "text": "Bubbles + Santa = chaos 🫧🎅\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-08_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-08_0900.jpg",
+   "sticker": "Christmas Eve plan: this",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-08_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-08_1300.jpg",
+   "sticker": "Gift for the person who has everything",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-08_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-08_1900.mp4",
+   "sticker": "Santa or gnome?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r22_12-09_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r22_12-09_10.mp4",
+   "hook": "Gnome after Christmas dinner 🍽️💨",
+   "opener": "santa/s09.mp4@7.20",
+   "text": "Gnome after Christmas dinner 🍽️💨\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r23_12-09_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r23_12-09_14.mp4",
+   "hook": "Wait for the bubbles... 🫧",
+   "opener": "santa/s01.mp4@7.20",
+   "text": "Wait for the bubbles... 🫧\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r24_12-09_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r24_12-09_19.mp4",
+   "hook": "Nobody keeps a straight face 😂",
+   "opener": "santa/s12.mp4@7.20",
+   "text": "Nobody keeps a straight face 😂\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-09_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-09_0900.jpg",
+   "sticker": "Too silly or perfect?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-09_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-09_1300.jpg",
+   "sticker": "Kids vs. Bubble Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-09_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-09_1900.mp4",
+   "sticker": "White elephant winner?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r25_12-10_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r25_12-10_10.mp4",
+   "hook": "Santa's cookie overload 🍪🫧",
+   "opener": "santa/s02.mp4@0.00",
+   "text": "Santa's cookie overload 🍪🫧\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r26_12-10_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r26_12-10_14.mp4",
+   "hook": "Meet the cheekiest gnome 😏",
+   "opener": "santa/s03.mp4@2.40",
+   "text": "Meet the cheekiest gnome 😏\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r27_12-10_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r27_12-10_19.mp4",
+   "hook": "Gag gift of the year? 🏆",
+   "opener": "santa/s08.mp4@7.20",
+   "text": "Gag gift of the year? 🏆\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-10_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-10_0900.jpg",
+   "sticker": "Would you gift this? YES or NO",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-10_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-10_1300.jpg",
+   "sticker": "Rate this gag gift 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-10_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-10_1900.mp4",
+   "sticker": "Tag someone who needs this Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r28_12-11_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r28_12-11_10.mp4",
+   "hook": "Kids: \"Do it again!\" 🫧😂",
+   "opener": "santa/s12.mp4@4.80",
+   "text": "Kids: \"Do it again!\" 🫧😂\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r29_12-11_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r29_12-11_14.mp4",
+   "hook": "Santa really let it out 😳🫧",
+   "opener": "santa/s10.mp4@4.80",
+   "text": "Santa really let it out 😳🫧\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r30_12-11_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r30_12-11_19.mp4",
+   "hook": "This gnome steals the show 🫧",
+   "opener": "santa/s03.mp4@7.20",
+   "text": "This gnome steals the show 🫧\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-11_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-11_0900.jpg",
+   "sticker": "Secret Santa idea: sorted",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-11_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-11_1300.jpg",
+   "sticker": "The funniest Christmas decor",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-11_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-11_1900.mp4",
+   "sticker": "He blows bubbles. From there.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r31_12-12_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r31_12-12_10.mp4",
+   "hook": "Tag the friend who needs this 😂",
+   "opener": "santa/s02.mp4@2.40",
+   "text": "Tag the friend who needs this 😂\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r32_12-12_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r32_12-12_14.mp4",
+   "hook": "The gift that makes the whole room laugh 🎁",
+   "opener": "santa/s07.mp4@7.20",
+   "text": "The gift that makes the whole room laugh 🎁\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r33_12-12_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r33_12-12_19.mp4",
+   "hook": "Christmas Eve entertainment, sorted 🎄",
+   "opener": "santa/s05.mp4@7.20",
+   "text": "Christmas Eve entertainment, sorted 🎄\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-12_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-12_0900.jpg",
+   "sticker": "Christmas Eve plan: this",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-12_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-12_1300.jpg",
+   "sticker": "Gift for the person who has everything",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-12_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-12_1900.mp4",
+   "sticker": "Santa or gnome?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r34_12-13_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r34_12-13_10.mp4",
+   "hook": "Gnome-body expected this 😂",
+   "opener": "santa/s09.mp4@0.00",
+   "text": "Gnome-body expected this 😂\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r35_12-13_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r35_12-13_14.mp4",
+   "hook": "Too funny not to share 😂",
+   "opener": "santa/s04.mp4@2.40",
+   "text": "Too funny not to share 😂\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r36_12-13_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r36_12-13_19.mp4",
+   "hook": "Santa's secret bubble power 🫧",
+   "opener": "santa/s11.mp4@4.80",
+   "text": "Santa's secret bubble power 🫧\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-13_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-13_0900.jpg",
+   "sticker": "Too silly or perfect?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-13_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-13_1300.jpg",
+   "sticker": "Kids vs. Bubble Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-13_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-13_1900.mp4",
+   "sticker": "White elephant winner?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r37_12-14_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r37_12-14_10.mp4",
+   "hook": "We laughed way too hard at this 🤣",
+   "opener": "santa/s06.mp4@7.20",
+   "text": "We laughed way too hard at this 🤣\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r38_12-14_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r38_12-14_14.mp4",
+   "hook": "Little gnome, big bubbles 🫧",
+   "opener": "santa/s03.mp4@4.80",
+   "text": "Little gnome, big bubbles 🫧\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r39_12-14_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r39_12-14_19.mp4",
+   "hook": "Your stocking needs this 🧦😂",
+   "opener": "santa/s08.mp4@0.00",
+   "text": "Your stocking needs this 🧦😂\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-14_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-14_0900.jpg",
+   "sticker": "Would you gift this? YES or NO",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-14_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-14_1300.jpg",
+   "sticker": "Rate this gag gift 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-14_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-14_1900.mp4",
+   "sticker": "Tag someone who needs this Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r40_12-15_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r40_12-15_10.mp4",
+   "hook": "Christmas party trick 🫧🎉",
+   "opener": "santa/s07.mp4@2.40",
+   "text": "Christmas party trick 🫧🎉\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r41_12-15_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r41_12-15_14.mp4",
+   "hook": "Santa said \"pardon me\" 🎅💨",
+   "opener": "santa/s01.mp4@7.20",
+   "text": "Santa said \"pardon me\" 🎅💨\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r42_12-15_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r42_12-15_19.mp4",
+   "hook": "He's small but he's loud 😂",
+   "opener": "santa/s09.mp4@4.80",
+   "text": "He's small but he's loud 😂\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-15_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-15_0900.jpg",
+   "sticker": "Secret Santa idea: sorted",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-15_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-15_1300.jpg",
+   "sticker": "The funniest Christmas decor",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-15_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-15_1900.mp4",
+   "sticker": "He blows bubbles. From there.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r43_12-16_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r43_12-16_10.mp4",
+   "hook": "He's not sorry 😂🫧",
+   "opener": "santa/s12.mp4@7.20",
+   "text": "He's not sorry 😂🫧\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r44_12-16_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r44_12-16_14.mp4",
+   "hook": "The cheekiest Santa you'll see 😏",
+   "opener": "santa/s02.mp4@0.00",
+   "text": "The cheekiest Santa you'll see 😏\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r45_12-16_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r45_12-16_19.mp4",
+   "hook": "Unwrap this and watch their faces 😂🎁",
+   "opener": "santa/s08.mp4@7.20",
+   "text": "Unwrap this and watch their faces 😂🎁\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-16_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-16_0900.jpg",
+   "sticker": "Christmas Eve plan: this",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-16_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-16_1300.jpg",
+   "sticker": "Gift for the person who has everything",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-16_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-16_1900.mp4",
+   "sticker": "Santa or gnome?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r46_12-17_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r46_12-17_10.mp4",
+   "hook": "The gnome said \"excuse me\" 🫧",
+   "opener": "santa/s09.mp4@7.20",
+   "text": "The gnome said \"excuse me\" 🫧\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r47_12-17_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r47_12-17_14.mp4",
+   "hook": "Bubble trouble 🫧🎅",
+   "opener": "santa/s12.mp4@4.80",
+   "text": "Bubble trouble 🫧🎅\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r48_12-17_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r48_12-17_19.mp4",
+   "hook": "Santa's after-dinner show 🍽️🫧",
+   "opener": "santa/s10.mp4@4.80",
+   "text": "Santa's after-dinner show 🍽️🫧\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-17_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-17_0900.jpg",
+   "sticker": "Too silly or perfect?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-17_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-17_1300.jpg",
+   "sticker": "Kids vs. Bubble Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-17_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-17_1900.mp4",
+   "sticker": "White elephant winner?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r49_12-18_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r49_12-18_10.mp4",
+   "hook": "When the cookies finally kick in 🍪😳",
+   "opener": "santa/s02.mp4@2.40",
+   "text": "When the cookies finally kick in 🍪😳\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r50_12-18_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r50_12-18_14.mp4",
+   "hook": "Santa or gnome? Pick one 👇",
+   "opener": "santa/s03.mp4@2.40",
+   "text": "Santa or gnome? Pick one 👇\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r51_12-18_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r51_12-18_19.mp4",
+   "hook": "Silly Santa season is here 🎅",
+   "opener": "santa/s07.mp4@7.20",
+   "text": "Silly Santa season is here 🎅\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-18_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-18_0900.jpg",
+   "sticker": "Would you gift this? YES or NO",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-18_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-18_1300.jpg",
+   "sticker": "Rate this gag gift 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-18_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-18_1900.mp4",
+   "sticker": "Tag someone who needs this Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r52_12-19_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r52_12-19_10.mp4",
+   "hook": "Countdown to Christmas, the funny way ⏳😂",
+   "opener": "santa/s05.mp4@7.20",
+   "text": "Countdown to Christmas, the funny way ⏳😂\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r53_12-19_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r53_12-19_14.mp4",
+   "hook": "Kids think it's magic. Adults can't stop laughing 🫧",
+   "opener": "santa/s04.mp4@2.40",
+   "text": "Kids think it's magic. Adults can't stop laughing 🫧\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r54_12-19_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r54_12-19_19.mp4",
+   "hook": "This gnome has no manners 🫧😂",
+   "opener": "santa/s03.mp4@7.20",
+   "text": "This gnome has no manners 🫧😂\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-19_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-19_0900.jpg",
+   "sticker": "Secret Santa idea: sorted",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-19_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-19_1300.jpg",
+   "sticker": "The funniest Christmas decor",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-19_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-19_1900.mp4",
+   "sticker": "He blows bubbles. From there.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r55_12-20_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r55_12-20_10.mp4",
+   "hook": "Gift for the person who has everything 🎁",
+   "opener": "santa/s11.mp4@4.80",
+   "text": "Gift for the person who has everything 🎁\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r56_12-20_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r56_12-20_14.mp4",
+   "hook": "Santa's bubble breakdown 🫧😅",
+   "opener": "santa/s06.mp4@7.20",
+   "text": "Santa's bubble breakdown 🫧😅\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r57_12-20_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r57_12-20_19.mp4",
+   "hook": "Santa ate too many cookies 🍪💨",
+   "opener": "santa/s08.mp4@0.00",
+   "text": "Santa ate too many cookies 🍪💨\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-20_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-20_0900.jpg",
+   "sticker": "Christmas Eve plan: this",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-20_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-20_1300.jpg",
+   "sticker": "Gift for the person who has everything",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-20_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-20_1900.mp4",
+   "sticker": "Santa or gnome?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r58_12-21_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r58_12-21_10.mp4",
+   "hook": "Gnome mode: bubbles 🫧",
+   "opener": "santa/s09.mp4@0.00",
+   "text": "Gnome mode: bubbles 🫧\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r59_12-21_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r59_12-21_14.mp4",
+   "hook": "When Santa says excuse me 🫧😂",
+   "opener": "santa/s07.mp4@2.40",
+   "text": "When Santa says excuse me 🫧😂\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r60_12-21_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r60_12-21_19.mp4",
+   "hook": "The bubbles come out WHERE? 😳",
+   "opener": "santa/s01.mp4@7.20",
+   "text": "The bubbles come out WHERE? 😳\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-21_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-21_0900.jpg",
+   "sticker": "Too silly or perfect?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-21_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-21_1300.jpg",
+   "sticker": "Kids vs. Bubble Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-21_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-21_1900.mp4",
+   "sticker": "White elephant winner?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r61_12-22_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r61_12-22_10.mp4",
+   "hook": "My kids can't stop laughing at this 😂",
+   "opener": "santa/s12.mp4@7.20",
+   "text": "My kids can't stop laughing at this 😂\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r62_12-22_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r62_12-22_14.mp4",
+   "hook": "Our gnome ate too much again 😳",
+   "opener": "santa/s03.mp4@4.80",
+   "text": "Our gnome ate too much again 😳\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r63_12-22_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r63_12-22_19.mp4",
+   "hook": "Grandma did not expect this 🫢🫧",
+   "opener": "santa/s02.mp4@0.00",
+   "text": "Grandma did not expect this 🫢🫧\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-22_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-22_0900.jpg",
+   "sticker": "Would you gift this? YES or NO",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-22_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-22_1300.jpg",
+   "sticker": "Rate this gag gift 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-22_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-22_1900.mp4",
+   "sticker": "Tag someone who needs this Santa",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r64_12-23_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r64_12-23_10.mp4",
+   "hook": "Secret Santa winner, no contest 🏆",
+   "opener": "santa/s08.mp4@7.20",
+   "text": "Secret Santa winner, no contest 🏆\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r65_12-23_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r65_12-23_14.mp4",
+   "hook": "White elephant gift that steals the show 🐘🎁",
+   "opener": "santa/s12.mp4@4.80",
+   "text": "White elephant gift that steals the show 🐘🎁\nBlows real bubbles 🫧\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r66_12-23_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r66_12-23_19.mp4",
+   "hook": "The gnome's secret talent 🫧",
+   "opener": "santa/s09.mp4@4.80",
+   "text": "The gnome's secret talent 🫧\nA funny gift for kids and grown-ups 🎁\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-23_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-23_0900.jpg",
+   "sticker": "Secret Santa idea: sorted",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-23_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-23_1300.jpg",
+   "sticker": "The funniest Christmas decor",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-23_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-23_1900.mp4",
+   "sticker": "He blows bubbles. From there.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r67_12-24_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r67_12-24_10.mp4",
+   "hook": "Santa's been holding this in all year 😅",
+   "opener": "santa/s10.mp4@4.80",
+   "text": "Santa's been holding this in all year 😅\nThe gag gift people actually keep 😂\n🎅 Bubble Blowing Santa — link in bio\n#gaggift #whiteelephantgift #secretsanta #christmasfun #funnygifts",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r68_12-24_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r68_12-24_14.mp4",
+   "hook": "Ho ho ho... oh no 🫧",
+   "opener": "santa/s02.mp4@2.40",
+   "text": "Ho ho ho... oh no 🫧\nSilly Christmas decor for the whole family 🎅\n🎅 Bubble Blowing Santa — link in bio\n#christmas2026 #santaclaus #bubbles #giftideas #christmashumor",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/santa_dec/reels/r69_12-24_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/reels/r69_12-24_19.mp4",
+   "hook": "Proof Santa skipped the veggies 🥕😂",
+   "opener": "santa/s07.mp4@7.20",
+   "text": "Proof Santa skipped the veggies 🥕😂\nInstant laughs at any Christmas party 🎉\n🎅 Bubble Blowing Santa — link in bio\n#christmasdecor #funnygift #santa #christmasgift #bubblemachine",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-24_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-24_0900.jpg",
+   "sticker": "Christmas Eve plan: this",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/santa_dec/stories/p_12-24_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/p_12-24_1300.jpg",
+   "sticker": "Gift for the person who has everything",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/santa_dec/stories/v_12-24_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/santa_dec/stories/v_12-24_1900.mp4",
+   "sticker": "Santa or gnome?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  }
+ ]
+}

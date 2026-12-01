@@ -1,0 +1,3001 @@
+{
+ "brand": "galaxy",
+ "metricool_brand_id": "7681513",
+ "timezone": "America/Chicago",
+ "period": "2026-12-02..2027-01-01",
+ "media_commit": "2c796c77718adf9bd95f41e07d9384a0d28a5714",
+ "status": "awaiting_approval",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "pinterest",
+  "tiktok",
+  "youtube"
+ ],
+ "story_networks": [
+  "instagram",
+  "facebook"
+ ],
+ "pinterest_board_id": "1123859350703296654",
+ "pinterest_link": "https://luvinor.store/products/sky-projector-lamp",
+ "notes": "Рілси: перший кадр — вау-момент, хук = кадр; шматки ≥1.5 с у межах однієї сцени. Threads у Santa/Lights/Galaxy не включено (authentication failure в Metricool). Не чіпати пости до 01.12 включно.",
+ "posts": [
+  {
+   "date": "2026-12-02",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r01_12-02_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r01_12-02_10.mp4",
+   "hook": "Christmas gift that wows the whole room 🌌",
+   "opener": "galaxy/g09.mp4@6.90",
+   "text": "Christmas gift that wows the whole room 🌌\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r02_12-02_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r02_12-02_14.mp4",
+   "hook": "Turn any ceiling into a galaxy ✨",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Turn any ceiling into a galaxy ✨\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r03_12-02_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r03_12-02_19.mp4",
+   "hook": "Lights off. Galaxy on 🌌",
+   "opener": "galaxy/g15.mp4@5.47",
+   "text": "Lights off. Galaxy on 🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-02_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-02_0900.jpg",
+   "sticker": "Who would you gift this to?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-02_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-02_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-02_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-02_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r04_12-03_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r04_12-03_10.mp4",
+   "hook": "Who needs a star map? Look up 💫",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Who needs a star map? Look up 💫\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r05_12-03_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r05_12-03_14.mp4",
+   "hook": "The gift teens actually want 🎁",
+   "opener": "galaxy/g14.mp4@6.90",
+   "text": "The gift teens actually want 🎁\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r06_12-03_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r06_12-03_19.mp4",
+   "hook": "Gift idea for the kid who has everything 🎁",
+   "opener": "galaxy/g12.mp4@7.20",
+   "text": "Gift idea for the kid who has everything 🎁\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-03_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-03_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-03_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-03_1300.jpg",
+   "sticker": "Gift idea for teens",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-03_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-03_1900.mp4",
+   "sticker": "Add to your wishlist?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r07_12-04_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r07_12-04_10.mp4",
+   "hook": "Movie night under the stars 🍿🌌",
+   "opener": "galaxy/g06.mp4@4.80",
+   "text": "Movie night under the stars 🍿🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r08_12-04_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r08_12-04_14.mp4",
+   "hook": "Bedroom glow-up for Christmas ✨",
+   "opener": "galaxy/g02.mp4@4.80",
+   "text": "Bedroom glow-up for Christmas ✨\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r09_12-04_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r09_12-04_19.mp4",
+   "hook": "Our ceiling every night now 💫",
+   "opener": "galaxy/g13.mp4@7.20",
+   "text": "Our ceiling every night now 💫\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-04_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-04_0900.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-04_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-04_1300.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-04_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-04_1900.mp4",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r10_12-05_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r10_12-05_10.mp4",
+   "hook": "Gift for the dreamer in your life 💜",
+   "opener": "galaxy/g03.mp4@6.90",
+   "text": "Gift for the dreamer in your life 💜\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r11_12-05_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r11_12-05_14.mp4",
+   "hook": "Santa, bring me this 🎅🌌",
+   "opener": "galaxy/g12.mp4@4.80",
+   "text": "Santa, bring me this 🎅🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r12_12-05_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r12_12-05_19.mp4",
+   "hook": "The calmest gift on the list 😌",
+   "opener": "galaxy/g14.mp4@4.60",
+   "text": "The calmest gift on the list 😌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-05_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-05_0900.jpg",
+   "sticker": "Who would you gift this to?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-05_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-05_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-05_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-05_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r13_12-06_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r13_12-06_10.mp4",
+   "hook": "From plain ceiling to deep space 🚀",
+   "opener": "galaxy/g15.mp4@7.70",
+   "text": "From plain ceiling to deep space 🚀\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r14_12-06_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r14_12-06_14.mp4",
+   "hook": "The gift that makes everyone look up 🌌",
+   "opener": "galaxy/g04.mp4@7.87",
+   "text": "The gift that makes everyone look up 🌌\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r15_12-06_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r15_12-06_19.mp4",
+   "hook": "Space lover? This one's for you 🪐",
+   "opener": "galaxy/g09.mp4@4.60",
+   "text": "Space lover? This one's for you 🪐\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-06_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-06_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-06_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-06_1300.jpg",
+   "sticker": "Gift idea for teens",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-06_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-06_1900.mp4",
+   "sticker": "Add to your wishlist?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r16_12-07_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r16_12-07_10.mp4",
+   "hook": "Kids' room just went intergalactic 🚀",
+   "opener": "galaxy/g09.mp4@6.90",
+   "text": "Kids' room just went intergalactic 🚀\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r17_12-07_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r17_12-07_14.mp4",
+   "hook": "Date night idea for December 💫",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Date night idea for December 💫\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r18_12-07_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r18_12-07_19.mp4",
+   "hook": "Cozy December nights, galaxy edition 🌌",
+   "opener": "galaxy/g15.mp4@5.47",
+   "text": "Cozy December nights, galaxy edition 🌌\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-07_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-07_0900.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-07_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-07_1300.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-07_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-07_1900.mp4",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r19_12-08_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r19_12-08_10.mp4",
+   "hook": "Wrap it. Watch their face 🎁😍",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Wrap it. Watch their face 🎁😍\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r20_12-08_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r20_12-08_14.mp4",
+   "hook": "The coziest gift under the tree 🎄🌌",
+   "opener": "galaxy/g14.mp4@6.90",
+   "text": "The coziest gift under the tree 🎄🌌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r21_12-08_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r21_12-08_19.mp4",
+   "hook": "Galaxy in a box 📦✨",
+   "opener": "galaxy/g12.mp4@7.20",
+   "text": "Galaxy in a box 📦✨\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-08_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-08_0900.jpg",
+   "sticker": "Who would you gift this to?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-08_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-08_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-08_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-08_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r22_12-09_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r22_12-09_10.mp4",
+   "hook": "Stars on the ceiling all winter ❄️🌌",
+   "opener": "galaxy/g06.mp4@4.80",
+   "text": "Stars on the ceiling all winter ❄️🌌\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r23_12-09_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r23_12-09_14.mp4",
+   "hook": "Is this the best gift of 2026? 🏆",
+   "opener": "galaxy/g02.mp4@4.80",
+   "text": "Is this the best gift of 2026? 🏆\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r24_12-09_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r24_12-09_19.mp4",
+   "hook": "A gift for him, her, kids, anyone 🎁",
+   "opener": "galaxy/g13.mp4@7.20",
+   "text": "A gift for him, her, kids, anyone 🎁\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-09_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-09_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-09_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-09_1300.jpg",
+   "sticker": "Gift idea for teens",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-09_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-09_1900.mp4",
+   "sticker": "Add to your wishlist?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r25_12-10_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r25_12-10_10.mp4",
+   "hook": "Christmas wishlist: add this 📝🌌",
+   "opener": "galaxy/g03.mp4@6.90",
+   "text": "Christmas wishlist: add this 📝🌌\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r26_12-10_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r26_12-10_14.mp4",
+   "hook": "Look up. Breathe out 😌🌌",
+   "opener": "galaxy/g12.mp4@4.80",
+   "text": "Look up. Breathe out 😌🌌\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r27_12-10_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r27_12-10_19.mp4",
+   "hook": "One gift, a whole galaxy 🌌",
+   "opener": "galaxy/g14.mp4@4.60",
+   "text": "One gift, a whole galaxy 🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-10_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-10_0900.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-10_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-10_1300.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-10_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-10_1900.mp4",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r28_12-11_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r28_12-11_10.mp4",
+   "hook": "No telescope needed 🔭✨",
+   "opener": "galaxy/g15.mp4@7.70",
+   "text": "No telescope needed 🔭✨\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r29_12-11_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r29_12-11_14.mp4",
+   "hook": "Long winter nights just got better 🌙",
+   "opener": "galaxy/g04.mp4@7.87",
+   "text": "Long winter nights just got better 🌙\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r30_12-11_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r30_12-11_19.mp4",
+   "hook": "Secret Santa idea that wins 🎁",
+   "opener": "galaxy/g09.mp4@4.60",
+   "text": "Secret Santa idea that wins 🎁\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-11_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-11_0900.jpg",
+   "sticker": "Who would you gift this to?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-11_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-11_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-11_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-11_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r31_12-12_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r31_12-12_10.mp4",
+   "hook": "Give someone the stars this Christmas ✨",
+   "opener": "galaxy/g09.mp4@6.90",
+   "text": "Give someone the stars this Christmas ✨\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r32_12-12_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r32_12-12_14.mp4",
+   "hook": "Room vibe: deep space 🪐",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Room vibe: deep space 🪐\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r33_12-12_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r33_12-12_19.mp4",
+   "hook": "When the lights go off... 🌌",
+   "opener": "galaxy/g15.mp4@5.47",
+   "text": "When the lights go off... 🌌\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-12_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-12_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-12_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-12_1300.jpg",
+   "sticker": "Gift idea for teens",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-12_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-12_1900.mp4",
+   "sticker": "Add to your wishlist?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r34_12-13_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r34_12-13_10.mp4",
+   "hook": "The gift they'll show all their friends 📱",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "The gift they'll show all their friends 📱\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r35_12-13_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r35_12-13_14.mp4",
+   "hook": "Grown-ups love this one too 😍",
+   "opener": "galaxy/g14.mp4@6.90",
+   "text": "Grown-ups love this one too 😍\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r36_12-13_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r36_12-13_19.mp4",
+   "hook": "Calm, cozy, cosmic 🌌",
+   "opener": "galaxy/g12.mp4@7.20",
+   "text": "Calm, cozy, cosmic 🌌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-13_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-13_0900.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-13_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-13_1300.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-13_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-13_1900.mp4",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r37_12-14_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r37_12-14_10.mp4",
+   "hook": "Christmas countdown under the stars ⏳✨",
+   "opener": "galaxy/g06.mp4@4.80",
+   "text": "Christmas countdown under the stars ⏳✨\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r38_12-14_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r38_12-14_14.mp4",
+   "hook": "The prettiest ceiling in the house 💜",
+   "opener": "galaxy/g02.mp4@4.80",
+   "text": "The prettiest ceiling in the house 💜\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r39_12-14_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r39_12-14_19.mp4",
+   "hook": "Gamer room upgrade 🎮🌌",
+   "opener": "galaxy/g13.mp4@7.20",
+   "text": "Gamer room upgrade 🎮🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-14_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-14_0900.jpg",
+   "sticker": "Who would you gift this to?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-14_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-14_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-14_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-14_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r40_12-15_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r40_12-15_10.mp4",
+   "hook": "Make bedtime the best part of the day 😴✨",
+   "opener": "galaxy/g03.mp4@6.90",
+   "text": "Make bedtime the best part of the day 😴✨\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r41_12-15_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r41_12-15_14.mp4",
+   "hook": "A sky full of stars, indoors ✨",
+   "opener": "galaxy/g12.mp4@4.80",
+   "text": "A sky full of stars, indoors ✨\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r42_12-15_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r42_12-15_19.mp4",
+   "hook": "This gift glows every night 💫",
+   "opener": "galaxy/g14.mp4@4.60",
+   "text": "This gift glows every night 💫\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-15_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-15_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-15_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-15_1300.jpg",
+   "sticker": "Gift idea for teens",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-15_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-15_1900.mp4",
+   "sticker": "Add to your wishlist?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r43_12-16_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r43_12-16_10.mp4",
+   "hook": "Teen gift idea, approved 👍",
+   "opener": "galaxy/g15.mp4@7.70",
+   "text": "Teen gift idea, approved 👍\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r44_12-16_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r44_12-16_14.mp4",
+   "hook": "Hosting this year? Turn this on 🌌",
+   "opener": "galaxy/g04.mp4@7.87",
+   "text": "Hosting this year? Turn this on 🌌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r45_12-16_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r45_12-16_19.mp4",
+   "hook": "Stocking-sized wow factor 🧦✨",
+   "opener": "galaxy/g09.mp4@4.60",
+   "text": "Stocking-sized wow factor 🧦✨\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-16_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-16_0900.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-16_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-16_1300.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-16_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-16_1900.mp4",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r46_12-17_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r46_12-17_10.mp4",
+   "hook": "Guess what's under the tree 🎁🌌",
+   "opener": "galaxy/g09.mp4@6.90",
+   "text": "Guess what's under the tree 🎁🌌\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r47_12-17_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r47_12-17_14.mp4",
+   "hook": "Christmas gift that wows the whole room 🌌",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Christmas gift that wows the whole room 🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r48_12-17_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r48_12-17_19.mp4",
+   "hook": "Turn any ceiling into a galaxy ✨",
+   "opener": "galaxy/g15.mp4@5.47",
+   "text": "Turn any ceiling into a galaxy ✨\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-17_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-17_0900.jpg",
+   "sticker": "Who would you gift this to?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-17_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-17_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-17_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-17_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r49_12-18_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r49_12-18_10.mp4",
+   "hook": "Lights off. Galaxy on 🌌",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Lights off. Galaxy on 🌌\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r50_12-18_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r50_12-18_14.mp4",
+   "hook": "Who needs a star map? Look up 💫",
+   "opener": "galaxy/g14.mp4@6.90",
+   "text": "Who needs a star map? Look up 💫\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r51_12-18_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r51_12-18_19.mp4",
+   "hook": "The gift teens actually want 🎁",
+   "opener": "galaxy/g12.mp4@7.20",
+   "text": "The gift teens actually want 🎁\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-18_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-18_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-18_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-18_1300.jpg",
+   "sticker": "Gift idea for teens",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-18_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-18_1900.mp4",
+   "sticker": "Add to your wishlist?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r52_12-19_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r52_12-19_10.mp4",
+   "hook": "Gift idea for the kid who has everything 🎁",
+   "opener": "galaxy/g06.mp4@4.80",
+   "text": "Gift idea for the kid who has everything 🎁\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r53_12-19_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r53_12-19_14.mp4",
+   "hook": "Movie night under the stars 🍿🌌",
+   "opener": "galaxy/g02.mp4@4.80",
+   "text": "Movie night under the stars 🍿🌌\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r54_12-19_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r54_12-19_19.mp4",
+   "hook": "Bedroom glow-up for Christmas ✨",
+   "opener": "galaxy/g13.mp4@7.20",
+   "text": "Bedroom glow-up for Christmas ✨\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-19_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-19_0900.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-19_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-19_1300.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-19_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-19_1900.mp4",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r55_12-20_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r55_12-20_10.mp4",
+   "hook": "Our ceiling every night now 💫",
+   "opener": "galaxy/g03.mp4@6.90",
+   "text": "Our ceiling every night now 💫\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r56_12-20_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r56_12-20_14.mp4",
+   "hook": "Gift for the dreamer in your life 💜",
+   "opener": "galaxy/g12.mp4@4.80",
+   "text": "Gift for the dreamer in your life 💜\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r57_12-20_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r57_12-20_19.mp4",
+   "hook": "Santa, bring me this 🎅🌌",
+   "opener": "galaxy/g14.mp4@4.60",
+   "text": "Santa, bring me this 🎅🌌\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-20_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-20_0900.jpg",
+   "sticker": "Who would you gift this to?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-20_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-20_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-20_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-20_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r58_12-21_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r58_12-21_10.mp4",
+   "hook": "The calmest gift on the list 😌",
+   "opener": "galaxy/g15.mp4@7.70",
+   "text": "The calmest gift on the list 😌\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r59_12-21_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r59_12-21_14.mp4",
+   "hook": "From plain ceiling to deep space 🚀",
+   "opener": "galaxy/g04.mp4@7.87",
+   "text": "From plain ceiling to deep space 🚀\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r60_12-21_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r60_12-21_19.mp4",
+   "hook": "The gift that makes everyone look up 🌌",
+   "opener": "galaxy/g09.mp4@4.60",
+   "text": "The gift that makes everyone look up 🌌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-21_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-21_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-21_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-21_1300.jpg",
+   "sticker": "Gift idea for teens",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-21_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-21_1900.mp4",
+   "sticker": "Add to your wishlist?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r61_12-22_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r61_12-22_10.mp4",
+   "hook": "Space lover? This one's for you 🪐",
+   "opener": "galaxy/g09.mp4@6.90",
+   "text": "Space lover? This one's for you 🪐\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r62_12-22_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r62_12-22_14.mp4",
+   "hook": "Kids' room just went intergalactic 🚀",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Kids' room just went intergalactic 🚀\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r63_12-22_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r63_12-22_19.mp4",
+   "hook": "Date night idea for December 💫",
+   "opener": "galaxy/g15.mp4@5.47",
+   "text": "Date night idea for December 💫\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-22_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-22_0900.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-22_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-22_1300.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-22_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-22_1900.mp4",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r64_12-23_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r64_12-23_10.mp4",
+   "hook": "Cozy December nights, galaxy edition 🌌",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Cozy December nights, galaxy edition 🌌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r65_12-23_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r65_12-23_14.mp4",
+   "hook": "Wrap it. Watch their face 🎁😍",
+   "opener": "galaxy/g14.mp4@6.90",
+   "text": "Wrap it. Watch their face 🎁😍\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r66_12-23_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r66_12-23_19.mp4",
+   "hook": "The coziest gift under the tree 🎄🌌",
+   "opener": "galaxy/g12.mp4@7.20",
+   "text": "The coziest gift under the tree 🎄🌌\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-23_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-23_0900.jpg",
+   "sticker": "Who would you gift this to?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-23_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-23_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-23_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-23_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r67_12-24_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r67_12-24_10.mp4",
+   "hook": "Galaxy in a box 📦✨",
+   "opener": "galaxy/g06.mp4@4.80",
+   "text": "Galaxy in a box 📦✨\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r68_12-24_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r68_12-24_14.mp4",
+   "hook": "Stars on the ceiling all winter ❄️🌌",
+   "opener": "galaxy/g02.mp4@4.80",
+   "text": "Stars on the ceiling all winter ❄️🌌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #christmasgift #roomdecor #giftideas",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r69_12-24_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r69_12-24_19.mp4",
+   "hook": "Is this the best gift of 2026? 🏆",
+   "opener": "galaxy/g13.mp4@7.20",
+   "text": "Is this the best gift of 2026? 🏆\nA gift for kids, teens and adults 🎁\n🌌 Galaxy Projector — link in bio\n#galaxylight #bedroomdecor #teengifts #cozyroom #christmas2026",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-24_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-24_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-24_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-24_1300.jpg",
+   "sticker": "Gift idea for teens",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-24_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-24_1900.mp4",
+   "sticker": "Add to your wishlist?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r70_12-25_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r70_12-25_10.mp4",
+   "hook": "Winter nights, galaxy mode 🌌",
+   "opener": "galaxy/g03.mp4@6.90",
+   "text": "Winter nights, galaxy mode 🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r71_12-25_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r71_12-25_14.mp4",
+   "hook": "My new favorite way to unwind 😌",
+   "opener": "galaxy/g12.mp4@4.80",
+   "text": "My new favorite way to unwind 😌\nGalaxy and aurora views for any mood 💜\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r72_12-25_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r72_12-25_19.mp4",
+   "hook": "Bedroom glow-up in one move ✨",
+   "opener": "galaxy/g14.mp4@4.60",
+   "text": "Bedroom glow-up in one move ✨\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-25_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-25_0900.jpg",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-25_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-25_1300.jpg",
+   "sticker": "Your room tonight?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-25_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-25_1900.mp4",
+   "sticker": "Calm mode: on",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r73_12-26_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r73_12-26_10.mp4",
+   "hook": "Look up. Slow down 🌙",
+   "opener": "galaxy/g15.mp4@7.70",
+   "text": "Look up. Slow down 🌙\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r74_12-26_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r74_12-26_14.mp4",
+   "hook": "Movie night, cosmic edition 🍿🌌",
+   "opener": "galaxy/g04.mp4@7.87",
+   "text": "Movie night, cosmic edition 🍿🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r75_12-26_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r75_12-26_19.mp4",
+   "hook": "This is how our nights look now 💫",
+   "opener": "galaxy/g09.mp4@4.60",
+   "text": "This is how our nights look now 💫\nGalaxy and aurora views for any mood 💜\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-26_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-26_0900.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-26_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-26_1300.jpg",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-26_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-26_1900.mp4",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r76_12-27_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r76_12-27_10.mp4",
+   "hook": "Calm room, calm mind 😌",
+   "opener": "galaxy/g09.mp4@6.90",
+   "text": "Calm room, calm mind 😌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r77_12-27_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r77_12-27_14.mp4",
+   "hook": "Space vibes for any room 🪐",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Space vibes for any room 🪐\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r78_12-27_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r78_12-27_19.mp4",
+   "hook": "Reading nook upgrade 📚🌌",
+   "opener": "galaxy/g15.mp4@5.47",
+   "text": "Reading nook upgrade 📚🌌\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-27_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-27_0900.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-27_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-27_1300.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-27_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-27_1900.mp4",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r79_12-28_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r79_12-28_10.mp4",
+   "hook": "Ceiling goals ✨",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Ceiling goals ✨\nGalaxy and aurora views for any mood 💜\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r80_12-28_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r80_12-28_14.mp4",
+   "hook": "Deep space, zero effort 🚀",
+   "opener": "galaxy/g14.mp4@6.90",
+   "text": "Deep space, zero effort 🚀\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r81_12-28_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r81_12-28_19.mp4",
+   "hook": "The coziest light in our home 🌌",
+   "opener": "galaxy/g12.mp4@7.20",
+   "text": "The coziest light in our home 🌌\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-28_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-28_0900.jpg",
+   "sticker": "Your room tonight?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-28_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-28_1300.jpg",
+   "sticker": "Calm mode: on",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-28_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-28_1900.mp4",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r82_12-29_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r82_12-29_10.mp4",
+   "hook": "Night routine, upgraded ✨",
+   "opener": "galaxy/g06.mp4@4.80",
+   "text": "Night routine, upgraded ✨\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r83_12-29_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r83_12-29_14.mp4",
+   "hook": "Stars every single night 🌙",
+   "opener": "galaxy/g02.mp4@4.80",
+   "text": "Stars every single night 🌙\nGalaxy and aurora views for any mood 💜\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r84_12-29_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r84_12-29_19.mp4",
+   "hook": "Cozy season isn't over yet ❄️🌌",
+   "opener": "galaxy/g13.mp4@7.20",
+   "text": "Cozy season isn't over yet ❄️🌌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-29_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-29_0900.jpg",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-29_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-29_1300.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-29_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-29_1900.mp4",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r85_12-30_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r85_12-30_10.mp4",
+   "hook": "Your room, but in outer space 🪐",
+   "opener": "galaxy/g03.mp4@6.90",
+   "text": "Your room, but in outer space 🪐\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r86_12-30_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r86_12-30_14.mp4",
+   "hook": "Turn off the lights and look up 👀",
+   "opener": "galaxy/g12.mp4@4.80",
+   "text": "Turn off the lights and look up 👀\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r87_12-30_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r87_12-30_19.mp4",
+   "hook": "The light that makes winter better ❄️",
+   "opener": "galaxy/g14.mp4@4.60",
+   "text": "The light that makes winter better ❄️\nGalaxy and aurora views for any mood 💜\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-30_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-30_0900.jpg",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-30_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-30_1300.jpg",
+   "sticker": "Galaxy or aurora?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-30_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-30_1900.mp4",
+   "sticker": "Your room tonight?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r88_12-31_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r88_12-31_10.mp4",
+   "hook": "Tiny lamp, huge galaxy 🌌",
+   "opener": "galaxy/g15.mp4@7.70",
+   "text": "Tiny lamp, huge galaxy 🌌\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r89_12-31_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r89_12-31_14.mp4",
+   "hook": "Escape to space without leaving bed 🛏️",
+   "opener": "galaxy/g04.mp4@7.87",
+   "text": "Escape to space without leaving bed 🛏️\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r90_12-31_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r90_12-31_19.mp4",
+   "hook": "Gamer room, galaxy edition 🎮",
+   "opener": "galaxy/g09.mp4@4.60",
+   "text": "Gamer room, galaxy edition 🎮\nPerfect for movie nights and bedtime 🍿\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-31_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-31_0900.jpg",
+   "sticker": "Calm mode: on",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_12-31_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_12-31_1300.jpg",
+   "sticker": "Ceiling goals?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_12-31_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_12-31_1900.mp4",
+   "sticker": "Rate this view 1-10",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r91_01-01_10.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r91_01-01_10.mp4",
+   "hook": "This ceiling never gets old 💜",
+   "opener": "galaxy/g09.mp4@6.90",
+   "text": "This ceiling never gets old 💜\nGalaxy and aurora views for any mood 💜\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r92_01-01_14.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r92_01-01_14.mp4",
+   "hook": "Softest light for the darkest nights 🌙",
+   "opener": "galaxy/g01.mp4@7.20",
+   "text": "Softest light for the darkest nights 🌙\nProjects stars and a galaxy onto your ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#galaxyprojector #starprojector #roomdecor #bedroomdecor #cozyroom",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/reels/r93_01-01_19.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/reels/r93_01-01_19.mp4",
+   "hook": "Space room unlocked 🚀",
+   "opener": "galaxy/g15.mp4@5.47",
+   "text": "Space room unlocked 🚀\nTurns any bedroom into a calm space 😌\n🌌 Galaxy Projector — link in bio\n#galaxylight #aesthetic #roomtransformation #nightroutine #spacevibes",
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_01-01_0900.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_01-01_0900.jpg",
+   "sticker": "Movie night or bedtime?",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/galaxy_dec/stories/p_01-01_1300.jpg",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/p_01-01_1300.jpg",
+   "sticker": "Lights off. Look up.",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/galaxy_dec/stories/v_01-01_1900.mp4",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/2c796c77718adf9bd95f41e07d9384a0d28a5714/media/galaxy_dec/stories/v_01-01_1900.mp4",
+   "sticker": "Tag a space lover",
+   "text": "",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  }
+ ]
+}
