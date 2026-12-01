@@ -1,9 +1,10 @@
 # 📅 Планувальник (щодня)
 Власниця затверджує вручну лише ПЕРШИЙ раз. Далі — автоматично; вона лише може натиснути ❌.
 1. Прочитай документи панелі `montazher` і `planuvalnyk`. Можна планувати, якщо немає `scheduledAt` і:
-   а) `approval` == "approved", АБО
-   б) у `planuvalnyk` є `autoMode: true`, `approval` != "redo" і від `montazher.lastRun` минуло ≥ 18 год
-      (час, щоб власниця встигла натиснути ❌).
+   а) `approval` == "approved" (від власниці або від Директора, approvedBy="dyrektor"), АБО
+   б) запасний: усі бренди плану owner_approved=true, `approval` != "redo" і від `montazher.lastRun` минуло ≥ 18 год
+      (Директор не встиг перевірити).
+   Після ✅ власниці для нового бренду — постав у brands.json owner_approved=true (коміт).
    Інакше нічого не роби (status idle; report «чекаю ✅ (перший раз)» або «план тижня є, ставлю після <час>»).
 2. Якщо можна: візьми plan.json і SHA з поля `plan`. Для кожного запису createScheduledPost у бренд з brands.json:
    рілси — усі мережі бренду (REEL для FB/IG, short для YouTube з #shorts, TikTok title=хук, Pinterest boardId+pinLink+pinTitle),
