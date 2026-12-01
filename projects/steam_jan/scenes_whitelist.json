@@ -1,0 +1,217 @@
+{
+ "_note": "Steam: білий список сцен, перевірено по кадрах кожні 0.5 с (01.12). ВИКЛЮЧЕНО назавжди: s4 11.3-15 (чоловік за кермом), s5 0-3 (розпаковка), s5 12.5-15 (ялинка), s1 0-3 (вікно без бруду).",
+ "action": [
+  {
+   "id": "oven",
+   "src": "s2",
+   "a": 0.08,
+   "b": 3.045,
+   "label": "Oven glass",
+   "strong": true
+  },
+  {
+   "id": "toilet",
+   "src": "s2",
+   "a": 3.205,
+   "b": 6.045,
+   "label": "Toilet ring",
+   "strong": true
+  },
+  {
+   "id": "grout",
+   "src": "s2",
+   "a": 6.205,
+   "b": 9.087,
+   "label": "Tile grout",
+   "strong": true
+  },
+  {
+   "id": "hood",
+   "src": "s2",
+   "a": 9.247,
+   "b": 12.087,
+   "label": "Range hood",
+   "strong": true
+  },
+  {
+   "id": "track",
+   "src": "s2",
+   "a": 12.247,
+   "b": 14.087,
+   "label": "Window track",
+   "strong": false
+  },
+  {
+   "id": "shower",
+   "src": "s1",
+   "a": 3.163,
+   "b": 6.003,
+   "label": "Shower head",
+   "strong": false
+  },
+  {
+   "id": "burner1",
+   "src": "s1",
+   "a": 6.163,
+   "b": 9.003,
+   "label": "Gas burner",
+   "strong": true
+  },
+  {
+   "id": "seat1",
+   "src": "s1",
+   "a": 9.163,
+   "b": 11.337,
+   "label": "Car seat",
+   "strong": false
+  },
+  {
+   "id": "faucet1",
+   "src": "s1",
+   "a": 11.497,
+   "b": 13.253,
+   "label": "Faucet",
+   "strong": false
+  },
+  {
+   "id": "micro",
+   "src": "s3",
+   "a": 0.08,
+   "b": 2.92,
+   "label": "Microwave",
+   "strong": true
+  },
+  {
+   "id": "drain1",
+   "src": "s3",
+   "a": 3.08,
+   "b": 6.003,
+   "label": "Sink drain",
+   "strong": true
+  },
+  {
+   "id": "fridge",
+   "src": "s3",
+   "a": 6.163,
+   "b": 8.962,
+   "label": "Fridge seal",
+   "strong": true
+  },
+  {
+   "id": "handle1",
+   "src": "s3",
+   "a": 9.122,
+   "b": 11.962,
+   "label": "Cabinet handle",
+   "strong": true
+  },
+  {
+   "id": "knob",
+   "src": "s3",
+   "a": 12.122,
+   "b": 14.96,
+   "label": "Stove knob",
+   "strong": true
+  },
+  {
+   "id": "seat2",
+   "src": "s4",
+   "a": 0.08,
+   "b": 2.837,
+   "label": "Car seat",
+   "strong": true
+  },
+  {
+   "id": "glass",
+   "src": "s4",
+   "a": 2.997,
+   "b": 5.753,
+   "label": "Shower glass",
+   "strong": true
+  },
+  {
+   "id": "faucet2",
+   "src": "s4",
+   "a": 5.913,
+   "b": 8.587,
+   "label": "Faucet",
+   "strong": true
+  },
+  {
+   "id": "burner2",
+   "src": "s4",
+   "a": 8.747,
+   "b": 11.503,
+   "label": "Gas burner",
+   "strong": true
+  },
+  {
+   "id": "oven2",
+   "src": "s5",
+   "a": 3.163,
+   "b": 6.295,
+   "label": "Oven glass",
+   "strong": true
+  },
+  {
+   "id": "ovenwipe",
+   "src": "s5",
+   "a": 6.455,
+   "b": 9.17,
+   "label": "Oven glass",
+   "strong": false
+  },
+  {
+   "id": "grout2",
+   "src": "s5",
+   "a": 9.33,
+   "b": 12.503,
+   "label": "Tile grout",
+   "strong": true
+  },
+  {
+   "id": "cooktop",
+   "src": "s6",
+   "a": 0.08,
+   "b": 3.753,
+   "label": "Cooktop",
+   "strong": true
+  },
+  {
+   "id": "drain2",
+   "src": "s6",
+   "a": 3.913,
+   "b": 7.587,
+   "label": "Sink drain",
+   "strong": true
+  },
+  {
+   "id": "door",
+   "src": "s6",
+   "a": 7.747,
+   "b": 11.378,
+   "label": "Cabinet door",
+   "strong": true
+  },
+  {
+   "id": "tile",
+   "src": "s6",
+   "a": 11.538,
+   "b": 14.96,
+   "label": "Backsplash",
+   "strong": true
+  }
+ ],
+ "end": [
+  {
+   "src": "s1",
+   "a": 13.413,
+   "b": 14.96
+  },
+  {
+   "src": "s2",
+   "a": 14.247,
+   "b": 14.96
+  }
+ ]
+}
