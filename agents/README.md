@@ -28,6 +28,6 @@
 | menedzher | menedzher.md | щодня |
 | analityk | analityk.md | неділя |
 | montazher | montazher.md | неділя після аналітика |
-| planuvalnyk | planuvalnyk.md | щодня (діє лише після ✅) |
+| planuvalnyk | planuvalnyk.md | щодня (перший раз після ✅, далі сам, якщо нема ❌) |
 | strateg | strateg.md | понеділок (+ сценарист для нових чернеток) |
 | poshuk, zapusk | poshuk.md, zapusk.md | коли підключено ПК власниці (черга `komp` на панелі) |

@@ -9,5 +9,5 @@
 4. Перевір 3 кадри на 0.3 с (бруд/дія видно, хук читається), перевір, що немає шматків < 1 с.
 5. Збережи план `projects/<бренд>_<період>/plan.json` з усіма полями для Metricool (date, hour, file, text, тип),
    коміт+пуш. НЕ плануй у Metricool.
-6. Панель (id `montazher`): status waiting, report, 3 samples (assets), question «Підходить монтаж <бренд> <дати>?»,
+6. Панель (id `montazher`): status waiting, report, 3 samples (assets), question «Нижче 3 приклади. Якщо щось не так — натисни ❌ до <lastRun+18 год>, інакше Планувальник поставить сам.»,
    і поле `plan` = шлях до plan.json + SHA коміту. Скинь `approval` (видали поле), щоб власниця відповіла заново.
