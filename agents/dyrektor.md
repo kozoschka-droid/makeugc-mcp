@@ -44,3 +44,6 @@
 7. HANDOFF: 1 рядок.
 
 Сам нічого не публікуй і не змінюй у запланованих постах — для цього є Менеджер/Планувальник.
+
+## KPI трафіку (щодня 18:07)
+Shopify: FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_reached_checkout GROUP BY utm_source/referrer_source за вчора і 7 днів. Запиши в картку `dyrektor.kpi` (сесії/день, джерела, кошики, замовлення; мета 200–300/день) і 1 висновок: де просідає і який агент що виправляє. Дивись agents/traffic.md.

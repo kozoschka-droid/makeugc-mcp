@@ -21,3 +21,4 @@
 5. Панель (id `analityk`): короткий звіт по кожному бренду (топ/дно/правило). HANDOFF: 1 рядок на бренд.
 6. Другий TikTok Steam (steam_tt2) — у Metricool його нема: аналітику TikTok Studio робить агент на ПК (черга komp);
    якщо його звіт agents/reports/steam_tt2/*.md є — врахуй у правилах для Steam. Конкуренти — ті самі, що в Steam.
+7. Трафік (agents/traffic.md): Shopify sessions за utm_source/landing_page_path, bounce, кошики; топ-5 що приводять людей; правила для Монтажера.

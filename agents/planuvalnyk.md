@@ -13,3 +13,4 @@
 3. Після всього: у документ `montazher` запиши `scheduledAt`; у свій документ `planuvalnyk` — `autoMode: true`; свій report «заплановано N рілсів і M історій <бренд> <дати>».
    HANDOFF: 1 рядок.
 4. Якщо approval == "redo": нічого не плануй; додай у документ `montazher` поле `redoNote` = approvalNote (монтажер врахує).
+6. Трафік: ставити пости з посиланнями+UTM (agents/traffic.md); Pinterest 6–10 пінів/день/бренд; pinLink — сторінка товару (не головна).
