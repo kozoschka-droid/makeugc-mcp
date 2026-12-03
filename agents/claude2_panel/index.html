@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Агенти Claude 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: робочий пульт, коротко, по-діловому, для одного пальця на телефоні.
+   IDEA: диспетчерський бланк — пишеш завдання, ставиш виконавця, відриваєш і віддаєш.
+   PICTURE: саме поле завдання з кнопкою «Запустити» — велике, перше на екрані.
+   COLOUR and TYPE: алюміній #e9eaec, чорне чорнило, помаранчевий #ff4f00 — лише для дії; Geist.
+   LAYOUT: одна колонка до 720px; бланк зверху, далі картки агентів, внизу журнал запусків. */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#fff,#1d1f22);--ink:light-dark(#121315,#ecedef);--mute:light-dark(#5d6168,#9ba0a8);--line:light-dark(#d3d5d9,#2c2f34);--acc:#ff4f00;--ok:light-dark(#1d6b3a,#5fd08a);--warn:light-dark(#8a5a00,#f3b443);--err:light-dark(#a3221a,#ff7a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:20px max(4vw,14px) 48px}
+h1{font-size:32px;line-height:1.05;margin:4px 0 4px;font-weight:600;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.slip{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
+.tarea{position:relative}
+textarea{width:100%;min-height:220px;resize:vertical;border:1px solid var(--line);border-radius:12px;padding:14px 14px 56px;font:16px/1.5 inherit;font-family:inherit;background:transparent;color:var(--ink)}
+textarea:focus,select:focus,button:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 55%,transparent);outline-offset:1px}
+.mic{position:absolute;right:10px;bottom:10px;height:44px;min-width:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px inherit;font-family:inherit;display:none;align-items:center;gap:8px;cursor:pointer}
+.mic.on{display:flex}.mic.live{background:var(--acc);color:#fff;border-color:var(--acc)}
+.mic svg{width:18px;height:18px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:12px;align-items:end}
+select{width:100%;height:52px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font:16px inherit;font-family:inherit;background:var(--card);color:var(--ink)}
+.go{height:52px;padding:0 22px;border:0;border-radius:12px;background:var(--acc);color:#fff;font:600 17px inherit;font-family:inherit;cursor:pointer}
+.go:disabled{opacity:.5;cursor:default}
+.msg{margin:10px 0 0;font-size:15px;min-height:1.5em}
+.msg.ok{color:var(--ok)}.msg.err{color:var(--err)}
+h2{font-size:20px;margin:28px 0 10px;font-weight:600}
+.cards{display:grid;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px}
+.ch{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.cn{font-weight:600;font-size:17px}
+.st{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.st.idle{color:var(--mute)}.st.queued,.st.working{color:var(--acc)}.st.done{color:var(--ok)}.st.waiting{color:var(--warn)}.st.error{color:var(--err)}
+.cd{color:var(--mute);font-size:14px;margin:4px 0 8px}
+.rep{white-space:pre-wrap;font-size:15px;margin:0}
+.meta{color:var(--mute);font-size:13px;margin-top:8px}
+.q{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--warn) 14%,transparent);font-size:15px}
+.links a{color:var(--ink);font-size:14px;margin-right:12px;overflow-wrap:anywhere}
+.pick{margin-top:10px;height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px inherit;font-family:inherit;cursor:pointer}
+.log{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.log li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+.log b{font-weight:600}
+.note{color:var(--mute);font-size:13px;margin-top:22px}
+.empty{color:var(--mute);font-size:15px}
+@media(prefers-reduced-motion:no-preference){.mic.live{animation:p 1.2s ease-in-out infinite}@keyframes p{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 25%,transparent)}}}
+@media(max-width:600px){h1{font-size:28px}.row{grid-template-columns:minmax(0,1fr)}.go{width:100%}textarea{min-height:200px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Агенти Claude 2</h1>
+  <p class="sub">Напиши або надиктуй список, обери агента й натисни «Запустити». Агент працює лише за цим списком.</p>
+
+  <form class="slip" id="f">
+    <label for="task">Список завдань</label>
+    <div class="tarea">
+      <textarea id="task" placeholder="Напр.: 1) знайди 8 товарів до Валентина… 2) …"></textarea>
+      <button type="button" class="mic" id="mic" aria-label="Диктувати">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span id="micT">Диктувати</span>
+      </button>
+    </div>
+    <div class="row">
+      <div><label for="agent">Агент</label><select id="agent"></select></div>
+      <button class="go" id="go" type="submit">Запустити</button>
+    </div>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+
+  <h2>Агенти</h2>
+  <div class="cards" id="cards"><p class="empty">Завантажую…</p></div>
+
+  <h2>Останні запуски</h2>
+  <ul class="log" id="log"><li class="empty">Ще не було запусків.</li></ul>
+
+  <p class="note">Монтаж відео і планування в Metricool робить Claude 1 — тут їх немає. У Shopify агенти лише пропонують. Результати також у «СПІЛЬНИЙ СПИСОК» і HANDOFF.</p>
+</div>
+<script>
+{
+const AG=[
+ {id:"doslidnyk",name:"Дослідник товарів",d:"Нові товари, постачальник CJ/AliExpress, відео конкурентів → таблиця «Пошук товарів»"},
+ {id:"analityk",name:"Аналітик",d:"Shopify + Metricool: трафік, країни, топ і дно постів → agents/reports/"},
+ {id:"scenaryst",name:"Сценарист і стратег",d:"Хуки для США, сценарії, аудит сторінок Shopify (лише пропозиції)"},
+ {id:"zapusk",name:"Запуск товару",d:"Конкуренти → сторінка DRAFT → список медіа (agents/zapusk.md)"},
+ {id:"pk",name:"Агент на ПК",d:"Черга komp: TikTok Studio, Business Suite, коментарі, Higgsfield"}
+];
+const SERVER="Claude Code Remote";
+const $=s=>document.getElementById(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ST={idle:"чекає",queued:"запущено",working:"працює",done:"готово",waiting:"питання",error:"помилка"};
+let data={},db=null,mcp=null,srv=SERVER;
+$("agent").innerHTML=AG.map(a=>`<option value="${a.id}">${esc(a.name)}</option>`).join("");
+try{const s=localStorage.getItem("c2draft");if(s)$("task").value=s;const a=localStorage.getItem("c2agent");if(a)$("agent").value=a}catch(e){}
+let saveT;$("task").addEventListener("input",()=>{clearTimeout(saveT);saveT=setTimeout(()=>{try{localStorage.setItem("c2draft",$("task").value)}catch(e){}},400)});
+$("agent").addEventListener("change",()=>{try{localStorage.setItem("c2agent",$("agent").value)}catch(e){}});
+const fmt=t=>{if(!t)return"";const d=new Date(t);return isNaN(d)?String(t):d.toLocaleString("uk-UA",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})};
+function render(){
+  $("cards").innerHTML=AG.map(a=>{const x=data[a.id]||{};const st=ST[x.status]?x.status:"idle";
+    const links=Array.isArray(x.links)?x.links.filter(l=>l&&/^https:\/\//.test(l.url||"")).map(l=>`<a href="${esc(l.url)}">${esc(l.label||"посилання")}</a>`).join(""):"";
+    return `<div class="card"><div class="ch"><span class="cn">${esc(a.name)}</span><span class="st ${st}">${ST[st]}</span></div>
+    <div class="cd">${esc(a.d)}</div>
+    ${x.report?`<p class="rep">${esc(x.report)}</p>`:`<p class="empty">Звіту ще немає.</p>`}
+    ${x.question?`<div class="q">❓ ${esc(x.question)}</div>`:""}
+    ${links?`<div class="links">${links}</div>`:""}
+    <div class="meta">${x.lastRun?"Останній запуск: "+esc(fmt(x.lastRun)):""}${x.triggerId?"":" · розклад не підключено"}</div>
+    <button class="pick" data-id="${a.id}" type="button">Дати завдання</button></div>`}).join("");
+}
+$("cards").addEventListener("click",e=>{const b=e.target.closest(".pick");if(!b)return;$("agent").value=b.dataset.id;$("task").focus();window.scrollTo({top:0,behavior:"smooth"})});
+render();
+function msg(t,k){const m=$("msg");m.textContent=t;m.className="msg "+(k||"")}
+(async()=>{
+  db=await claude.use("db");
+  if(!db){$("cards").insertAdjacentHTML("afterbegin",'<p class="empty">Дані агентів недоступні в цьому перегляді.</p>');return}
+  const lt=setTimeout(()=>msg("Дані ще не завантажились — перевір інтернет.","err"),10000);
+  db.collection("agents2").onSnapshot(s=>{if(!s.metadata.fromCache)clearTimeout(lt);data={};s.docs.forEach(d=>data[d.id]=d.data()||{});render()},e=>{clearTimeout(lt);msg("Помилка даних: "+e.code,"err")});
+  db.collection("runs").orderBy("at","desc").limit(10).onSnapshot(s=>{
+    $("log").innerHTML=s.empty?'<li class="empty">Ще не було запусків.</li>':s.docs.map(d=>{const r=d.data()||{};const a=AG.find(x=>x.id===r.agent);
+      return `<li><b>${esc(a?a.name:r.agent)}</b> · ${esc(fmt(r.at))} · ${esc(r.ok?"запущено":"не вдалося")}<br>${esc(String(r.task||"").slice(0,160))}</li>`}).join("")},()=>{});
+})();
+(async()=>{
+  mcp=await claude.use("mcp");
+  if(!mcp)return;
+  try{const l=await mcp.listTools();const s=(l.servers||[]).find(x=>(x.tools||[]).some(t=>t.name==="fire_trigger"));if(s)srv=s.server}catch(e){}
+})();
+(async()=>{
+  const d=await claude.use("dictation");if(!d)return;
+  const b=$("mic"),t=$("micT");b.classList.add("on");let live=false,base="";
+  d.onPartial(({text})=>{$("task").value=base+text});
+  d.onFinal(({text})=>{base=base+text+" ";$("task").value=base});
+  d.onState(({state})=>{live=state==="listening";b.classList.toggle("live",live);t.textContent=live?"Стоп":"Диктувати";if(!live){try{localStorage.setItem("c2draft",$("task").value)}catch(e){}}});
+  b.addEventListener("click",()=>{if(live){d.stop().catch(()=>{});return}
+    base=$("task").value;if(base&&!/\s$/.test(base))base+=" ";
+    d.start().catch(e=>{if(e&&e.code==="not_granted"){b.classList.remove("on");msg("Мікрофон не дозволено — можна писати текстом.","err")}})});
+})();
+const ERR={server_not_connected:"Конектор «Claude Code Remote» не підключено. Додай у claude.ai → Налаштування → Конектори.",needs_reauth:"Перепідключи «Claude Code Remote» у claude.ai → Налаштування → Конектори.",not_in_manifest:"Сторінці не дозволено запускати агентів — дозволь доступ і спробуй ще раз.",approval_required:"Потрібен твій дозвіл — натисни «Запустити» ще раз і дозволь.",blocked_by_policy:"Запуск заблоковано політикою організації.",server_unavailable:"Сервер не відповів. Перевір картку агента, перш ніж запускати знову."};
+$("f").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const id=$("agent").value,a=AG.find(x=>x.id===id),task=$("task").value.trim(),x=data[id]||{};
+  if(!task){msg("Спершу напиши список завдань.","err");$("task").focus();return}
+  if(!x.triggerId){msg("Для цього агента ще немає розкладу.","err");return}
+  if(!mcp){msg("Запуск недоступний у цьому перегляді — відкрий сторінку в claude.ai.","err");return}
+  $("go").disabled=true;msg("Запускаю «"+a.name+"»…");
+  const at=new Date().toISOString();let ok=false;
+  try{
+    await mcp.callTool(srv,"fire_trigger",{trigger_id:x.triggerId,text:"СПИСОК ЗАВДАНЬ ВІД ВЛАСНИЦІ:\n"+task});
+    ok=true;msg("Готово: «"+a.name+"» запущено. Звіт з’явиться в картці.","ok");
+    $("task").value="";try{localStorage.removeItem("c2draft")}catch(e){}
+  }catch(err){msg(ERR[err&&err.code]||("Не вдалося запустити: "+((err&&err.message)||"невідома помилка")),"err")}
+  $("go").disabled=false;
+  if(db){try{await db.collection("runs").add({agent:id,task,at,ok});if(ok)await db.doc("agents2/"+id).update({status:"queued",lastRun:at,lastTask:task})}catch(e){}}
+});
+}
+</script>
+</body>
+</html>
