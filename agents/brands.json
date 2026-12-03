@@ -48,7 +48,8 @@
     "Перший кадр рілса — бруд крупним планом (STRONG у gen_reels.py); хук відповідає першому кадру.",
     "Кожен шматок — лише одна сцена сирого відео (snap у gen_reels.py), без спалахів < 1 с.",
     "Історії — стиль «стікери» (gen_highlights.py), 3 на день IG+FB.",
-    "Без цін у текстах. Факти: лише вода, без хімії, ручний, насадки."
+    "Без цін у текстах. Факти: лише вода, без хімії, ручний, насадки.",
+    "США-підказки (03.12): аудиторія IG зараз не з США (Туреччина/Італія/Іспанія) — додавати американські деталі, слова й хештеги; див. agents/traffic.md §7."
    ],
    "competitors_ig": [
     "thecarsden88",
@@ -99,7 +100,8 @@
    "scheduled_until": "2027-01-08",
    "style_rules": [
     "Аналітика 23–29.11: перший кадр — ДІЯ крупним планом (наливають воду/олію, знімають плівку, камін ще не горить) + хук-цікавість. Не починати з загального плану кімнати з ялинкою.",
-    "Без олій у кадрі як головного героя не показувати брендів; ціна в тексті не обов'язкова."
+    "Без олій у кадрі як головного героя не показувати брендів; ціна в тексті не обов'язкова.",
+    "США-підказки (03.12): аудиторія IG зараз не з США (Туреччина/Італія/Іспанія) — додавати американські деталі, слова й хештеги; див. agents/traffic.md §7."
    ],
    "competitors_ig": [],
    "drive_folder": "Google Drive: Luvinor/Відео по товарах/Aromatherapy Flame Machine (камін) (id 1UCSap0seBLAc20MDeGvsnWqAz5WMS6VO) — сирі відео в підпапці Video",
@@ -125,7 +127,10 @@
    },
    "timezone": "America/Chicago",
    "owner_approved": true,
-   "scheduled_until": "2027-01-08"
+   "scheduled_until": "2027-01-08",
+   "style_rules": [
+    "США-підказки (03.12): аудиторія IG зараз не з США (Туреччина/Італія/Іспанія) — додавати американські деталі, слова й хештеги; див. agents/traffic.md §7."
+   ]
   },
   {
    "id": "santa",
@@ -153,7 +158,10 @@
    },
    "timezone": "America/Chicago",
    "drive_folder": "Google Drive: Luvinor/Відео по товарах/Bubble Blowing Santa (Санта з бульбашками) (id 1PG2TWv2KFMwHPqmBT1yBqGXzhC_LzxRC) — сирі відео в підпапці Video",
-   "owner_approved": true
+   "owner_approved": true,
+   "style_rules": [
+    "США-підказки (03.12): аудиторія IG зараз не з США (Туреччина/Італія/Іспанія) — додавати американські деталі, слова й хештеги; див. agents/traffic.md §7."
+   ]
   },
   {
    "id": "christmaslight",
@@ -182,7 +190,10 @@
    },
    "timezone": "America/Chicago",
    "drive_folder": "Google Drive: Luvinor/Відео по товарах/Magic Trail Wall Light (стіна) (id 1nEpdbJnM6EWM7Fp0ur9ZiragRLT09yPK) — сирі відео в підпапці Video",
-   "owner_approved": true
+   "owner_approved": true,
+   "style_rules": [
+    "США-підказки (03.12): аудиторія IG зараз не з США (Туреччина/Італія/Іспанія) — додавати американські деталі, слова й хештеги; див. agents/traffic.md §7."
+   ]
   },
   {
    "id": "galaxy",
@@ -210,7 +221,10 @@
    },
    "timezone": "America/Chicago",
    "drive_folder": "Google Drive: Luvinor/Відео по товарах/Sky Projector Lamp (галактичний проєктор) (id 18ajzIM092R8AT4W-O6PvdJol4fEmh-q_) — сирі відео в підпапці Video",
-   "owner_approved": true
+   "owner_approved": true,
+   "style_rules": [
+    "США-підказки (03.12): аудиторія IG зараз не з США (Туреччина/Італія/Іспанія) — додавати американські деталі, слова й хештеги; див. agents/traffic.md §7."
+   ]
   },
   {
    "id": "curtain",
