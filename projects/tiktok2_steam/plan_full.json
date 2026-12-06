@@ -3512,5 +3512,880 @@
    }
   ],
   "audio": "none"
+ },
+ {
+  "n": 85,
+  "date": "2026-12-29",
+  "time_chicago": "10:00",
+  "file": "media/steam/tiktok2/tt2_85_12-29_10.mp4",
+  "phrase": "Handles everyone touched",
+  "caption": "Handles everyone touched\nNo chemicals, just steam 💨 Link in bio 👆\n#steamcleaning #cleantok #oddlysatisfying #cleaninghacks",
+  "rhythm": "HSSS",
+  "pieces": [
+   {
+    "src": "s3",
+    "a": 9.122,
+    "speed": 1.1,
+    "dur": 2.58,
+    "scene": "handle1"
+   },
+   {
+    "src": "s5",
+    "a": 10.721,
+    "speed": 1.1,
+    "dur": 1.62,
+    "scene": "grout2"
+   },
+   {
+    "src": "s5",
+    "a": 7.154,
+    "speed": 1.2,
+    "dur": 1.68,
+    "scene": "ovenwipe"
+   },
+   {
+    "src": "s3",
+    "a": 4.32,
+    "speed": 1.1,
+    "dur": 1.53,
+    "scene": "drain1"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 86,
+  "date": "2026-12-29",
+  "time_chicago": "14:00",
+  "file": "media/steam/tiktok2/tt2_86_12-29_14.mp4",
+  "phrase": "Knob grease after holidays",
+  "caption": "Knob grease after holidays\nNo chemicals, just steam 💨 Link in bio 👆\n#resetroutine #steamcleaning #oddlysatisfying #cleaningtok #grime",
+  "rhythm": "HSL",
+  "pieces": [
+   {
+    "src": "s3",
+    "a": 12.122,
+    "speed": 1.1,
+    "dur": 2.58,
+    "scene": "knob"
+   },
+   {
+    "src": "s5",
+    "a": 4.483,
+    "speed": 1.2,
+    "dur": 1.51,
+    "scene": "oven2"
+   },
+   {
+    "src": "s4",
+    "a": 5.913,
+    "speed": 1.133,
+    "dur": 2.36,
+    "scene": "faucet2"
+   },
+   {
+    "src": "s1",
+    "a": 13.413,
+    "speed": 1.0,
+    "dur": 1.55,
+    "scene": "end"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 87,
+  "date": "2026-12-29",
+  "time_chicago": "19:00",
+  "file": "media/steam/tiktok2/tt2_87_12-29_19.mp4",
+  "phrase": "Faucet crust, January fix",
+  "caption": "Faucet crust, January fix\nNo chemicals, just steam 💨 Link in bio 👆\n#cleanwithme #steamcleaner #nochemicals #cleaningtiktok",
+  "rhythm": "HLSS",
+  "pieces": [
+   {
+    "src": "s4",
+    "a": 5.913,
+    "speed": 1.1,
+    "dur": 2.43,
+    "scene": "faucet2"
+   },
+   {
+    "src": "s4",
+    "a": 0.08,
+    "speed": 1.073,
+    "dur": 2.57,
+    "scene": "seat2"
+   },
+   {
+    "src": "s2",
+    "a": 4.455,
+    "speed": 1.0,
+    "dur": 1.59,
+    "scene": "toilet"
+   },
+   {
+    "src": "s4",
+    "a": 9.798,
+    "speed": 1.1,
+    "dur": 1.55,
+    "scene": "burner2"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 88,
+  "date": "2026-12-30",
+  "time_chicago": "10:00",
+  "file": "media/steam/tiktok2/tt2_88_12-30_10.mp4",
+  "phrase": "Leftovers splatter fix",
+  "caption": "Leftovers splatter fix\nNo chemicals, just steam 💨 Link in bio 👆\n#cleanwithme #steamcleaner #nochemicals #cleaningtiktok",
+  "rhythm": "HSL",
+  "pieces": [
+   {
+    "src": "s3",
+    "a": 0.08,
+    "speed": 1.1,
+    "dur": 2.58,
+    "scene": "micro"
+   },
+   {
+    "src": "s6",
+    "a": 1.883,
+    "speed": 1.1,
+    "dur": 1.7,
+    "scene": "cooktop"
+   },
+   {
+    "src": "s3",
+    "a": 6.163,
+    "speed": 1.029,
+    "dur": 2.72,
+    "scene": "fridge"
+   },
+   {
+    "src": "s1",
+    "a": 13.413,
+    "speed": 1.0,
+    "dur": 1.55,
+    "scene": "end"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 89,
+  "date": "2026-12-30",
+  "time_chicago": "14:00",
+  "file": "media/steam/tiktok2/tt2_89_12-30_14.mp4",
+  "phrase": "Post-party sink check",
+  "caption": "Post-party sink check\nNo chemicals, just steam 💨 Link in bio 👆\n#bathroomcleaning #steamcleaning #deepcleaning #satisfying #cleantok",
+  "rhythm": "HLSS",
+  "pieces": [
+   {
+    "src": "s3",
+    "a": 3.08,
+    "speed": 1.1,
+    "dur": 2.65,
+    "scene": "drain1"
+   },
+   {
+    "src": "s6",
+    "a": 0.08,
+    "speed": 1.2,
+    "dur": 2.71,
+    "scene": "cooktop"
+   },
+   {
+    "src": "s3",
+    "a": 13.134,
+    "speed": 1.1,
+    "dur": 1.66,
+    "scene": "knob"
+   },
+   {
+    "src": "s4",
+    "a": 3.983,
+    "speed": 1.0,
+    "dur": 1.77,
+    "scene": "glass"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 90,
+  "date": "2026-12-30",
+  "time_chicago": "19:00",
+  "file": "media/steam/tiktok2/tt2_90_12-30_19.mp4",
+  "phrase": "Cabinet grease, wiped clean",
+  "caption": "Cabinet grease, wiped clean\nNo chemicals, just steam 💨 Link in bio 👆\n#kitchencleaning #steamclean #grimeremoval #cleantok",
+  "rhythm": "HLSLS",
+  "pieces": [
+   {
+    "src": "s6",
+    "a": 7.747,
+    "speed": 1.135,
+    "dur": 3.2,
+    "scene": "door"
+   },
+   {
+    "src": "s1",
+    "a": 9.163,
+    "speed": 1.0,
+    "dur": 2.17,
+    "scene": "seat1"
+   },
+   {
+    "src": "s3",
+    "a": 7.136,
+    "speed": 1.1,
+    "dur": 1.66,
+    "scene": "fridge"
+   },
+   {
+    "src": "s2",
+    "a": 9.311,
+    "speed": 1.2,
+    "dur": 2.25,
+    "scene": "hood"
+   },
+   {
+    "src": "s6",
+    "a": 13.123,
+    "speed": 1.1,
+    "dur": 1.67,
+    "scene": "tile"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 91,
+  "date": "2026-12-31",
+  "time_chicago": "10:00",
+  "file": "media/steam/tiktok2/tt2_91_12-31_10.mp4",
+  "phrase": "Drain gunk, year's end",
+  "caption": "Drain gunk, year's end\nNo chemicals, just steam 💨 Link in bio 👆\n#kitchencleaning #steamclean #grimeremoval #cleantok",
+  "rhythm": "HLSS",
+  "pieces": [
+   {
+    "src": "s6",
+    "a": 3.913,
+    "speed": 1.148,
+    "dur": 3.2,
+    "scene": "drain2"
+   },
+   {
+    "src": "s1",
+    "a": 9.163,
+    "speed": 1.0,
+    "dur": 2.17,
+    "scene": "seat1"
+   },
+   {
+    "src": "s3",
+    "a": 0.784,
+    "speed": 1.2,
+    "dur": 1.78,
+    "scene": "micro"
+   },
+   {
+    "src": "s5",
+    "a": 10.699,
+    "speed": 1.1,
+    "dur": 1.64,
+    "scene": "grout2"
+   },
+   {
+    "src": "s1",
+    "a": 13.413,
+    "speed": 1.0,
+    "dur": 1.55,
+    "scene": "end"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 92,
+  "date": "2026-12-31",
+  "time_chicago": "14:00",
+  "file": "media/steam/tiktok2/tt2_92_12-31_14.mp4",
+  "phrase": "Fridge seal, fresh start",
+  "caption": "Fridge seal, fresh start\nNo chemicals, just steam 💨 Link in bio 👆\n#cleaningmotivation #steamcleaner #satisfyingclean #cleantok #homereset",
+  "rhythm": "HLSLS",
+  "pieces": [
+   {
+    "src": "s3",
+    "a": 6.163,
+    "speed": 1.1,
+    "dur": 2.54,
+    "scene": "fridge"
+   },
+   {
+    "src": "s2",
+    "a": 9.247,
+    "speed": 1.2,
+    "dur": 2.27,
+    "scene": "hood"
+   },
+   {
+    "src": "s1",
+    "a": 7.133,
+    "speed": 1.1,
+    "dur": 1.7,
+    "scene": "burner1"
+   },
+   {
+    "src": "s6",
+    "a": 7.747,
+    "speed": 1.2,
+    "dur": 2.65,
+    "scene": "door"
+   },
+   {
+    "src": "s1",
+    "a": 11.503,
+    "speed": 1.0,
+    "dur": 1.75,
+    "scene": "faucet1"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 93,
+  "date": "2026-12-31",
+  "time_chicago": "19:00",
+  "file": "media/steam/tiktok2/tt2_93_12-31_19.mp4",
+  "phrase": "Cooktop after New Year's Eve",
+  "caption": "Cooktop after New Year's Eve\nNo chemicals, just steam 💨 Link in bio 👆\n#steamcleaning #cleantok #oddlysatisfying #cleaninghacks",
+  "rhythm": "HSSLSS",
+  "pieces": [
+   {
+    "src": "s6",
+    "a": 0.08,
+    "speed": 1.148,
+    "dur": 3.2,
+    "scene": "cooktop"
+   },
+   {
+    "src": "s6",
+    "a": 9.778,
+    "speed": 1.0,
+    "dur": 1.6,
+    "scene": "door"
+   },
+   {
+    "src": "s3",
+    "a": 4.323,
+    "speed": 1.0,
+    "dur": 1.68,
+    "scene": "drain1"
+   },
+   {
+    "src": "s4",
+    "a": 5.913,
+    "speed": 1.143,
+    "dur": 2.34,
+    "scene": "faucet2"
+   },
+   {
+    "src": "s6",
+    "a": 13.43,
+    "speed": 1.0,
+    "dur": 1.53,
+    "scene": "tile"
+   },
+   {
+    "src": "s5",
+    "a": 4.469,
+    "speed": 1.1,
+    "dur": 1.66,
+    "scene": "oven2"
+   },
+   {
+    "src": "s1",
+    "a": 13.413,
+    "speed": 1.0,
+    "dur": 1.55,
+    "scene": "end"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 94,
+  "date": "2027-01-01",
+  "time_chicago": "10:00",
+  "file": "media/steam/tiktok2/tt2_94_01-01_10.mp4",
+  "phrase": "Oven door, year-end edition",
+  "caption": "Oven door, year-end edition\nNo chemicals, just steam 💨 Link in bio 👆\n#steamcleaning #cleantok #oddlysatisfying #cleaninghacks",
+  "rhythm": "HLSLS",
+  "pieces": [
+   {
+    "src": "s2",
+    "a": 0.08,
+    "speed": 1.1,
+    "dur": 2.69,
+    "scene": "oven"
+   },
+   {
+    "src": "s2",
+    "a": 6.205,
+    "speed": 1.144,
+    "dur": 2.52,
+    "scene": "grout"
+   },
+   {
+    "src": "s4",
+    "a": 7.077,
+    "speed": 1.0,
+    "dur": 1.51,
+    "scene": "faucet2"
+   },
+   {
+    "src": "s6",
+    "a": 11.538,
+    "speed": 1.2,
+    "dur": 2.46,
+    "scene": "tile"
+   },
+   {
+    "src": "s6",
+    "a": 1.677,
+    "speed": 1.2,
+    "dur": 1.73,
+    "scene": "cooktop"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 95,
+  "date": "2027-01-01",
+  "time_chicago": "14:00",
+  "file": "media/steam/tiktok2/tt2_95_01-01_14.mp4",
+  "phrase": "Shower glass, new year clear",
+  "caption": "Shower glass, new year clear\nNo chemicals, just steam 💨 Link in bio 👆\n#resetroutine #steamcleaning #oddlysatisfying #cleaningtok #grime",
+  "rhythm": "HSSLSS",
+  "pieces": [
+   {
+    "src": "s4",
+    "a": 2.997,
+    "speed": 1.1,
+    "dur": 2.5,
+    "scene": "glass"
+   },
+   {
+    "src": "s3",
+    "a": 7.352,
+    "speed": 1.0,
+    "dur": 1.61,
+    "scene": "fridge"
+   },
+   {
+    "src": "s1",
+    "a": 9.767,
+    "speed": 1.0,
+    "dur": 1.57,
+    "scene": "seat1"
+   },
+   {
+    "src": "s5",
+    "a": 9.501,
+    "speed": 1.2,
+    "dur": 2.36,
+    "scene": "grout2"
+   },
+   {
+    "src": "s3",
+    "a": 13.068,
+    "speed": 1.1,
+    "dur": 1.72,
+    "scene": "knob"
+   },
+   {
+    "src": "s1",
+    "a": 4.221,
+    "speed": 1.1,
+    "dur": 1.62,
+    "scene": "shower"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 96,
+  "date": "2027-01-01",
+  "time_chicago": "19:00",
+  "file": "media/steam/tiktok2/tt2_96_01-01_19.mp4",
+  "phrase": "Toilet rim, no brush",
+  "caption": "Toilet rim, no brush\nNo chemicals, just steam 💨 Link in bio 👆\n#cleanwithme #steamcleaner #nochemicals #cleaningtiktok",
+  "rhythm": "HLL",
+  "pieces": [
+   {
+    "src": "s2",
+    "a": 3.205,
+    "speed": 1.1,
+    "dur": 2.58,
+    "scene": "toilet"
+   },
+   {
+    "src": "s6",
+    "a": 3.913,
+    "speed": 1.2,
+    "dur": 2.5,
+    "scene": "drain2"
+   },
+   {
+    "src": "s3",
+    "a": 0.08,
+    "speed": 1.048,
+    "dur": 2.71,
+    "scene": "micro"
+   },
+   {
+    "src": "s1",
+    "a": 13.413,
+    "speed": 1.0,
+    "dur": 1.55,
+    "scene": "end"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 97,
+  "date": "2027-01-02",
+  "time_chicago": "10:00",
+  "file": "media/steam/tiktok2/tt2_97_01-02_10.mp4",
+  "phrase": "Grout before guests",
+  "caption": "Grout before guests\nNo chemicals, just steam 💨 Link in bio 👆\n#cleanwithme #steamcleaner #nochemicals #cleaningtiktok",
+  "rhythm": "HSSLSS",
+  "pieces": [
+   {
+    "src": "s2",
+    "a": 6.205,
+    "speed": 1.1,
+    "dur": 2.61,
+    "scene": "grout"
+   },
+   {
+    "src": "s2",
+    "a": 12.247,
+    "speed": 1.064,
+    "dur": 1.73,
+    "scene": "track"
+   },
+   {
+    "src": "s3",
+    "a": 10.191,
+    "speed": 1.1,
+    "dur": 1.61,
+    "scene": "handle1"
+   },
+   {
+    "src": "s6",
+    "a": 0.447,
+    "speed": 1.2,
+    "dur": 2.45,
+    "scene": "cooktop"
+   },
+   {
+    "src": "s3",
+    "a": 13.156,
+    "speed": 1.1,
+    "dur": 1.64,
+    "scene": "knob"
+   },
+   {
+    "src": "s3",
+    "a": 4.293,
+    "speed": 1.0,
+    "dur": 1.71,
+    "scene": "drain1"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 98,
+  "date": "2027-01-02",
+  "time_chicago": "14:00",
+  "file": "media/steam/tiktok2/tt2_98_01-02_14.mp4",
+  "phrase": "Road trip car seat",
+  "caption": "Road trip car seat\nNo chemicals, just steam 💨 Link in bio 👆\n#bathroomcleaning #steamcleaning #deepcleaning #satisfying #cleantok",
+  "rhythm": "HLL",
+  "pieces": [
+   {
+    "src": "s4",
+    "a": 0.08,
+    "speed": 1.1,
+    "dur": 2.5,
+    "scene": "seat2"
+   },
+   {
+    "src": "s2",
+    "a": 6.205,
+    "speed": 1.048,
+    "dur": 2.75,
+    "scene": "grout"
+   },
+   {
+    "src": "s2",
+    "a": 0.116,
+    "speed": 1.2,
+    "dur": 2.41,
+    "scene": "oven"
+   },
+   {
+    "src": "s1",
+    "a": 13.413,
+    "speed": 1.0,
+    "dur": 1.55,
+    "scene": "end"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 99,
+  "date": "2027-01-02",
+  "time_chicago": "19:00",
+  "file": "media/steam/tiktok2/tt2_99_01-02_19.mp4",
+  "phrase": "Last grime of 2026",
+  "caption": "Last grime of 2026\nNo chemicals, just steam 💨 Link in bio 👆\n#kitchencleaning #steamclean #grimeremoval #cleantok",
+  "rhythm": "HT",
+  "pieces": [
+   {
+    "src": "s5",
+    "a": 3.163,
+    "speed": 1.1,
+    "dur": 2.84,
+    "scene": "oven2"
+   },
+   {
+    "src": "s5",
+    "a": 6.455,
+    "speed": 1.073,
+    "dur": 2.52,
+    "scene": "ovenwipe"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 100,
+  "date": "2027-01-03",
+  "time_chicago": "10:00",
+  "file": "media/steam/tiktok2/tt2_100_01-03_10.mp4",
+  "phrase": "Hood filter grease",
+  "caption": "Hood filter grease\nNo chemicals, just steam 💨 Link in bio 👆\n#kitchencleaning #steamclean #grimeremoval #cleantok",
+  "rhythm": "HLL",
+  "pieces": [
+   {
+    "src": "s2",
+    "a": 9.247,
+    "speed": 1.1,
+    "dur": 2.58,
+    "scene": "hood"
+   },
+   {
+    "src": "s5",
+    "a": 3.241,
+    "speed": 1.2,
+    "dur": 2.48,
+    "scene": "oven2"
+   },
+   {
+    "src": "s4",
+    "a": 2.997,
+    "speed": 1.081,
+    "dur": 2.54,
+    "scene": "glass"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 101,
+  "date": "2027-01-03",
+  "time_chicago": "14:00",
+  "file": "media/steam/tiktok2/tt2_101_01-03_14.mp4",
+  "phrase": "Holiday cooking aftermath",
+  "caption": "Holiday cooking aftermath\nNo chemicals, just steam 💨 Link in bio 👆\n#cleaningmotivation #steamcleaner #satisfyingclean #cleantok #homereset",
+  "rhythm": "HT",
+  "pieces": [
+   {
+    "src": "s1",
+    "a": 6.163,
+    "speed": 1.1,
+    "dur": 2.58,
+    "scene": "burner1"
+   },
+   {
+    "src": "s4",
+    "a": 8.747,
+    "speed": 1.173,
+    "dur": 2.35,
+    "scene": "burner2"
+   },
+   {
+    "src": "s1",
+    "a": 13.413,
+    "speed": 1.0,
+    "dur": 1.55,
+    "scene": "end"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 102,
+  "date": "2027-01-03",
+  "time_chicago": "19:00",
+  "file": "media/steam/tiktok2/tt2_102_01-03_19.mp4",
+  "phrase": "Backsplash after the feast",
+  "caption": "Backsplash after the feast\nNo chemicals, just steam 💨 Link in bio 👆\n#steamcleaning #cleantok #oddlysatisfying #cleaninghacks",
+  "rhythm": "HSSS",
+  "pieces": [
+   {
+    "src": "s6",
+    "a": 11.538,
+    "speed": 1.1,
+    "dur": 3.11,
+    "scene": "tile"
+   },
+   {
+    "src": "s1",
+    "a": 4.155,
+    "speed": 1.2,
+    "dur": 1.54,
+    "scene": "shower"
+   },
+   {
+    "src": "s2",
+    "a": 12.247,
+    "speed": 1.095,
+    "dur": 1.68,
+    "scene": "track"
+   },
+   {
+    "src": "s2",
+    "a": 10.239,
+    "speed": 1.1,
+    "dur": 1.68,
+    "scene": "hood"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 103,
+  "date": "2027-01-04",
+  "time_chicago": "10:00",
+  "file": "media/steam/tiktok2/tt2_103_01-04_10.mp4",
+  "phrase": "One wipe, clear glass",
+  "caption": "One wipe, clear glass\nNo chemicals, just steam 💨 Link in bio 👆\n#steamcleaning #cleantok #oddlysatisfying #cleaninghacks",
+  "rhythm": "HT",
+  "pieces": [
+   {
+    "src": "s5",
+    "a": 6.455,
+    "speed": 1.1,
+    "dur": 2.46,
+    "scene": "ovenwipe"
+   },
+   {
+    "src": "s5",
+    "a": 3.163,
+    "speed": 1.2,
+    "dur": 2.5,
+    "scene": "oven2"
+   },
+   {
+    "src": "s1",
+    "a": 13.413,
+    "speed": 1.0,
+    "dur": 1.55,
+    "scene": "end"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 104,
+  "date": "2027-01-04",
+  "time_chicago": "14:00",
+  "file": "media/steam/tiktok2/tt2_104_01-04_14.mp4",
+  "phrase": "Burner after the feast",
+  "caption": "Burner after the feast\nNo chemicals, just steam 💨 Link in bio 👆\n#resetroutine #steamcleaning #oddlysatisfying #cleaningtok #grime",
+  "rhythm": "HSSS",
+  "pieces": [
+   {
+    "src": "s4",
+    "a": 8.747,
+    "speed": 1.1,
+    "dur": 2.5,
+    "scene": "burner2"
+   },
+   {
+    "src": "s3",
+    "a": 7.03,
+    "speed": 1.2,
+    "dur": 1.61,
+    "scene": "fridge"
+   },
+   {
+    "src": "s5",
+    "a": 10.753,
+    "speed": 1.0,
+    "dur": 1.75,
+    "scene": "grout2"
+   },
+   {
+    "src": "s4",
+    "a": 0.905,
+    "speed": 1.2,
+    "dur": 1.61,
+    "scene": "seat2"
+   }
+  ],
+  "audio": "none"
+ },
+ {
+  "n": 105,
+  "date": "2027-01-04",
+  "time_chicago": "19:00",
+  "file": "media/steam/tiktok2/tt2_105_01-04_19.mp4",
+  "phrase": "New Year grout reset",
+  "caption": "New Year grout reset\nNo chemicals, just steam 💨 Link in bio 👆\n#cleanwithme #steamcleaner #nochemicals #cleaningtiktok",
+  "rhythm": "HSL",
+  "pieces": [
+   {
+    "src": "s5",
+    "a": 9.33,
+    "speed": 1.1,
+    "dur": 2.88,
+    "scene": "grout2"
+   },
+   {
+    "src": "s1",
+    "a": 7.32,
+    "speed": 1.1,
+    "dur": 1.53,
+    "scene": "burner1"
+   },
+   {
+    "src": "s1",
+    "a": 11.497,
+    "speed": 1.0,
+    "dur": 1.75,
+    "scene": "faucet1"
+   }
+  ],
+  "audio": "none"
  }
 ]
