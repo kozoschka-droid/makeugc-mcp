@@ -1,0 +1,169 @@
+{
+ "brand": "cozy",
+ "metricool_brand_id": "8247119",
+ "timezone": "America/Chicago",
+ "period": "2026-12-25..2027-01-12",
+ "media_commit": "7215efa5f45864fd134250e81661605e88b43535",
+ "status": "awaiting_dyrektor_check",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "threads"
+ ],
+ "story_networks": [
+  "instagram",
+  "facebook"
+ ],
+ "pinterest_board_id": null,
+ "notes": "Valentine-набір (пропозиція, без Christmas): 7 коротких рілсів 7–7.5 с. Кожен ЗАМІНЮЄ вже запланований рілс 14:00 у свою дату (updateScheduledPost: новий медіа+текст, uuid лишається; не видаляти). Дати 25.12, 28.12, 31.12, 03.01, 06.01, 09.01, 12.01.",
+ "posts": [
+  {
+   "date": "2026-12-25",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/cozy/val/val01_12-25.mp4",
+   "hook": "Pink flames for our first Valentine's",
+   "text": "Pink flames for our first Valentine's\nPink, red or purple flames with one remote 🎛\nComment COZY and I'll send you the link 👇\n#couplegoals #cozy #fyp #romantic #giftforher",
+   "texts_by_network": {
+    "facebook": "Pink flames for our first Valentine's\nPink, red or purple flames with one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_val_20261225\n#couplegoals #cozy #fyp #romantic #giftforher",
+    "threads": "Pink flames for our first Valentine's\nPink, red or purple flames with one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_val_20261225\n#couplegoals #cozy #fyp #romantic #giftforher"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ],
+   "end_text": "Comment COZY for date night",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val01_12-25.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/cozy/val/val02_12-28.mp4",
+   "hook": "Valentine's dinner? We're staying in",
+   "text": "Valentine's dinner? We're staying in\nWater + a few drops of oil, that's it 💧\nComment COZY and I'll send you the link 👇\n#fireplace #galentines #couplegoals #romantic #datenightin",
+   "texts_by_network": {
+    "facebook": "Valentine's dinner? We're staying in\nWater + a few drops of oil, that's it 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_val_20261228\n#fireplace #galentines #couplegoals #romantic #datenightin",
+    "threads": "Valentine's dinner? We're staying in\nWater + a few drops of oil, that's it 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_val_20261228\n#fireplace #galentines #couplegoals #romantic #datenightin"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ],
+   "end_text": "COZY below, cupid",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val02_12-28.mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/cozy/val/val03_12-31.mp4",
+   "hook": "Galentine's night: blankets + pink glow",
+   "text": "Galentine's night: blankets + pink glow\nRomantic glow without candles 🕯\nComment COZY and I'll send you the link 👇\n#fyp #giftforher #couplegoals #valentinesday #romantic",
+   "texts_by_network": {
+    "facebook": "Galentine's night: blankets + pink glow\nRomantic glow without candles 🕯\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_val_20261231\n#fyp #giftforher #couplegoals #valentinesday #romantic",
+    "threads": "Galentine's night: blankets + pink glow\nRomantic glow without candles 🕯\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_val_20261231\n#fyp #giftforher #couplegoals #valentinesday #romantic"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ],
+   "end_text": "Valentine's link? COZY",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val03_12-31.mp4"
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/cozy/val/val04_01-03.mp4",
+   "hook": "Red flames, two mugs, one couch",
+   "text": "Red flames, two mugs, one couch\nPink, red or purple flames with one remote 🎛\nComment COZY and I'll send you the link 👇\n#datenightin #fyp #romantic #cozy #couplegoals",
+   "texts_by_network": {
+    "facebook": "Red flames, two mugs, one couch\nPink, red or purple flames with one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_val_20270103\n#datenightin #fyp #romantic #cozy #couplegoals",
+    "threads": "Red flames, two mugs, one couch\nPink, red or purple flames with one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_val_20270103\n#datenightin #fyp #romantic #cozy #couplegoals"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ],
+   "end_text": "Comment COZY for two",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val04_01-03.mp4"
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/cozy/val/val05_01-06.mp4",
+   "hook": "The Valentine's gift that glows",
+   "text": "The Valentine's gift that glows\nWater + a few drops of oil, that's it 💧\nComment COZY and I'll send you the link 👇\n#galentines #romantic #fireplace #giftforher #valentinesday",
+   "texts_by_network": {
+    "facebook": "The Valentine's gift that glows\nWater + a few drops of oil, that's it 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_val_20270106\n#galentines #romantic #fireplace #giftforher #valentinesday",
+    "threads": "The Valentine's gift that glows\nWater + a few drops of oil, that's it 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_val_20270106\n#galentines #romantic #fireplace #giftforher #valentinesday"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ],
+   "end_text": "COZY for the love link",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val05_01-06.mp4"
+  },
+  {
+   "date": "2027-01-09",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/cozy/val/val06_01-09.mp4",
+   "hook": "Cozy date night, zero effort",
+   "text": "Cozy date night, zero effort\nRomantic glow without candles 🕯\nComment COZY and I'll send you the link 👇\n#giftforher #valentinesday #galentines #romantic #fireplace",
+   "texts_by_network": {
+    "facebook": "Cozy date night, zero effort\nRomantic glow without candles 🕯\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_val_20270109\n#giftforher #valentinesday #galentines #romantic #fireplace",
+    "threads": "Cozy date night, zero effort\nRomantic glow without candles 🕯\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_val_20270109\n#giftforher #valentinesday #galentines #romantic #fireplace"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ],
+   "end_text": "Say COZY, I'll send it ❤",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val06_01-09.mp4"
+  },
+  {
+   "date": "2027-01-12",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/cozy/val/val07_01-12.mp4",
+   "hook": "Long-distance? Send them this",
+   "text": "Long-distance? Send them this\nPink, red or purple flames with one remote 🎛\nComment COZY and I'll send you the link 👇\n#giftforher #valentinesday #fireplace #galentines #datenightin",
+   "texts_by_network": {
+    "facebook": "Long-distance? Send them this\nPink, red or purple flames with one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_val_20270112\n#giftforher #valentinesday #fireplace #galentines #datenightin",
+    "threads": "Long-distance? Send them this\nPink, red or purple flames with one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_val_20270112\n#giftforher #valentinesday #fireplace #galentines #datenightin"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads"
+   ],
+   "end_text": "Galentine's link: COZY",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val07_01-12.mp4"
+  }
+ ]
+}

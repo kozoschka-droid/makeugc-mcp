@@ -1,0 +1,1306 @@
+{
+ "brand": "steam",
+ "metricool_brand_id": "7798482",
+ "timezone": "America/Chicago",
+ "period": "2027-01-16..2027-01-22",
+ "media_commit": "7215efa5f45864fd134250e81661605e88b43535",
+ "status": "awaiting_dyrektor_check",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "threads",
+  "pinterest",
+  "tiktok",
+  "youtube"
+ ],
+ "story_networks": [
+  "instagram",
+  "facebook"
+ ],
+ "pinterest_board_id": "272890127360447057",
+ "notes": "Монтажер 19.12 (projects/week_0116/gen.py). Рілси: text = IG/TikTok (CTA бренду); texts_by_network — FB/YouTube/Threads з прямим посиланням і UTM; pinterest.pinLink з UTM. type=pin — додаткові піни (3/день, разом з рілсами 6/день). end_text — фраза в кадрі наприкінці (чергується).",
+ "posts": [
+  {
+   "date": "2027-01-16",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r01_01-16_10.mp4",
+   "hook": "Hood grease that's been there since 2019",
+   "text": "Hood grease that's been there since 2019\nPlain tap water, heated to steam 💨\nComment \"STEAM\" for the link 👇\n#cleaningmotivation #cleanwithme #beforeandafter #bathroomcleaning #kitchencleaning",
+   "texts_by_network": {
+    "facebook": "Hood grease that's been there since 2019\nPlain tap water, heated to steam 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270116\n#cleaningmotivation #cleanwithme #beforeandafter #bathroomcleaning #kitchencleaning",
+    "youtube": "Hood grease that's been there since 2019\nPlain tap water, heated to steam 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270116\n#cleaningmotivation #cleanwithme #beforeandafter #bathroomcleaning #kitchencleaning",
+    "threads": "Hood grease that's been there since 2019\nPlain tap water, heated to steam 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270116\n#cleaningmotivation #cleanwithme #beforeandafter #bathroomcleaning #kitchencleaning"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Comment STEAM, link's yours",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Hood grease that's been there since 2019 | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270116"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r01_01-16_10.mp4"
+  },
+  {
+   "date": "2027-01-16",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r02_01-16_14.mp4",
+   "hook": "Oven window grime, melting live",
+   "text": "Oven window grime, melting live\nNo chemical smell in the kitchen 🌿\nComment \"STEAM\" for the link 👇\n#kitchencleaning #cleaninghacks #beforeandafter #satisfyingclean #grease",
+   "texts_by_network": {
+    "facebook": "Oven window grime, melting live\nNo chemical smell in the kitchen 🌿\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270116\n#kitchencleaning #cleaninghacks #beforeandafter #satisfyingclean #grease",
+    "youtube": "Oven window grime, melting live\nNo chemical smell in the kitchen 🌿\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270116\n#kitchencleaning #cleaninghacks #beforeandafter #satisfyingclean #grease",
+    "threads": "Oven window grime, melting live\nNo chemical smell in the kitchen 🌿\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270116\n#kitchencleaning #cleaninghacks #beforeandafter #satisfyingclean #grease"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Type STEAM for the link",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Oven window grime, melting live | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270116"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r02_01-16_14.mp4"
+  },
+  {
+   "date": "2027-01-16",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r03_01-16_19.mp4",
+   "hook": "Sink grime you pretend not to see",
+   "text": "Sink grime you pretend not to see\nBrush heads for grout, glass, drains 🧽\nComment \"STEAM\" for the link 👇\n#cleantok #bathroomcleaning #steamcleaner #cleanwithme #cleaninghacks",
+   "texts_by_network": {
+    "facebook": "Sink grime you pretend not to see\nBrush heads for grout, glass, drains 🧽\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270116\n#cleantok #bathroomcleaning #steamcleaner #cleanwithme #cleaninghacks",
+    "youtube": "Sink grime you pretend not to see\nBrush heads for grout, glass, drains 🧽\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270116\n#cleantok #bathroomcleaning #steamcleaner #cleanwithme #cleaninghacks",
+    "threads": "Sink grime you pretend not to see\nBrush heads for grout, glass, drains 🧽\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270116\n#cleantok #bathroomcleaning #steamcleaner #cleanwithme #cleaninghacks"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "STEAM below and I'll send it",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Sink grime you pretend not to see | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270116"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r03_01-16_19.mp4"
+  },
+  {
+   "date": "2027-01-16",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-16_0900.jpg",
+   "text": "",
+   "sticker": "Hood or oven: which is worse?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-16_0900.jpg"
+  },
+  {
+   "date": "2027-01-16",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-16_1300.jpg",
+   "text": "",
+   "sticker": "Before/after: rate it",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-16_1300.jpg"
+  },
+  {
+   "date": "2027-01-16",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/steam/w0116/stories/v_01-16_1900.mp4",
+   "text": "",
+   "sticker": "Would you steam this?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/v_01-16_1900.mp4"
+  },
+  {
+   "date": "2027-01-16",
+   "hour": "08:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-16_08.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Range hood grease cleaning. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Range hood grease cleaning | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270116"
+   },
+   "overlay": "Range hood grease cleaning",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-16_08.jpg"
+  },
+  {
+   "date": "2027-01-16",
+   "hour": "12:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-16_12.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Oven door cleaning without chemicals. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Oven door cleaning without chemicals | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270116"
+   },
+   "overlay": "Oven door cleaning without chemicals",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-16_12.jpg"
+  },
+  {
+   "date": "2027-01-16",
+   "hour": "17:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-16_17.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "How to clean a smelly sink drain. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "How to clean a smelly sink drain | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270116"
+   },
+   "overlay": "How to clean a smelly sink drain",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-16_17.jpg"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r04_01-17_10.mp4",
+   "hook": "Dirty grout, one steam pass",
+   "text": "Dirty grout, one steam pass\nFits in one hand, reaches every corner ✋\nComment \"STEAM\" for the link 👇\n#cleantok #satisfyingclean #cleaninghacks #beforeandafter #nochemicals",
+   "texts_by_network": {
+    "facebook": "Dirty grout, one steam pass\nFits in one hand, reaches every corner ✋\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270117\n#cleantok #satisfyingclean #cleaninghacks #beforeandafter #nochemicals",
+    "youtube": "Dirty grout, one steam pass\nFits in one hand, reaches every corner ✋\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270117\n#cleantok #satisfyingclean #cleaninghacks #beforeandafter #nochemicals",
+    "threads": "Dirty grout, one steam pass\nFits in one hand, reaches every corner ✋\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270117\n#cleantok #satisfyingclean #cleaninghacks #beforeandafter #nochemicals"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Comment STEAM to see it",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Dirty grout, one steam pass | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270117"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r04_01-17_10.mp4"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r05_01-17_14.mp4",
+   "hook": "Crusted burner? Hot steam wins",
+   "text": "Crusted burner? Hot steam wins\nSteam softens it, you just wipe 🧻\nComment \"STEAM\" for the link 👇\n#oddlysatisfying #grime #grease #cleanwithme #cleaningmotivation",
+   "texts_by_network": {
+    "facebook": "Crusted burner? Hot steam wins\nSteam softens it, you just wipe 🧻\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270117\n#oddlysatisfying #grime #grease #cleanwithme #cleaningmotivation",
+    "youtube": "Crusted burner? Hot steam wins\nSteam softens it, you just wipe 🧻\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270117\n#oddlysatisfying #grime #grease #cleanwithme #cleaningmotivation",
+    "threads": "Crusted burner? Hot steam wins\nSteam softens it, you just wipe 🧻\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270117\n#oddlysatisfying #grime #grease #cleanwithme #cleaningmotivation"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Want the link? STEAM",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Crusted burner? Hot steam wins | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270117"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r05_01-17_14.mp4"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r06_01-17_19.mp4",
+   "hook": "That toilet ring finally disappears",
+   "text": "That toilet ring finally disappears\nReady to go in a couple of minutes ⏱\nComment \"STEAM\" for the link 👇\n#oddlysatisfying #cleanwithme #cleaningtips #cleantok #steamcleaning",
+   "texts_by_network": {
+    "facebook": "That toilet ring finally disappears\nReady to go in a couple of minutes ⏱\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270117\n#oddlysatisfying #cleanwithme #cleaningtips #cleantok #steamcleaning",
+    "youtube": "That toilet ring finally disappears\nReady to go in a couple of minutes ⏱\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270117\n#oddlysatisfying #cleanwithme #cleaningtips #cleantok #steamcleaning",
+    "threads": "That toilet ring finally disappears\nReady to go in a couple of minutes ⏱\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270117\n#oddlysatisfying #cleanwithme #cleaningtips #cleantok #steamcleaning"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Drop STEAM, get the link",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "That toilet ring finally disappears | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270117"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r06_01-17_19.mp4"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-17_0900.jpg",
+   "text": "",
+   "sticker": "Most-ignored spot at home?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-17_0900.jpg"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-17_1300.jpg",
+   "text": "",
+   "sticker": "Grout color guess: before?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-17_1300.jpg"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/steam/w0116/stories/v_01-17_1900.mp4",
+   "text": "",
+   "sticker": "Tap water. That's the whole trick",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/v_01-17_1900.mp4"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "08:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-17_08.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Grout cleaning without scrubbing. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Grout cleaning without scrubbing | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270117"
+   },
+   "overlay": "Grout cleaning without scrubbing",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-17_08.jpg"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "12:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-17_12.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Gas stove burner cleaning tip. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Gas stove burner cleaning tip | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270117"
+   },
+   "overlay": "Gas stove burner cleaning tip",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-17_12.jpg"
+  },
+  {
+   "date": "2027-01-17",
+   "hour": "17:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-17_17.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Toilet ring removal idea. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Toilet ring removal idea | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270117"
+   },
+   "overlay": "Toilet ring removal idea",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-17_17.jpg"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r07_01-18_10.mp4",
+   "hook": "Grease splatter on tile, gone",
+   "text": "Grease splatter on tile, gone\nSafe on tile, glass and metal 👌\nComment \"STEAM\" for the link 👇\n#bathroomcleaning #oddlysatisfying #cleaninghacks #cleaningmotivation #nochemicals",
+   "texts_by_network": {
+    "facebook": "Grease splatter on tile, gone\nSafe on tile, glass and metal 👌\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270118\n#bathroomcleaning #oddlysatisfying #cleaninghacks #cleaningmotivation #nochemicals",
+    "youtube": "Grease splatter on tile, gone\nSafe on tile, glass and metal 👌\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270118\n#bathroomcleaning #oddlysatisfying #cleaninghacks #cleaningmotivation #nochemicals",
+    "threads": "Grease splatter on tile, gone\nSafe on tile, glass and metal 👌\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270118\n#bathroomcleaning #oddlysatisfying #cleaninghacks #cleaningmotivation #nochemicals"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Comment STEAM for this one",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Grease splatter on tile, gone | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270118"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r07_01-18_10.mp4"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r08_01-18_14.mp4",
+   "hook": "Stubborn microwave splatter vs steam",
+   "text": "Stubborn microwave splatter vs steam\nNothing to rinse off after 💧\nComment \"STEAM\" for the link 👇\n#grease #cleaningmotivation #cleaninghack #januaryreset #satisfyingclean",
+   "texts_by_network": {
+    "facebook": "Stubborn microwave splatter vs steam\nNothing to rinse off after 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270118\n#grease #cleaningmotivation #cleaninghack #januaryreset #satisfyingclean",
+    "youtube": "Stubborn microwave splatter vs steam\nNothing to rinse off after 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270118\n#grease #cleaningmotivation #cleaninghack #januaryreset #satisfyingclean",
+    "threads": "Stubborn microwave splatter vs steam\nNothing to rinse off after 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270118\n#grease #cleaningmotivation #cleaninghack #januaryreset #satisfyingclean"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Link via comment: STEAM",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Stubborn microwave splatter vs steam | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270118"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r08_01-18_14.mp4"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r09_01-18_19.mp4",
+   "hook": "Black gunk in the fridge seal",
+   "text": "Black gunk in the fridge seal\nTight-spot nozzle for the gross gaps 🎯\nComment \"STEAM\" for the link 👇\n#januaryreset #cleaningtips #grease #nochemicals #cleanwithme",
+   "texts_by_network": {
+    "facebook": "Black gunk in the fridge seal\nTight-spot nozzle for the gross gaps 🎯\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270118\n#januaryreset #cleaningtips #grease #nochemicals #cleanwithme",
+    "youtube": "Black gunk in the fridge seal\nTight-spot nozzle for the gross gaps 🎯\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270118\n#januaryreset #cleaningtips #grease #nochemicals #cleanwithme",
+    "threads": "Black gunk in the fridge seal\nTight-spot nozzle for the gross gaps 🎯\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270118\n#januaryreset #cleaningtips #grease #nochemicals #cleanwithme"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Ask with STEAM below",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Black gunk in the fridge seal | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270118"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r09_01-18_19.mp4"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-18_0900.jpg",
+   "text": "",
+   "sticker": "Kitchen reset in 3 steps",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-18_0900.jpg"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-18_1300.jpg",
+   "text": "",
+   "sticker": "Which brush head?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-18_1300.jpg"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/steam/w0116/stories/v_01-18_1900.mp4",
+   "text": "",
+   "sticker": "Fridge seal: check yours",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/v_01-18_1900.mp4"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "08:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-18_08.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Tile backsplash grease hack. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Tile backsplash grease hack | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270118"
+   },
+   "overlay": "Tile backsplash grease hack",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-18_08.jpg"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "12:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-18_12.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Microwave steam cleaning. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Microwave steam cleaning | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270118"
+   },
+   "overlay": "Microwave steam cleaning",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-18_12.jpg"
+  },
+  {
+   "date": "2027-01-18",
+   "hour": "17:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-18_17.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Fridge door seal mold cleaning. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Fridge door seal mold cleaning | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270118"
+   },
+   "overlay": "Fridge door seal mold cleaning",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-18_17.jpg"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r10_01-19_10.mp4",
+   "hook": "Cooktop crust, no scraper needed",
+   "text": "Cooktop crust, no scraper needed\nKitchen, bath and car with one tool 🚗\nComment \"STEAM\" for the link 👇\n#cleaningmotivation #deepclean #cleaninghacks #grime #cleaningtips",
+   "texts_by_network": {
+    "facebook": "Cooktop crust, no scraper needed\nKitchen, bath and car with one tool 🚗\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270119\n#cleaningmotivation #deepclean #cleaninghacks #grime #cleaningtips",
+    "youtube": "Cooktop crust, no scraper needed\nKitchen, bath and car with one tool 🚗\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270119\n#cleaningmotivation #deepclean #cleaninghacks #grime #cleaningtips",
+    "threads": "Cooktop crust, no scraper needed\nKitchen, bath and car with one tool 🚗\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270119\n#cleaningmotivation #deepclean #cleaninghacks #grime #cleaningtips"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "One word for the link: STEAM",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Cooktop crust, no scraper needed | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270119"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r10_01-19_10.mp4"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r11_01-19_14.mp4",
+   "hook": "Hard water grime on shower glass",
+   "text": "Hard water grime on shower glass\nWater only, fine around kids and pets 🐾\nComment \"STEAM\" for the link 👇\n#cleaningmotivation #steamcleaner #deepclean #kitchencleaning #nochemicals",
+   "texts_by_network": {
+    "facebook": "Hard water grime on shower glass\nWater only, fine around kids and pets 🐾\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270119\n#cleaningmotivation #steamcleaner #deepclean #kitchencleaning #nochemicals",
+    "youtube": "Hard water grime on shower glass\nWater only, fine around kids and pets 🐾\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270119\n#cleaningmotivation #steamcleaner #deepclean #kitchencleaning #nochemicals",
+    "threads": "Hard water grime on shower glass\nWater only, fine around kids and pets 🐾\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270119\n#cleaningmotivation #steamcleaner #deepclean #kitchencleaning #nochemicals"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "STEAM in comments for it",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Hard water grime on shower glass | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270119"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r11_01-19_14.mp4"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r12_01-19_19.mp4",
+   "hook": "Grease behind the stove knobs",
+   "text": "Grease behind the stove knobs\nSkip the sprays, keep the shine ✨\nComment \"STEAM\" for the link 👇\n#cleaninghacks #cleaningtips #cleantok #grime #kitchencleaning",
+   "texts_by_network": {
+    "facebook": "Grease behind the stove knobs\nSkip the sprays, keep the shine ✨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270119\n#cleaninghacks #cleaningtips #cleantok #grime #kitchencleaning",
+    "youtube": "Grease behind the stove knobs\nSkip the sprays, keep the shine ✨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270119\n#cleaninghacks #cleaningtips #cleantok #grime #kitchencleaning",
+    "threads": "Grease behind the stove knobs\nSkip the sprays, keep the shine ✨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270119\n#cleaninghacks #cleaningtips #cleantok #grime #kitchencleaning"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Comment STEAM, I'll DM it",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Grease behind the stove knobs | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270119"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r12_01-19_19.mp4"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-19_0900.jpg",
+   "text": "",
+   "sticker": "Scraper or steam?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-19_0900.jpg"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-19_1300.jpg",
+   "text": "",
+   "sticker": "Shower glass: foggy or clear?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-19_1300.jpg"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/steam/w0116/stories/v_01-19_1900.mp4",
+   "text": "",
+   "sticker": "Knobs off or on?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/v_01-19_1900.mp4"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "08:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-19_08.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Cooktop crust removal. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Cooktop crust removal | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270119"
+   },
+   "overlay": "Cooktop crust removal",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-19_08.jpg"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "12:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-19_12.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Hard water shower glass cleaning. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Hard water shower glass cleaning | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270119"
+   },
+   "overlay": "Hard water shower glass cleaning",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-19_12.jpg"
+  },
+  {
+   "date": "2027-01-19",
+   "hour": "17:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-19_17.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Stove knob cleaning trick. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Stove knob cleaning trick | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270119"
+   },
+   "overlay": "Stove knob cleaning trick",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-19_17.jpg"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r13_01-20_10.mp4",
+   "hook": "Brown grime on the oven door, bye",
+   "text": "Brown grime on the oven door, bye\nHot steam does the scrubbing 🔥\nComment \"STEAM\" for the link 👇\n#deepclean #beforeandafter #cleantok #bathroomcleaning #kitchencleaning",
+   "texts_by_network": {
+    "facebook": "Brown grime on the oven door, bye\nHot steam does the scrubbing 🔥\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270120\n#deepclean #beforeandafter #cleantok #bathroomcleaning #kitchencleaning",
+    "youtube": "Brown grime on the oven door, bye\nHot steam does the scrubbing 🔥\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270120\n#deepclean #beforeandafter #cleantok #bathroomcleaning #kitchencleaning",
+    "threads": "Brown grime on the oven door, bye\nHot steam does the scrubbing 🔥\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270120\n#deepclean #beforeandafter #cleantok #bathroomcleaning #kitchencleaning"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Comment STEAM, link's yours",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Brown grime on the oven door, bye | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270120"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r13_01-20_10.mp4"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r14_01-20_14.mp4",
+   "hook": "Drain ring grime, steamed away",
+   "text": "Drain ring grime, steamed away\nLight enough for a whole-house reset 💪\nComment \"STEAM\" for the link 👇\n#kitchencleaning #satisfyingclean #cleaningmotivation #deepclean #oddlysatisfying",
+   "texts_by_network": {
+    "facebook": "Drain ring grime, steamed away\nLight enough for a whole-house reset 💪\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270120\n#kitchencleaning #satisfyingclean #cleaningmotivation #deepclean #oddlysatisfying",
+    "youtube": "Drain ring grime, steamed away\nLight enough for a whole-house reset 💪\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270120\n#kitchencleaning #satisfyingclean #cleaningmotivation #deepclean #oddlysatisfying",
+    "threads": "Drain ring grime, steamed away\nLight enough for a whole-house reset 💪\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270120\n#kitchencleaning #satisfyingclean #cleaningmotivation #deepclean #oddlysatisfying"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Type STEAM for the link",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Drain ring grime, steamed away | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270120"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r14_01-20_14.mp4"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r15_01-20_19.mp4",
+   "hook": "Greasy fingerprints on handles, gone",
+   "text": "Greasy fingerprints on handles, gone\nNo soaking, no waiting 💨\nComment \"STEAM\" for the link 👇\n#cleaninghacks #cleaninghack #steamcleaning #januaryreset #cleanwithme",
+   "texts_by_network": {
+    "facebook": "Greasy fingerprints on handles, gone\nNo soaking, no waiting 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270120\n#cleaninghacks #cleaninghack #steamcleaning #januaryreset #cleanwithme",
+    "youtube": "Greasy fingerprints on handles, gone\nNo soaking, no waiting 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270120\n#cleaninghacks #cleaninghack #steamcleaning #januaryreset #cleanwithme",
+    "threads": "Greasy fingerprints on handles, gone\nNo soaking, no waiting 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270120\n#cleaninghacks #cleaninghack #steamcleaning #januaryreset #cleanwithme"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "STEAM below and I'll send it",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Greasy fingerprints on handles, gone | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270120"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r15_01-20_19.mp4"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-20_0900.jpg",
+   "text": "",
+   "sticker": "Oven door glow up",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-20_0900.jpg"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-20_1300.jpg",
+   "text": "",
+   "sticker": "Drain day. Who's in?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-20_1300.jpg"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/steam/w0116/stories/v_01-20_1900.mp4",
+   "text": "",
+   "sticker": "Handles: when did you last?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/v_01-20_1900.mp4"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "08:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-20_08.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Oven window grime removal. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Oven window grime removal | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270120"
+   },
+   "overlay": "Oven window grime removal",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-20_08.jpg"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "12:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-20_12.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Kitchen drain deep clean. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Kitchen drain deep clean | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270120"
+   },
+   "overlay": "Kitchen drain deep clean",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-20_12.jpg"
+  },
+  {
+   "date": "2027-01-20",
+   "hour": "17:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-20_17.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Cabinet handle degreasing. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Cabinet handle degreasing | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270120"
+   },
+   "overlay": "Cabinet handle degreasing",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-20_17.jpg"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r16_01-21_10.mp4",
+   "hook": "Grout so stubborn it looked black",
+   "text": "Grout so stubborn it looked black\nRefill with tap water and keep going 💧\nComment \"STEAM\" for the link 👇\n#deepclean #satisfyingclean #homereset #cleanwithme #cleantok",
+   "texts_by_network": {
+    "facebook": "Grout so stubborn it looked black\nRefill with tap water and keep going 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270121\n#deepclean #satisfyingclean #homereset #cleanwithme #cleantok",
+    "youtube": "Grout so stubborn it looked black\nRefill with tap water and keep going 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270121\n#deepclean #satisfyingclean #homereset #cleanwithme #cleantok",
+    "threads": "Grout so stubborn it looked black\nRefill with tap water and keep going 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270121\n#deepclean #satisfyingclean #homereset #cleanwithme #cleantok"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Comment STEAM to see it",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Grout so stubborn it looked black | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270121"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r16_01-21_10.mp4"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r17_01-21_14.mp4",
+   "hook": "Kitchen cabinet grease disappears",
+   "text": "Kitchen cabinet grease disappears\nLifts grease from textured surfaces 🔍\nComment \"STEAM\" for the link 👇\n#steamcleaner #deepclean #januaryreset #cleaningtips #grime",
+   "texts_by_network": {
+    "facebook": "Kitchen cabinet grease disappears\nLifts grease from textured surfaces 🔍\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270121\n#steamcleaner #deepclean #januaryreset #cleaningtips #grime",
+    "youtube": "Kitchen cabinet grease disappears\nLifts grease from textured surfaces 🔍\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270121\n#steamcleaner #deepclean #januaryreset #cleaningtips #grime",
+    "threads": "Kitchen cabinet grease disappears\nLifts grease from textured surfaces 🔍\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270121\n#steamcleaner #deepclean #januaryreset #cleaningtips #grime"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Want the link? STEAM",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Kitchen cabinet grease disappears | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270121"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r17_01-21_14.mp4"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r18_01-21_19.mp4",
+   "hook": "Burner grease? Steam melts it",
+   "text": "Burner grease? Steam melts it\nLess elbow grease, same result 💪\nComment \"STEAM\" for the link 👇\n#steamcleaner #cleaningtips #januaryreset #oddlysatisfying #grime",
+   "texts_by_network": {
+    "facebook": "Burner grease? Steam melts it\nLess elbow grease, same result 💪\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270121\n#steamcleaner #cleaningtips #januaryreset #oddlysatisfying #grime",
+    "youtube": "Burner grease? Steam melts it\nLess elbow grease, same result 💪\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270121\n#steamcleaner #cleaningtips #januaryreset #oddlysatisfying #grime",
+    "threads": "Burner grease? Steam melts it\nLess elbow grease, same result 💪\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270121\n#steamcleaner #cleaningtips #januaryreset #oddlysatisfying #grime"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Drop STEAM, get the link",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Burner grease? Steam melts it | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270121"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r18_01-21_19.mp4"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-21_0900.jpg",
+   "text": "",
+   "sticker": "Grout: honestly how bad?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-21_0900.jpg"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-21_1300.jpg",
+   "text": "",
+   "sticker": "Cabinet doors, sticky?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-21_1300.jpg"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/steam/w0116/stories/v_01-21_1900.mp4",
+   "text": "",
+   "sticker": "Burner reset time",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/v_01-21_1900.mp4"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "08:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-21_08.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Bathroom grout restore idea. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Bathroom grout restore idea | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270121"
+   },
+   "overlay": "Bathroom grout restore idea",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-21_08.jpg"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "12:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-21_12.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Grease on kitchen cabinets fix. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Grease on kitchen cabinets fix | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270121"
+   },
+   "overlay": "Grease on kitchen cabinets fix",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-21_12.jpg"
+  },
+  {
+   "date": "2027-01-21",
+   "hour": "17:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-21_17.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Steam clean stovetop. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Steam clean stovetop | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270121"
+   },
+   "overlay": "Steam clean stovetop",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-21_17.jpg"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r19_01-22_10.mp4",
+   "hook": "Faucet base grime, finally clean",
+   "text": "Faucet base grime, finally clean\nSmall brush, big difference 🧽\nComment \"STEAM\" for the link 👇\n#bathroomcleaning #steamcleaner #cleaninghacks #deepclean #januaryreset",
+   "texts_by_network": {
+    "facebook": "Faucet base grime, finally clean\nSmall brush, big difference 🧽\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270122\n#bathroomcleaning #steamcleaner #cleaninghacks #deepclean #januaryreset",
+    "youtube": "Faucet base grime, finally clean\nSmall brush, big difference 🧽\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270122\n#bathroomcleaning #steamcleaner #cleaninghacks #deepclean #januaryreset",
+    "threads": "Faucet base grime, finally clean\nSmall brush, big difference 🧽\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270122\n#bathroomcleaning #steamcleaner #cleaninghacks #deepclean #januaryreset"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Comment STEAM for this one",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Faucet base grime, finally clean | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270122"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r19_01-22_10.mp4"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r20_01-22_14.mp4",
+   "hook": "Car seat stain vs 2 minutes of steam",
+   "text": "Car seat stain vs 2 minutes of steam\nFabric-friendly with the right head 🚘\nComment \"STEAM\" for the link 👇\n#grease #steamcleaning #januaryreset #homereset #cleaningtips",
+   "texts_by_network": {
+    "facebook": "Car seat stain vs 2 minutes of steam\nFabric-friendly with the right head 🚘\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270122\n#grease #steamcleaning #januaryreset #homereset #cleaningtips",
+    "youtube": "Car seat stain vs 2 minutes of steam\nFabric-friendly with the right head 🚘\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270122\n#grease #steamcleaning #januaryreset #homereset #cleaningtips",
+    "threads": "Car seat stain vs 2 minutes of steam\nFabric-friendly with the right head 🚘\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270122\n#grease #steamcleaning #januaryreset #homereset #cleaningtips"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Link via comment: STEAM",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Car seat stain vs 2 minutes of steam | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270122"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r20_01-22_14.mp4"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/steam/w0116/reels/r21_01-22_19.mp4",
+   "hook": "Stubborn oven glass, one wipe",
+   "text": "Stubborn oven glass, one wipe\nYour weekend reset, done faster ⏱\nComment \"STEAM\" for the link 👇\n#cleaningmotivation #oddlysatisfying #kitchencleaning #deepclean #januaryreset",
+   "texts_by_network": {
+    "facebook": "Stubborn oven glass, one wipe\nYour weekend reset, done faster ⏱\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270122\n#cleaningmotivation #oddlysatisfying #kitchencleaning #deepclean #januaryreset",
+    "youtube": "Stubborn oven glass, one wipe\nYour weekend reset, done faster ⏱\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270122\n#cleaningmotivation #oddlysatisfying #kitchencleaning #deepclean #januaryreset",
+    "threads": "Stubborn oven glass, one wipe\nYour weekend reset, done faster ⏱\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270122\n#cleaningmotivation #oddlysatisfying #kitchencleaning #deepclean #januaryreset"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "threads",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Ask with STEAM below",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Stubborn oven glass, one wipe | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270122"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/reels/r21_01-22_19.mp4"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "09:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-22_0900.jpg",
+   "text": "",
+   "sticker": "Faucet base check",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-22_0900.jpg"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "13:00",
+   "type": "story",
+   "media_kind": "image",
+   "file": "media/steam/w0116/stories/p_01-22_1300.jpg",
+   "text": "",
+   "sticker": "Car seats count too, right?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/p_01-22_1300.jpg"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "19:00",
+   "type": "story",
+   "media_kind": "video",
+   "file": "media/steam/w0116/stories/v_01-22_1900.mp4",
+   "text": "",
+   "sticker": "Satisfying 1-10?",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/stories/v_01-22_1900.mp4"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "08:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-22_08.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Faucet base buildup cleaning. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Faucet base buildup cleaning | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270122"
+   },
+   "overlay": "Faucet base buildup cleaning",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-22_08.jpg"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "12:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-22_12.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "Car upholstery stain steam. Handheld steam cleaner with brush heads for grout, glass, drains and car seats. See it on our store.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "Car upholstery stain steam | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270122"
+   },
+   "overlay": "Car upholstery stain steam",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-22_12.jpg"
+  },
+  {
+   "date": "2027-01-22",
+   "hour": "17:00",
+   "type": "pin",
+   "media_kind": "image",
+   "file": "media/steam/w0116/pins/pin_01-22_17.jpg",
+   "networks": [
+    "pinterest"
+   ],
+   "text": "January home deep clean checklist. Hot steam from plain tap water loosens grime and grease, no chemicals. Tap to see the handheld steam cleaner.",
+   "pinterest": {
+    "boardId": "272890127360447057",
+    "pinTitle": "January home deep clean checklist | Handheld Steam Cleaner",
+    "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270122"
+   },
+   "overlay": "January home deep clean checklist",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/steam/w0116/pins/pin_01-22_17.jpg"
+  }
+ ]
+}
