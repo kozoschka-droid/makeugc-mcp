@@ -1,0 +1,220 @@
+{
+ "brand": "galaxy",
+ "metricool_brand_id": "7681513",
+ "timezone": "America/Chicago",
+ "period": "2026-12-25..2027-01-12",
+ "media_commit": "7215efa5f45864fd134250e81661605e88b43535",
+ "status": "awaiting_dyrektor_check",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "pinterest",
+  "tiktok",
+  "youtube"
+ ],
+ "story_networks": [
+  "instagram",
+  "facebook"
+ ],
+ "pinterest_board_id": "1123859350703296654",
+ "notes": "Valentine-набір (пропозиція, без Christmas): 7 коротких рілсів 7–7.5 с. Кожен ЗАМІНЮЄ вже запланований рілс 14:00 у свою дату (updateScheduledPost: новий медіа+текст, uuid лишається; не видаляти). Дати 25.12, 28.12, 31.12, 03.01, 06.01, 09.01, 12.01.",
+ "posts": [
+  {
+   "date": "2026-12-25",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/galaxy/val/val01_12-25.mp4",
+   "hook": "Valentine's date under our own stars",
+   "text": "Valentine's date under our own stars\nMoving stars and nebula on the ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#romanticroom #starprojector #couplegoals #giftforher #fyp",
+   "texts_by_network": {
+    "facebook": "Valentine's date under our own stars\nMoving stars and nebula on the ceiling 🌌\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=facebook&utm_medium=social&utm_campaign=galaxy_val_20261225\n#romanticroom #starprojector #couplegoals #giftforher #fyp",
+    "youtube": "Valentine's date under our own stars\nMoving stars and nebula on the ceiling 🌌\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=youtube&utm_medium=social&utm_campaign=galaxy_val_20261225\n#romanticroom #starprojector #couplegoals #giftforher #fyp"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Date-night stars: bio link",
+   "pinterest": {
+    "boardId": "1123859350703296654",
+    "pinTitle": "Valentine's date under our own stars | Galaxy Star Projector",
+    "pinLink": "https://luvinor.store/products/sky-projector-lamp?utm_source=pinterest&utm_medium=social&utm_campaign=galaxy_val_20261225"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/galaxy/val/val01_12-25.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/galaxy/val/val02_12-28.mp4",
+   "hook": "Stars for the one I love",
+   "text": "Stars for the one I love\nRomantic red and purple light modes 💜\n🌌 Galaxy Projector — link in bio\n#romanticroom #galaxyprojector #giftforher #valentinesday #couplegoals",
+   "texts_by_network": {
+    "facebook": "Stars for the one I love\nRomantic red and purple light modes 💜\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=facebook&utm_medium=social&utm_campaign=galaxy_val_20261228\n#romanticroom #galaxyprojector #giftforher #valentinesday #couplegoals",
+    "youtube": "Stars for the one I love\nRomantic red and purple light modes 💜\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=youtube&utm_medium=social&utm_campaign=galaxy_val_20261228\n#romanticroom #galaxyprojector #giftforher #valentinesday #couplegoals"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Bio link for Feb 14",
+   "pinterest": {
+    "boardId": "1123859350703296654",
+    "pinTitle": "Stars for the one I love | Galaxy Star Projector",
+    "pinLink": "https://luvinor.store/products/sky-projector-lamp?utm_source=pinterest&utm_medium=social&utm_campaign=galaxy_val_20261228"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/galaxy/val/val02_12-28.mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/galaxy/val/val03_12-31.mp4",
+   "hook": "Valentine's night: blankets and a galaxy",
+   "text": "Valentine's night: blankets and a galaxy\nCalm glow for a night in 🌙\n🌌 Galaxy Projector — link in bio\n#romanticroom #fyp #valentinesgift #galaxyprojector #giftforher",
+   "texts_by_network": {
+    "facebook": "Valentine's night: blankets and a galaxy\nCalm glow for a night in 🌙\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=facebook&utm_medium=social&utm_campaign=galaxy_val_20261231\n#romanticroom #fyp #valentinesgift #galaxyprojector #giftforher",
+    "youtube": "Valentine's night: blankets and a galaxy\nCalm glow for a night in 🌙\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=youtube&utm_medium=social&utm_campaign=galaxy_val_20261231\n#romanticroom #fyp #valentinesgift #galaxyprojector #giftforher"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Valentine's pick in bio",
+   "pinterest": {
+    "boardId": "1123859350703296654",
+    "pinTitle": "Valentine's night: blankets and a galaxy | Galaxy Star Projector",
+    "pinLink": "https://luvinor.store/products/sky-projector-lamp?utm_source=pinterest&utm_medium=social&utm_campaign=galaxy_val_20261231"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/galaxy/val/val03_12-31.mp4"
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/galaxy/val/val04_01-03.mp4",
+   "hook": "Galentine's sleepover, ceiling on",
+   "text": "Galentine's sleepover, ceiling on\nMoving stars and nebula on the ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#valentinesday #valentinesgift #datenight #starprojector #romanticroom",
+   "texts_by_network": {
+    "facebook": "Galentine's sleepover, ceiling on\nMoving stars and nebula on the ceiling 🌌\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=facebook&utm_medium=social&utm_campaign=galaxy_val_20270103\n#valentinesday #valentinesgift #datenight #starprojector #romanticroom",
+    "youtube": "Galentine's sleepover, ceiling on\nMoving stars and nebula on the ceiling 🌌\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=youtube&utm_medium=social&utm_campaign=galaxy_val_20270103\n#valentinesday #valentinesgift #datenight #starprojector #romanticroom"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Love it? Link in bio",
+   "pinterest": {
+    "boardId": "1123859350703296654",
+    "pinTitle": "Galentine's sleepover, ceiling on | Galaxy Star Projector",
+    "pinLink": "https://luvinor.store/products/sky-projector-lamp?utm_source=pinterest&utm_medium=social&utm_campaign=galaxy_val_20270103"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/galaxy/val/val04_01-03.mp4"
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/galaxy/val/val05_01-06.mp4",
+   "hook": "Red nebula for date night",
+   "text": "Red nebula for date night\nRomantic red and purple light modes 💜\n🌌 Galaxy Projector — link in bio\n#datenight #galaxyprojector #romanticroom #starprojector #valentinesday",
+   "texts_by_network": {
+    "facebook": "Red nebula for date night\nRomantic red and purple light modes 💜\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=facebook&utm_medium=social&utm_campaign=galaxy_val_20270106\n#datenight #galaxyprojector #romanticroom #starprojector #valentinesday",
+    "youtube": "Red nebula for date night\nRomantic red and purple light modes 💜\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=youtube&utm_medium=social&utm_campaign=galaxy_val_20270106\n#datenight #galaxyprojector #romanticroom #starprojector #valentinesday"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Bio link, cupid",
+   "pinterest": {
+    "boardId": "1123859350703296654",
+    "pinTitle": "Red nebula for date night | Galaxy Star Projector",
+    "pinLink": "https://luvinor.store/products/sky-projector-lamp?utm_source=pinterest&utm_medium=social&utm_campaign=galaxy_val_20270106"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/galaxy/val/val05_01-06.mp4"
+  },
+  {
+   "date": "2027-01-09",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/galaxy/val/val06_01-09.mp4",
+   "hook": "Proposed under these stars",
+   "text": "Proposed under these stars\nCalm glow for a night in 🌙\n🌌 Galaxy Projector — link in bio\n#romanticroom #starprojector #galaxyprojector #datenight #valentinesday",
+   "texts_by_network": {
+    "facebook": "Proposed under these stars\nCalm glow for a night in 🌙\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=facebook&utm_medium=social&utm_campaign=galaxy_val_20270109\n#romanticroom #starprojector #galaxyprojector #datenight #valentinesday",
+    "youtube": "Proposed under these stars\nCalm glow for a night in 🌙\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=youtube&utm_medium=social&utm_campaign=galaxy_val_20270109\n#romanticroom #starprojector #galaxyprojector #datenight #valentinesday"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "For your person: bio link",
+   "pinterest": {
+    "boardId": "1123859350703296654",
+    "pinTitle": "Proposed under these stars | Galaxy Star Projector",
+    "pinLink": "https://luvinor.store/products/sky-projector-lamp?utm_source=pinterest&utm_medium=social&utm_campaign=galaxy_val_20270109"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/galaxy/val/val06_01-09.mp4"
+  },
+  {
+   "date": "2027-01-12",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/galaxy/val/val07_01-12.mp4",
+   "hook": "Feb 14 plan: lights off, stars on",
+   "text": "Feb 14 plan: lights off, stars on\nMoving stars and nebula on the ceiling 🌌\n🌌 Galaxy Projector — link in bio\n#datenight #galaxyprojector #fyp #starprojector #valentinesday",
+   "texts_by_network": {
+    "facebook": "Feb 14 plan: lights off, stars on\nMoving stars and nebula on the ceiling 🌌\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=facebook&utm_medium=social&utm_campaign=galaxy_val_20270112\n#datenight #galaxyprojector #fyp #starprojector #valentinesday",
+    "youtube": "Feb 14 plan: lights off, stars on\nMoving stars and nebula on the ceiling 🌌\n👉 https://luvinor.store/products/sky-projector-lamp?utm_source=youtube&utm_medium=social&utm_campaign=galaxy_val_20270112\n#datenight #galaxyprojector #fyp #starprojector #valentinesday"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Romantic room: bio link",
+   "pinterest": {
+    "boardId": "1123859350703296654",
+    "pinTitle": "Feb 14 plan: lights off, stars on | Galaxy Star Projector",
+    "pinLink": "https://luvinor.store/products/sky-projector-lamp?utm_source=pinterest&utm_medium=social&utm_campaign=galaxy_val_20270112"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/galaxy/val/val07_01-12.mp4"
+  }
+ ]
+}

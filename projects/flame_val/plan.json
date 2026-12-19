@@ -1,0 +1,220 @@
+{
+ "brand": "flame",
+ "metricool_brand_id": "7726937",
+ "timezone": "America/Chicago",
+ "period": "2026-12-25..2027-01-12",
+ "media_commit": "7215efa5f45864fd134250e81661605e88b43535",
+ "status": "awaiting_dyrektor_check",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "pinterest",
+  "tiktok",
+  "youtube"
+ ],
+ "story_networks": [
+  "instagram",
+  "facebook"
+ ],
+ "pinterest_board_id": "905927349984171958",
+ "notes": "Valentine-набір (пропозиція, без Christmas): 7 коротких рілсів 7–7.5 с. Кожен ЗАМІНЮЄ вже запланований рілс 14:00 у свою дату (updateScheduledPost: новий медіа+текст, uuid лишається; не видаляти). Дати 25.12, 28.12, 31.12, 03.01, 06.01, 09.01, 12.01.",
+ "posts": [
+  {
+   "date": "2026-12-25",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/flame/val/val01_12-25.mp4",
+   "hook": "Date night at home starts with one drop of oil ❤️",
+   "text": "Date night at home starts with one drop of oil ❤️\nRed, pink or orange flames on one remote 🎛\nLink in bio 🔗\n#valentinesgift #cozyhome #giftforhim #datenight #fireplacediffuser",
+   "texts_by_network": {
+    "facebook": "Date night at home starts with one drop of oil ❤️\nRed, pink or orange flames on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_val_20261225\n#valentinesgift #cozyhome #giftforhim #datenight #fireplacediffuser",
+    "youtube": "Date night at home starts with one drop of oil ❤️\nRed, pink or orange flames on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_val_20261225\n#valentinesgift #cozyhome #giftforhim #datenight #fireplacediffuser"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Date-night link in bio",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Date night at home starts with one drop of oil | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_val_20261225"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/flame/val/val01_12-25.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/flame/val/val02_12-28.mp4",
+   "hook": "Red flames for two 🔥❤️",
+   "text": "Red flames for two 🔥❤️\nAdd your favorite oil for the mood 🌹\nLink in bio 🔗\n#fyp #valentinesgift #fireplacediffuser #romanticnight #valentinesday",
+   "texts_by_network": {
+    "facebook": "Red flames for two 🔥❤️\nAdd your favorite oil for the mood 🌹\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_val_20261228\n#fyp #valentinesgift #fireplacediffuser #romanticnight #valentinesday",
+    "youtube": "Red flames for two 🔥❤️\nAdd your favorite oil for the mood 🌹\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_val_20261228\n#fyp #valentinesgift #fireplacediffuser #romanticnight #valentinesday"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Bio link for Feb 14",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Red flames for two | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_val_20261228"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/flame/val/val02_12-28.mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/flame/val/val03_12-31.mp4",
+   "hook": "Valentine's plan: stay in, flames on 💘",
+   "text": "Valentine's plan: stay in, flames on 💘\nNo heat, no smoke, all glow 💨\nLink in bio 🔗\n#fireplacediffuser #fyp #romanticnight #valentinesgift #valentinesday",
+   "texts_by_network": {
+    "facebook": "Valentine's plan: stay in, flames on 💘\nNo heat, no smoke, all glow 💨\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_val_20261231\n#fireplacediffuser #fyp #romanticnight #valentinesgift #valentinesday",
+    "youtube": "Valentine's plan: stay in, flames on 💘\nNo heat, no smoke, all glow 💨\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_val_20261231\n#fireplacediffuser #fyp #romanticnight #valentinesgift #valentinesday"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Valentine's pick: bio link",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Valentine's plan: stay in, flames on | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_val_20261231"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/flame/val/val03_12-31.mp4"
+  },
+  {
+   "date": "2027-01-03",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/flame/val/val04_01-03.mp4",
+   "hook": "Rose oil, red glow, no reservation needed 🌹",
+   "text": "Rose oil, red glow, no reservation needed 🌹\nRed, pink or orange flames on one remote 🎛\nLink in bio 🔗\n#valentinesday #giftforhim #valentinesgift #romanticnight #datenight",
+   "texts_by_network": {
+    "facebook": "Rose oil, red glow, no reservation needed 🌹\nRed, pink or orange flames on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_val_20270103\n#valentinesday #giftforhim #valentinesgift #romanticnight #datenight",
+    "youtube": "Rose oil, red glow, no reservation needed 🌹\nRed, pink or orange flames on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_val_20270103\n#valentinesday #giftforhim #valentinesgift #romanticnight #datenight"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Link in bio, cupid",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Rose oil, red glow, no reservation needed | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_val_20270103"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/flame/val/val04_01-03.mp4"
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/flame/val/val05_01-06.mp4",
+   "hook": "Unwrap this on Feb 14 💝",
+   "text": "Unwrap this on Feb 14 💝\nAdd your favorite oil for the mood 🌹\nLink in bio 🔗\n#datenight #valentinesday #valentinesgift #giftforhim #fyp",
+   "texts_by_network": {
+    "facebook": "Unwrap this on Feb 14 💝\nAdd your favorite oil for the mood 🌹\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_val_20270106\n#datenight #valentinesday #valentinesgift #giftforhim #fyp",
+    "youtube": "Unwrap this on Feb 14 💝\nAdd your favorite oil for the mood 🌹\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_val_20270106\n#datenight #valentinesday #valentinesgift #giftforhim #fyp"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Bio link, romantic edition",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Unwrap this on Feb 14 | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_val_20270106"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/flame/val/val05_01-06.mp4"
+  },
+  {
+   "date": "2027-01-09",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/flame/val/val06_01-09.mp4",
+   "hook": "Lights off, red flames, our playlist ❤️",
+   "text": "Lights off, red flames, our playlist ❤️\nNo heat, no smoke, all glow 💨\nLink in bio 🔗\n#romanticnight #cozyhome #fireplacediffuser #giftforhim #giftforher",
+   "texts_by_network": {
+    "facebook": "Lights off, red flames, our playlist ❤️\nNo heat, no smoke, all glow 💨\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_val_20270109\n#romanticnight #cozyhome #fireplacediffuser #giftforhim #giftforher",
+    "youtube": "Lights off, red flames, our playlist ❤️\nNo heat, no smoke, all glow 💨\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_val_20270109\n#romanticnight #cozyhome #fireplacediffuser #giftforhim #giftforher"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "For your person: bio link",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Lights off, red flames, our playlist | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_val_20270109"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/flame/val/val06_01-09.mp4"
+  },
+  {
+   "date": "2027-01-12",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "replaces": "рілс 14:00 цього дня",
+   "file": "media/flame/val/val07_01-12.mp4",
+   "hook": "For the one who's always cold 💕",
+   "text": "For the one who's always cold 💕\nRed, pink or orange flames on one remote 🎛\nLink in bio 🔗\n#cozyhome #giftforher #giftforhim #valentinesgift #romanticnight",
+   "texts_by_network": {
+    "facebook": "For the one who's always cold 💕\nRed, pink or orange flames on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_val_20270112\n#cozyhome #giftforher #giftforhim #valentinesgift #romanticnight",
+    "youtube": "For the one who's always cold 💕\nRed, pink or orange flames on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_val_20270112\n#cozyhome #giftforher #giftforhim #valentinesgift #romanticnight"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Love it? Bio link",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "For the one who's always cold | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_val_20270112"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/flame/val/val07_01-12.mp4"
+  }
+ ]
+}
