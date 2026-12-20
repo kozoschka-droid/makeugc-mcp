@@ -2,12 +2,12 @@
 """plan.json для Планувальника (Монтажер 20.12). Аргумент: SHA коміту з медіа."""
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "../.."))
-sys.path.insert(0, HERE); import gen
+sys.path.insert(0, os.path.join(ROOT, "projects/week_0116")); import gen  # CFG брендів (week_0116/gen.py)
 sha = sys.argv[1]
 JOBS = [("steam", "steam", "steam_r1227"), ("flame", "flame", "flame_r1227"), ("cozy", "cozy", "cozy_r1227"),
         ("galaxy", "galaxy", "galaxy_r1227"), ("flame", "flame_redo", "flame_w0109r")]
 for b, kind, folder in JOBS:
-    c = gen.G.CFG[b]; posts = json.load(open(f"{HERE}/draft_{kind}.json")); res = []
+    c = gen.CFG[b]; posts = json.load(open(f"{HERE}/draft_{kind}.json")); res = []
     for p in posts:
         q = {k: v for k, v in p.items() if k not in ("pieces", "frame", "track")}
         q["url"] = f"https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/{sha}/{p['file']}"

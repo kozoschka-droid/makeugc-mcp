@@ -3,7 +3,7 @@
  "metricool_brand_id": "8247119",
  "timezone": "America/Chicago",
  "period": "2026-12-25..2027-01-12",
- "media_commit": "7215efa5f45864fd134250e81661605e88b43535",
+ "media_commit": "7fb057d25ef61ed9b4403a0556872fc11a3082f8",
  "status": "awaiting_dyrektor_check",
  "do_not_schedule_before_approval": true,
  "reel_networks": [
@@ -37,7 +37,7 @@
     "threads"
    ],
    "end_text": "Comment COZY for date night",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val01_12-25.mp4"
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/val/val01_12-25.mp4"
   },
   {
    "date": "2026-12-28",
@@ -58,7 +58,7 @@
     "threads"
    ],
    "end_text": "COZY below, cupid",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val02_12-28.mp4"
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/val/val02_12-28.mp4"
   },
   {
    "date": "2026-12-31",
@@ -79,7 +79,7 @@
     "threads"
    ],
    "end_text": "Valentine's link? COZY",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val03_12-31.mp4"
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/val/val03_12-31.mp4"
   },
   {
    "date": "2027-01-03",
@@ -100,7 +100,7 @@
     "threads"
    ],
    "end_text": "Comment COZY for two",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val04_01-03.mp4"
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/val/val04_01-03.mp4"
   },
   {
    "date": "2027-01-06",
@@ -121,7 +121,7 @@
     "threads"
    ],
    "end_text": "COZY for the love link",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val05_01-06.mp4"
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/val/val05_01-06.mp4"
   },
   {
    "date": "2027-01-09",
@@ -142,7 +142,7 @@
     "threads"
    ],
    "end_text": "Say COZY, I'll send it ❤",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val06_01-09.mp4"
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/val/val06_01-09.mp4"
   },
   {
    "date": "2027-01-12",
@@ -163,7 +163,7 @@
     "threads"
    ],
    "end_text": "Galentine's link: COZY",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7215efa5f45864fd134250e81661605e88b43535/media/cozy/val/val07_01-12.mp4"
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/val/val07_01-12.mp4"
   }
  ]
 }
