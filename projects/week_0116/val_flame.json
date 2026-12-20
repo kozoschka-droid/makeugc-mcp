@@ -81,7 +81,7 @@
   "pieces": [
    {
     "src": "/home/user/makeugc-mcp/assets/flame/raw/f1.mp4",
-    "a": 0.2,
+    "a": 1.0,
     "dur": 2.6,
     "speed": 1.0,
     "flip": false
@@ -95,7 +95,7 @@
    },
    {
     "src": "/home/user/makeugc-mcp/assets/flame/raw/f1.mp4",
-    "a": 0.557,
+    "a": 1.0,
     "dur": 2.4,
     "speed": 1.0,
     "flip": false
@@ -196,7 +196,7 @@
    },
    {
     "src": "/home/user/makeugc-mcp/assets/flame/raw/f1.mp4",
-    "a": 0.867,
+    "a": 1.0,
     "dur": 2.4,
     "speed": 1.0,
     "flip": false
@@ -297,7 +297,7 @@
   "pieces": [
    {
     "src": "/home/user/makeugc-mcp/assets/flame/raw/f1.mp4",
-    "a": 0.2,
+    "a": 1.0,
     "dur": 2.6,
     "speed": 1.0,
     "flip": false
@@ -311,7 +311,7 @@
    },
    {
     "src": "/home/user/makeugc-mcp/assets/flame/raw/f1.mp4",
-    "a": 0.637,
+    "a": 1.0,
     "dur": 2.4,
     "speed": 1.0,
     "flip": false
