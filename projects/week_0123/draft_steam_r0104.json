@@ -1,0 +1,368 @@
+[
+ {
+  "date": "2027-01-04",
+  "hour": "10:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/steam/r0104/r01_01-04_10.mp4",
+  "hook": "Monday. The sink drain can't wait",
+  "text": "Monday. The sink drain can't wait\nHandheld, fits in tight corners ✋\nComment \"STEAM\" for the link 👇\n#cleaninghacks #januaryreset #kitchencleaning #bathroomcleaning #steamcleaning",
+  "texts_by_network": {
+   "facebook": "Monday. The sink drain can't wait\nHandheld, fits in tight corners ✋\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270104\n#cleaninghacks #januaryreset #kitchencleaning #bathroomcleaning #steamcleaning",
+   "youtube": "Monday. The sink drain can't wait\nHandheld, fits in tight corners ✋\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270104\n#cleaninghacks #januaryreset #kitchencleaning #bathroomcleaning #steamcleaning",
+   "threads": "Monday. The sink drain can't wait\nHandheld, fits in tight corners ✋\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270104\n#cleaninghacks #januaryreset #kitchencleaning #bathroomcleaning #steamcleaning"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads",
+   "pinterest",
+   "tiktok",
+   "youtube"
+  ],
+  "end_text": "Drop STEAM, get the link",
+  "track": [
+   "t14_tiktok_654462780.mp3",
+   0.0
+  ],
+  "first_scene": "drain1",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s3.mp4",
+    "a": 3.08,
+    "dur": 3.0,
+    "speed": 0.974,
+    "flip": false,
+    "scene": "drain1"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s2.mp4",
+    "a": 0.08,
+    "dur": 3.0,
+    "speed": 0.988,
+    "flip": false,
+    "scene": "oven"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s3.mp4",
+    "a": 6.163,
+    "dur": 3.0,
+    "speed": 0.933,
+    "flip": false,
+    "scene": "fridge"
+   }
+  ],
+  "replaces_hook": "New week, clean home 🧼",
+  "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+  "pinterest": {
+   "boardId": "272890127360447057",
+   "pinTitle": "Monday. The sink drain can't wait | Handheld Steam Cleaner",
+   "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270104"
+  }
+ },
+ {
+  "date": "2027-01-05",
+  "hour": "10:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/steam/r0104/r02_01-05_10.mp4",
+  "hook": "Look up: the hood above your stove",
+  "text": "Look up: the hood above your stove\nSteam softens it, you just wipe 🧻\nComment \"STEAM\" for the link 👇\n#cleaninghack #grime #cleantok #steamcleaning #steamcleaner",
+  "texts_by_network": {
+   "facebook": "Look up: the hood above your stove\nSteam softens it, you just wipe 🧻\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270105\n#cleaninghack #grime #cleantok #steamcleaning #steamcleaner",
+   "youtube": "Look up: the hood above your stove\nSteam softens it, you just wipe 🧻\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270105\n#cleaninghack #grime #cleantok #steamcleaning #steamcleaner",
+   "threads": "Look up: the hood above your stove\nSteam softens it, you just wipe 🧻\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270105\n#cleaninghack #grime #cleantok #steamcleaning #steamcleaner"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads",
+   "pinterest",
+   "tiktok",
+   "youtube"
+  ],
+  "end_text": "Comment STEAM for this one",
+  "track": [
+   "t11_arabic_original.mp3",
+   0.0
+  ],
+  "first_scene": "hood",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s2.mp4",
+    "a": 9.247,
+    "dur": 3.0,
+    "speed": 0.947,
+    "flip": false,
+    "scene": "hood"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s4.mp4",
+    "a": 5.913,
+    "dur": 3.0,
+    "speed": 0.891,
+    "flip": false,
+    "scene": "faucet2"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s5.mp4",
+    "a": 6.455,
+    "dur": 3.0,
+    "speed": 0.905,
+    "flip": false,
+    "scene": "ovenwipe"
+   }
+  ],
+  "replaces_hook": "Chemical-free cleaning that actually works 🌿",
+  "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+  "pinterest": {
+   "boardId": "272890127360447057",
+   "pinTitle": "Look up: the hood above your stove | Handheld Steam Cleaner",
+   "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270105"
+  }
+ },
+ {
+  "date": "2027-01-06",
+  "hour": "14:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/steam/r0104/r03_01-06_14.mp4",
+  "hook": "Fridge seal check: yours too?",
+  "text": "Fridge seal check: yours too?\nWater only 💧\nComment \"STEAM\" for the link 👇\n#satisfyingclean #cleaningmotivation #januaryreset #kitchencleaning #nochemicals",
+  "texts_by_network": {
+   "facebook": "Fridge seal check: yours too?\nWater only 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270106\n#satisfyingclean #cleaningmotivation #januaryreset #kitchencleaning #nochemicals",
+   "youtube": "Fridge seal check: yours too?\nWater only 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270106\n#satisfyingclean #cleaningmotivation #januaryreset #kitchencleaning #nochemicals",
+   "threads": "Fridge seal check: yours too?\nWater only 💧\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270106\n#satisfyingclean #cleaningmotivation #januaryreset #kitchencleaning #nochemicals"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads",
+   "pinterest",
+   "tiktok",
+   "youtube"
+  ],
+  "end_text": "Link via comment: STEAM",
+  "track": [
+   "t07_tiktok_7318_c.mp3",
+   30.0
+  ],
+  "first_scene": "fridge",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s3.mp4",
+    "a": 6.163,
+    "dur": 3.0,
+    "speed": 0.933,
+    "flip": false,
+    "scene": "fridge"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s3.mp4",
+    "a": 9.122,
+    "dur": 3.0,
+    "speed": 0.947,
+    "flip": false,
+    "scene": "handle1"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s6.mp4",
+    "a": 3.913,
+    "dur": 3.6,
+    "speed": 1.021,
+    "flip": false,
+    "scene": "drain2"
+   }
+  ],
+  "replaces_hook": "Cleaning hack you need to see 🤯",
+  "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+  "pinterest": {
+   "boardId": "272890127360447057",
+   "pinTitle": "Fridge seal check: yours too? | Handheld Steam Cleaner",
+   "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270106"
+  }
+ },
+ {
+  "date": "2027-01-06",
+  "hour": "19:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/steam/r0104/r04_01-06_19.mp4",
+  "hook": "After-dinner stove reset, no scrubbing",
+  "text": "After-dinner stove reset, no scrubbing\nOne tool for kitchen, bath and car 🚗\nComment \"STEAM\" for the link 👇\n#satisfyingclean #cleaninghacks #cleaninghack #steamcleaner #grease",
+  "texts_by_network": {
+   "facebook": "After-dinner stove reset, no scrubbing\nOne tool for kitchen, bath and car 🚗\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270106\n#satisfyingclean #cleaninghacks #cleaninghack #steamcleaner #grease",
+   "youtube": "After-dinner stove reset, no scrubbing\nOne tool for kitchen, bath and car 🚗\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270106\n#satisfyingclean #cleaninghacks #cleaninghack #steamcleaner #grease",
+   "threads": "After-dinner stove reset, no scrubbing\nOne tool for kitchen, bath and car 🚗\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270106\n#satisfyingclean #cleaninghacks #cleaninghack #steamcleaner #grease"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads",
+   "pinterest",
+   "tiktok",
+   "youtube"
+  ],
+  "end_text": "Ask with STEAM below",
+  "track": [
+   "t07_tiktok_7318_c.mp3",
+   0.0
+  ],
+  "first_scene": "cooktop",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s6.mp4",
+    "a": 0.08,
+    "dur": 3.6,
+    "speed": 1.02,
+    "flip": false,
+    "scene": "cooktop"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s3.mp4",
+    "a": 3.08,
+    "dur": 3.0,
+    "speed": 0.974,
+    "flip": false,
+    "scene": "drain1"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s6.mp4",
+    "a": 7.747,
+    "dur": 3.6,
+    "speed": 1.009,
+    "flip": false,
+    "scene": "door"
+   }
+  ],
+  "replaces_hook": "Burners look brand new again 🔥",
+  "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+  "pinterest": {
+   "boardId": "272890127360447057",
+   "pinTitle": "After-dinner stove reset, no scrubbing | Handheld Steam Cleaner",
+   "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270106"
+  }
+ },
+ {
+  "date": "2027-01-08",
+  "hour": "10:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/steam/r0104/r05_01-08_10.mp4",
+  "hook": "Guests tonight? Do the grout line first",
+  "text": "Guests tonight? Do the grout line first\nPlain tap water, heated to steam 💨\nComment \"STEAM\" for the link 👇\n#beforeandafter #cleaningtips #cleaninghacks #deepclean #grime",
+  "texts_by_network": {
+   "facebook": "Guests tonight? Do the grout line first\nPlain tap water, heated to steam 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270108\n#beforeandafter #cleaningtips #cleaninghacks #deepclean #grime",
+   "youtube": "Guests tonight? Do the grout line first\nPlain tap water, heated to steam 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270108\n#beforeandafter #cleaningtips #cleaninghacks #deepclean #grime",
+   "threads": "Guests tonight? Do the grout line first\nPlain tap water, heated to steam 💨\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270108\n#beforeandafter #cleaningtips #cleaninghacks #deepclean #grime"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads",
+   "pinterest",
+   "tiktok",
+   "youtube"
+  ],
+  "end_text": "One word for the link: STEAM",
+  "track": [
+   "t13_tiktok_1293762064.mp3",
+   2.0
+  ],
+  "first_scene": "grout",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s2.mp4",
+    "a": 6.205,
+    "dur": 3.0,
+    "speed": 0.961,
+    "flip": false,
+    "scene": "grout"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s2.mp4",
+    "a": 9.247,
+    "dur": 3.0,
+    "speed": 0.947,
+    "flip": false,
+    "scene": "hood"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s1.mp4",
+    "a": 3.163,
+    "dur": 3.0,
+    "speed": 0.947,
+    "flip": false,
+    "scene": "shower"
+   }
+  ],
+  "replaces_hook": "My favorite cleaning tool, hands down 🫶",
+  "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+  "pinterest": {
+   "boardId": "272890127360447057",
+   "pinTitle": "Guests tonight? Do the grout line first | Handheld Steam Cleaner",
+   "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270108"
+  }
+ },
+ {
+  "date": "2027-01-08",
+  "hour": "19:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/steam/r0104/r06_01-08_19.mp4",
+  "hook": "The weekend starts with this oven door",
+  "text": "The weekend starts with this oven door\nNo chemicals in the kitchen 🌿\nComment \"STEAM\" for the link 👇\n#oddlysatisfying #steamcleaning #cleanwithme #homereset #nochemicals",
+  "texts_by_network": {
+   "facebook": "The weekend starts with this oven door\nNo chemicals in the kitchen 🌿\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=facebook&utm_medium=social&utm_campaign=steam_20270108\n#oddlysatisfying #steamcleaning #cleanwithme #homereset #nochemicals",
+   "youtube": "The weekend starts with this oven door\nNo chemicals in the kitchen 🌿\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=youtube&utm_medium=social&utm_campaign=steam_20270108\n#oddlysatisfying #steamcleaning #cleanwithme #homereset #nochemicals",
+   "threads": "The weekend starts with this oven door\nNo chemicals in the kitchen 🌿\n👉 https://luvinor.store/products/handheld-steam-cleaner?utm_source=threads&utm_medium=social&utm_campaign=steam_20270108\n#oddlysatisfying #steamcleaning #cleanwithme #homereset #nochemicals"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads",
+   "pinterest",
+   "tiktok",
+   "youtube"
+  ],
+  "end_text": "STEAM in comments for it",
+  "track": [
+   "t09_tiktok_7318_e.mp3",
+   0.0
+  ],
+  "first_scene": "oven2",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s5.mp4",
+    "a": 3.163,
+    "dur": 3.132,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "oven2"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s3.mp4",
+    "a": 0.08,
+    "dur": 3.0,
+    "speed": 0.947,
+    "flip": false,
+    "scene": "micro"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/steam/raw/s2.mp4",
+    "a": 9.247,
+    "dur": 3.0,
+    "speed": 0.947,
+    "flip": false,
+    "scene": "hood"
+   }
+  ],
+  "replaces_hook": "This is so satisfying to watch 😍",
+  "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+  "pinterest": {
+   "boardId": "272890127360447057",
+   "pinTitle": "The weekend starts with this oven door | Handheld Steam Cleaner",
+   "pinLink": "https://luvinor.store/products/handheld-steam-cleaner?utm_source=pinterest&utm_medium=social&utm_campaign=steam_20270108"
+  }
+ }
+]

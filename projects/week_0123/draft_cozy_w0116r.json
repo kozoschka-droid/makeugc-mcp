@@ -1,0 +1,280 @@
+[
+ {
+  "date": "2027-01-16",
+  "hour": "19:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/cozy/w0116r/r03_01-16_19.mp4",
+  "hook": "Saturday night, flames on low",
+  "text": "Saturday night, flames on low\nFlame-effect mist, no real fire 🔥\nComment COZY for the link\n#cozynight #fireplace #fyp #relaxing #cozyseason",
+  "texts_by_network": {
+   "facebook": "Saturday night, flames on low\nFlame-effect mist, no real fire 🔥\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270116\n#cozynight #fireplace #fyp #relaxing #cozyseason",
+   "threads": "Saturday night, flames on low\nFlame-effect mist, no real fire 🔥\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270116\n#cozynight #fireplace #fyp #relaxing #cozyseason"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads"
+  ],
+  "end_text": "Remote, pick a color",
+  "track": [
+   "t13_tiktok_1293762064.mp3",
+   0.0
+  ],
+  "first_scene": "D2",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v4.mp4",
+    "a": 14.86,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "D2"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v9.mp4",
+    "a": 2.35,
+    "dur": 2.412,
+    "speed": 0.85,
+    "flip": false,
+    "scene": "U2"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v8.mp4",
+    "a": 30.811,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "C3"
+   }
+  ],
+  "old_hook": "Monday night, flames on low",
+  "replaces": "запис 2027-01-16 19:00 у projects/cozy_w0116/plan.json (ще не заплановано)"
+ },
+ {
+  "date": "2027-01-18",
+  "hour": "19:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/cozy/w0116r/r09_01-18_19.mp4",
+  "hook": "Blue flames for a quiet night",
+  "text": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\nComment COZY for the link\n#studioapartment #winternight #relaxing #winteraesthetic #selfcare",
+  "texts_by_network": {
+   "facebook": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270118\n#studioapartment #winternight #relaxing #winteraesthetic #selfcare",
+   "threads": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270118\n#studioapartment #winternight #relaxing #winteraesthetic #selfcare"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads"
+  ],
+  "end_text": "Mist + LED glow",
+  "track": [
+   "t06_tiktok_7318_b.mp3",
+   2.25
+  ],
+  "first_scene": "BQ",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v6.mp4",
+    "a": 8.1,
+    "dur": 2.0,
+    "speed": 0.85,
+    "flip": false,
+    "scene": "BQ"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v8.mp4",
+    "a": 0.06,
+    "dur": 1.976,
+    "speed": 0.85,
+    "flip": false,
+    "scene": "U1"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v9.mp4",
+    "a": 13.359,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "D4"
+   }
+  ],
+  "old_hook": "Blue flames for a quiet night",
+  "replaces": "запис 2027-01-18 19:00 у projects/cozy_w0116/plan.json (ще не заплановано)"
+ },
+ {
+  "date": "2027-01-19",
+  "hour": "10:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/cozy/w0116r/r10_01-19_10.mp4",
+  "hook": "Reading night, flames going",
+  "text": "Reading night, flames going\nA few drops of oil for scent 🌿\nComment COZY for the link\n#winteraesthetic #studioapartment #relaxing #cozyseason #apartmentdecor",
+  "texts_by_network": {
+   "facebook": "Reading night, flames going\nA few drops of oil for scent 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270119\n#winteraesthetic #studioapartment #relaxing #cozyseason #apartmentdecor",
+   "threads": "Reading night, flames going\nA few drops of oil for scent 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270119\n#winteraesthetic #studioapartment #relaxing #cozyseason #apartmentdecor"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads"
+  ],
+  "end_text": "Fits any shelf",
+  "track": [
+   "t13_tiktok_1293762064.mp3",
+   0.0
+  ],
+  "first_scene": "P1",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v12.mp4",
+    "a": 5.6,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "P1"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v2.mp4",
+    "a": 3.331,
+    "dur": 2.6,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "O1"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v6.mp4",
+    "a": 10.6,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "C2"
+   }
+  ],
+  "old_hook": "My cat sits in front of it every night",
+  "replaces": "запис 2027-01-19 10:00 у projects/cozy_w0116/plan.json (ще не заплановано)"
+ },
+ {
+  "date": "2027-01-20",
+  "hour": "10:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/cozy/w0116r/r13_01-20_10.mp4",
+  "hook": "Red flames, slow playlist",
+  "text": "Red flames, slow playlist\nJust water: no logs, no smoke 💧\nComment COZY for the link\n#bedroomdecor #apartmentdecor #cozyseason #winteraesthetic #relaxing",
+  "texts_by_network": {
+   "facebook": "Red flames, slow playlist\nJust water: no logs, no smoke 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270120\n#bedroomdecor #apartmentdecor #cozyseason #winteraesthetic #relaxing",
+   "threads": "Red flames, slow playlist\nJust water: no logs, no smoke 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270120\n#bedroomdecor #apartmentdecor #cozyseason #winteraesthetic #relaxing"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads"
+  ],
+  "end_text": "Quiet, soft, warm light",
+  "track": [
+   "t09_tiktok_7318_e.mp3",
+   9.0
+  ],
+  "first_scene": "D4",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v9.mp4",
+    "a": 13.2,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "D4"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v8.mp4",
+    "a": 1.86,
+    "dur": 2.447,
+    "speed": 0.85,
+    "flip": false,
+    "scene": "U3"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v12.mp4",
+    "a": 9.649,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "P2"
+   }
+  ],
+  "old_hook": "Red flames, slow playlist",
+  "replaces": "запис 2027-01-20 10:00 у projects/cozy_w0116/plan.json (ще не заплановано)"
+ },
+ {
+  "date": "2027-01-21",
+  "hour": "19:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/cozy/w0116r/r18_01-21_19.mp4",
+  "hook": "Green flames? Why not",
+  "text": "Green flames? Why not\nFits a nightstand or shelf 🌙\nComment COZY for the link\n#fyp #winternight #bedroomdecor #selfcare #apartmentdecor",
+  "texts_by_network": {
+   "facebook": "Green flames? Why not\nFits a nightstand or shelf 🌙\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270121\n#fyp #winternight #bedroomdecor #selfcare #apartmentdecor",
+   "threads": "Green flames? Why not\nFits a nightstand or shelf 🌙\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270121\n#fyp #winternight #bedroomdecor #selfcare #apartmentdecor"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "threads"
+  ],
+  "end_text": "No logs, no ash",
+  "track": [
+   "t05_tiktok_7318_a.mp3",
+   0.0
+  ],
+  "first_scene": "GR",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v8.mp4",
+    "a": 29.9,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "GR"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v10.mp4",
+    "a": 0.5,
+    "dur": 2.6,
+    "speed": 0.9,
+    "flip": false,
+    "scene": "U4"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v7.mp4",
+    "a": 4.908,
+    "dur": 3.0,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "D3"
+   }
+  ],
+  "old_hook": "Green flames? Why not",
+  "replaces": "запис 2027-01-21 19:00 у projects/cozy_w0116/plan.json (ще не заплановано)"
+ },
+ {
+  "date": "2027-01-19",
+  "hour": "09:00",
+  "type": "story",
+  "media_kind": "image",
+  "file": "media/cozy/w0116r/p_01-19_0900.jpg",
+  "text": "",
+  "sticker": "Which oil would you pick?",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "frame": {
+   "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/fireplace/raw/v2.mp4",
+   "t": 5.0
+  },
+  "replaces": "історію 2027-01-19 09:00 у projects/cozy_w0116/plan.json"
+ }
+]

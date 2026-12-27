@@ -63,20 +63,24 @@
    "hour": "19:00",
    "type": "reel",
    "media_kind": "video",
-   "file": "media/cozy/w0116/reels/r03_01-16_19.mp4",
-   "hook": "Monday night, flames on low",
-   "text": "Monday night, flames on low\nA few drops of oil for scent 🌿\nComment COZY and I'll send you the link 👇\n#hygge #cozyseason #cozyhome #relaxing #studioapartment",
+   "file": "media/cozy/w0116r/r03_01-16_19.mp4",
+   "hook": "Saturday night, flames on low",
+   "text": "Saturday night, flames on low\nFlame-effect mist, no real fire 🔥\nComment COZY for the link\n#cozynight #fireplace #fyp #relaxing #cozyseason",
    "texts_by_network": {
-    "facebook": "Monday night, flames on low\nA few drops of oil for scent 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270116\n#hygge #cozyseason #cozyhome #relaxing #studioapartment",
-    "threads": "Monday night, flames on low\nA few drops of oil for scent 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270116\n#hygge #cozyseason #cozyhome #relaxing #studioapartment"
+    "facebook": "Saturday night, flames on low\nFlame-effect mist, no real fire 🔥\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270116\n#cozynight #fireplace #fyp #relaxing #cozyseason",
+    "threads": "Saturday night, flames on low\nFlame-effect mist, no real fire 🔥\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270116\n#cozynight #fireplace #fyp #relaxing #cozyseason"
    },
    "networks": [
     "facebook",
     "instagram",
     "threads"
    ],
-   "end_text": "Want the link? COZY",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/w0116/reels/r03_01-16_19.mp4"
+   "end_text": "Remote, pick a color",
+   "first_scene": "D2",
+   "old_hook": "Monday night, flames on low",
+   "replaces": "запис 2027-01-16 19:00 у projects/cozy_w0116/plan.json (ще не заплановано)",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/cozy/w0116r/r03_01-16_19.mp4",
+   "revised": "27.12: перероблено з redoItems (хук = кадр)"
   },
   {
    "date": "2027-01-16",
@@ -267,20 +271,24 @@
    "hour": "19:00",
    "type": "reel",
    "media_kind": "video",
-   "file": "media/cozy/w0116/reels/r09_01-18_19.mp4",
+   "file": "media/cozy/w0116r/r09_01-18_19.mp4",
    "hook": "Blue flames for a quiet night",
-   "text": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\nComment COZY and I'll send you the link 👇\n#cozyseason #fyp #bedroomdecor #apartmentdecor #selfcare",
+   "text": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\nComment COZY for the link\n#studioapartment #winternight #relaxing #winteraesthetic #selfcare",
    "texts_by_network": {
-    "facebook": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270118\n#cozyseason #fyp #bedroomdecor #apartmentdecor #selfcare",
-    "threads": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270118\n#cozyseason #fyp #bedroomdecor #apartmentdecor #selfcare"
+    "facebook": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270118\n#studioapartment #winternight #relaxing #winteraesthetic #selfcare",
+    "threads": "Blue flames for a quiet night\nChange flame colors with the remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270118\n#studioapartment #winternight #relaxing #winteraesthetic #selfcare"
    },
    "networks": [
     "facebook",
     "instagram",
     "threads"
    ],
-   "end_text": "Ask with COZY below",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/w0116/reels/r09_01-18_19.mp4"
+   "end_text": "Mist + LED glow",
+   "first_scene": "BQ",
+   "old_hook": "Blue flames for a quiet night",
+   "replaces": "запис 2027-01-18 19:00 у projects/cozy_w0116/plan.json (ще не заплановано)",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/cozy/w0116r/r09_01-18_19.mp4",
+   "revised": "27.12: перероблено з redoItems (хук = кадр)"
   },
   {
    "date": "2027-01-18",
@@ -329,20 +337,24 @@
    "hour": "10:00",
    "type": "reel",
    "media_kind": "video",
-   "file": "media/cozy/w0116/reels/r10_01-19_10.mp4",
-   "hook": "My cat sits in front of it every night",
-   "text": "My cat sits in front of it every night\nA few drops of oil for scent 🌿\nComment COZY and I'll send you the link 👇\n#studioapartment #cozy #cozyseason #apartmentdecor #winternight",
+   "file": "media/cozy/w0116r/r10_01-19_10.mp4",
+   "hook": "Reading night, flames going",
+   "text": "Reading night, flames going\nA few drops of oil for scent 🌿\nComment COZY for the link\n#winteraesthetic #studioapartment #relaxing #cozyseason #apartmentdecor",
    "texts_by_network": {
-    "facebook": "My cat sits in front of it every night\nA few drops of oil for scent 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270119\n#studioapartment #cozy #cozyseason #apartmentdecor #winternight",
-    "threads": "My cat sits in front of it every night\nA few drops of oil for scent 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270119\n#studioapartment #cozy #cozyseason #apartmentdecor #winternight"
+    "facebook": "Reading night, flames going\nA few drops of oil for scent 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270119\n#winteraesthetic #studioapartment #relaxing #cozyseason #apartmentdecor",
+    "threads": "Reading night, flames going\nA few drops of oil for scent 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270119\n#winteraesthetic #studioapartment #relaxing #cozyseason #apartmentdecor"
    },
    "networks": [
     "facebook",
     "instagram",
     "threads"
    ],
-   "end_text": "Say COZY for the link",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/w0116/reels/r10_01-19_10.mp4"
+   "end_text": "Fits any shelf",
+   "first_scene": "P1",
+   "old_hook": "My cat sits in front of it every night",
+   "replaces": "запис 2027-01-19 10:00 у projects/cozy_w0116/plan.json (ще не заплановано)",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/cozy/w0116r/r10_01-19_10.mp4",
+   "revised": "27.12: перероблено з redoItems (хук = кадр)"
   },
   {
    "date": "2027-01-19",
@@ -389,14 +401,16 @@
    "hour": "09:00",
    "type": "story",
    "media_kind": "image",
-   "file": "media/cozy/w0116/stories/p_01-19_0900.jpg",
+   "file": "media/cozy/w0116r/p_01-19_0900.jpg",
    "text": "",
-   "sticker": "Does your cat do this?",
+   "sticker": "Which oil would you pick?",
    "networks": [
     "instagram",
     "facebook"
    ],
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/w0116/stories/p_01-19_0900.jpg"
+   "replaces": "історію 2027-01-19 09:00 у projects/cozy_w0116/plan.json",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/cozy/w0116r/p_01-19_0900.jpg",
+   "revised": "27.12: перероблено з redoItems (хук = кадр)"
   },
   {
    "date": "2027-01-19",
@@ -431,20 +445,24 @@
    "hour": "10:00",
    "type": "reel",
    "media_kind": "video",
-   "file": "media/cozy/w0116/reels/r13_01-20_10.mp4",
+   "file": "media/cozy/w0116r/r13_01-20_10.mp4",
    "hook": "Red flames, slow playlist",
-   "text": "Red flames, slow playlist\nSoft glow for winding down ✨\nComment COZY and I'll send you the link 👇\n#hygge #homedecor #bedroomdecor #winteraesthetic #cozynight",
+   "text": "Red flames, slow playlist\nJust water: no logs, no smoke 💧\nComment COZY for the link\n#bedroomdecor #apartmentdecor #cozyseason #winteraesthetic #relaxing",
    "texts_by_network": {
-    "facebook": "Red flames, slow playlist\nSoft glow for winding down ✨\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270120\n#hygge #homedecor #bedroomdecor #winteraesthetic #cozynight",
-    "threads": "Red flames, slow playlist\nSoft glow for winding down ✨\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270120\n#hygge #homedecor #bedroomdecor #winteraesthetic #cozynight"
+    "facebook": "Red flames, slow playlist\nJust water: no logs, no smoke 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270120\n#bedroomdecor #apartmentdecor #cozyseason #winteraesthetic #relaxing",
+    "threads": "Red flames, slow playlist\nJust water: no logs, no smoke 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270120\n#bedroomdecor #apartmentdecor #cozyseason #winteraesthetic #relaxing"
    },
    "networks": [
     "facebook",
     "instagram",
     "threads"
    ],
-   "end_text": "Comment COZY, I'll DM it",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/w0116/reels/r13_01-20_10.mp4"
+   "end_text": "Quiet, soft, warm light",
+   "first_scene": "D4",
+   "old_hook": "Red flames, slow playlist",
+   "replaces": "запис 2027-01-20 10:00 у projects/cozy_w0116/plan.json (ще не заплановано)",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/cozy/w0116r/r13_01-20_10.mp4",
+   "revised": "27.12: перероблено з redoItems (хук = кадр)"
   },
   {
    "date": "2027-01-20",
@@ -573,20 +591,24 @@
    "hour": "19:00",
    "type": "reel",
    "media_kind": "video",
-   "file": "media/cozy/w0116/reels/r18_01-21_19.mp4",
+   "file": "media/cozy/w0116r/r18_01-21_19.mp4",
    "hook": "Green flames? Why not",
-   "text": "Green flames? Why not\nJust water: no logs, no smoke 💧\nComment COZY and I'll send you the link 👇\n#cozyhome #cozynight #cozy #relaxing #fyp",
+   "text": "Green flames? Why not\nFits a nightstand or shelf 🌙\nComment COZY for the link\n#fyp #winternight #bedroomdecor #selfcare #apartmentdecor",
    "texts_by_network": {
-    "facebook": "Green flames? Why not\nJust water: no logs, no smoke 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270121\n#cozyhome #cozynight #cozy #relaxing #fyp",
-    "threads": "Green flames? Why not\nJust water: no logs, no smoke 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270121\n#cozyhome #cozynight #cozy #relaxing #fyp"
+    "facebook": "Green flames? Why not\nFits a nightstand or shelf 🌙\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=cozy_20270121\n#fyp #winternight #bedroomdecor #selfcare #apartmentdecor",
+    "threads": "Green flames? Why not\nFits a nightstand or shelf 🌙\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=threads&utm_medium=social&utm_campaign=cozy_20270121\n#fyp #winternight #bedroomdecor #selfcare #apartmentdecor"
    },
    "networks": [
     "facebook",
     "instagram",
     "threads"
    ],
-   "end_text": "Link for a COZY comment",
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/cozy/w0116/reels/r18_01-21_19.mp4"
+   "end_text": "No logs, no ash",
+   "first_scene": "GR",
+   "old_hook": "Green flames? Why not",
+   "replaces": "запис 2027-01-21 19:00 у projects/cozy_w0116/plan.json (ще не заплановано)",
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/cozy/w0116r/r18_01-21_19.mp4",
+   "revised": "27.12: перероблено з redoItems (хук = кадр)"
   },
   {
    "date": "2027-01-21",

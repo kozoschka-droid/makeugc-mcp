@@ -1,0 +1,204 @@
+{
+ "brand": "flame",
+ "metricool_brand_id": "7726937",
+ "timezone": "America/Chicago",
+ "period": "2027-01-04..2027-01-08",
+ "media_commit": "55a21fe251a104207fe828590355479e029d3d77",
+ "status": "awaiting_dyrektor_check",
+ "do_not_schedule_before_approval": true,
+ "reel_networks": [
+  "facebook",
+  "instagram",
+  "pinterest",
+  "tiktok",
+  "youtube"
+ ],
+ "story_networks": [
+  "instagram",
+  "facebook"
+ ],
+ "pinterest_board_id": "905927349984171958",
+ "notes": "Монтажер 27.12: ЗАМІНА слабких рілсів 04–08.01 (replaces_hook = запланований рілс). Правило — planuvalnyk.md §7.",
+ "posts": [
+  {
+   "date": "2027-01-04",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/r0104/r01_01-04_10.mp4",
+   "hook": "Real flames? No. Water and light 💧",
+   "text": "Real flames? No. Water and light 💧\nFits a nightstand, desk or shelf 🌙\nLink in bio 🔗\n#hygge #aromatherapy #fireplacediffuser #cozyvibes #cozyseason",
+   "texts_by_network": {
+    "facebook": "Real flames? No. Water and light 💧\nFits a nightstand, desk or shelf 🌙\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270104\n#hygge #aromatherapy #fireplacediffuser #cozyvibes #cozyseason",
+    "youtube": "Real flames? No. Water and light 💧\nFits a nightstand, desk or shelf 🌙\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270104\n#hygge #aromatherapy #fireplacediffuser #cozyvibes #cozyseason"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Find it in my bio",
+   "first_scene": "W2",
+   "replaces_hook": "First time turning it on, I'm nervous 😅",
+   "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Real flames? No. Water and light | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_20270104"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/flame/r0104/r01_01-04_10.mp4"
+  },
+  {
+   "date": "2027-01-04",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/r0104/r02_01-04_14.mp4",
+   "hook": "That's mist, lit from below 🔥",
+   "text": "That's mist, lit from below 🔥\nWater in, button on 💧\nLink in bio 🔗\n#aromatherapy #snowday #relax #fyp #cozyseason",
+   "texts_by_network": {
+    "facebook": "That's mist, lit from below 🔥\nWater in, button on 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270104\n#aromatherapy #snowday #relax #fyp #cozyseason",
+    "youtube": "That's mist, lit from below 🔥\nWater in, button on 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270104\n#aromatherapy #snowday #relax #fyp #cozyseason"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Bio has the link",
+   "first_scene": "LIT",
+   "replaces_hook": "The last step is my favourite 🔥",
+   "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "That's mist, lit from below | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_20270104"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/flame/r0104/r02_01-04_14.mp4"
+  },
+  {
+   "date": "2027-01-05",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/r0104/r03_01-05_19.mp4",
+   "hook": "Fresh out of the box: film off first",
+   "text": "Fresh out of the box: film off first\nDiffuser and humidifier in one 💧\nLink in bio 🔗\n#cozyvibes #hygge #cozyhome #bedroomdecor #fireplacediffuser",
+   "texts_by_network": {
+    "facebook": "Fresh out of the box: film off first\nDiffuser and humidifier in one 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270105\n#cozyvibes #hygge #cozyhome #bedroomdecor #fireplacediffuser",
+    "youtube": "Fresh out of the box: film off first\nDiffuser and humidifier in one 💧\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270105\n#cozyvibes #hygge #cozyhome #bedroomdecor #fireplacediffuser"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Tap my bio link",
+   "first_scene": "FILM",
+   "replaces_hook": "Unboxing the thing everyone asks about 👀",
+   "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Fresh out of the box: film off first | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_20270105"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/flame/r0104/r03_01-05_19.mp4"
+  },
+  {
+   "date": "2027-01-06",
+   "hour": "10:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/r0104/r04_01-06_10.mp4",
+   "hook": "Set up before the kettle boils ☕",
+   "text": "Set up before the kettle boils ☕\nNo wood, no smoke, no ash 🔥\nLink in bio 🔗\n#cozyvibes #fireplacediffuser #aromatherapy #cozyhome #hygge",
+   "texts_by_network": {
+    "facebook": "Set up before the kettle boils ☕\nNo wood, no smoke, no ash 🔥\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270106\n#cozyvibes #fireplacediffuser #aromatherapy #cozyhome #hygge",
+    "youtube": "Set up before the kettle boils ☕\nNo wood, no smoke, no ash 🔥\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270106\n#cozyvibes #fireplacediffuser #aromatherapy #cozyhome #hygge"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Grab yours: link in bio",
+   "first_scene": "W",
+   "replaces_hook": "Pour, press, relax 🥹",
+   "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Set up before the kettle boils | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_20270106"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/flame/r0104/r04_01-06_10.mp4"
+  },
+  {
+   "date": "2027-01-07",
+   "hour": "14:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/r0104/r05_01-07_14.mp4",
+   "hook": "Press once and the logs glow 🎛",
+   "text": "Press once and the logs glow 🎛\n7 flame colors on one remote 🎛\nLink in bio 🔗\n#fireplacediffuser #cozyhome #roomdecor #aromatherapy #fyp",
+   "texts_by_network": {
+    "facebook": "Press once and the logs glow 🎛\n7 flame colors on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270107\n#fireplacediffuser #cozyhome #roomdecor #aromatherapy #fyp",
+    "youtube": "Press once and the logs glow 🎛\n7 flame colors on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270107\n#fireplacediffuser #cozyhome #roomdecor #aromatherapy #fyp"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "Link up in my bio",
+   "first_scene": "REM",
+   "replaces_hook": "New fireplace, who dis 🥹",
+   "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Press once and the logs glow | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_20270107"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/flame/r0104/r05_01-07_14.mp4"
+  },
+  {
+   "date": "2027-01-08",
+   "hour": "19:00",
+   "type": "reel",
+   "media_kind": "video",
+   "file": "media/flame/r0104/r06_01-08_19.mp4",
+   "hook": "Not fire, not a screen. It's mist 💨",
+   "text": "Not fire, not a screen. It's mist 💨\n7 flame colors on one remote 🎛\nLink in bio 🔗\n#cozyhome #bedroomdecor #hygge #fyp #cozyseason",
+   "texts_by_network": {
+    "facebook": "Not fire, not a screen. It's mist 💨\n7 flame colors on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270108\n#cozyhome #bedroomdecor #hygge #fyp #cozyseason",
+    "youtube": "Not fire, not a screen. It's mist 💨\n7 flame colors on one remote 🎛\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270108\n#cozyhome #bedroomdecor #hygge #fyp #cozyseason"
+   },
+   "networks": [
+    "facebook",
+    "instagram",
+    "pinterest",
+    "tiktok",
+    "youtube"
+   ],
+   "end_text": "See bio for the link",
+   "first_scene": "T2",
+   "replaces_hook": "Don't scroll before the flame 🔥",
+   "replace_rule": "planuvalnyk.md §7: прибрати з існуючого поста слабку мережу, новий рілс на той самий час",
+   "pinterest": {
+    "boardId": "905927349984171958",
+    "pinTitle": "Not fire, not a screen. It's mist | Flame Fireplace Diffuser",
+    "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_20270108"
+   },
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/flame/r0104/r06_01-08_19.mp4"
+  }
+ ]
+}

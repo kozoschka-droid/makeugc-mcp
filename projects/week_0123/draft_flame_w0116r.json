@@ -1,0 +1,62 @@
+[
+ {
+  "date": "2027-01-21",
+  "hour": "14:00",
+  "type": "reel",
+  "media_kind": "video",
+  "file": "media/flame/w0116r/r17_01-21_14.mp4",
+  "hook": "Sandalwood drop, orange flames 🧡",
+  "text": "Sandalwood drop, orange flames 🧡\nAdd a drop of any essential oil 🌿\nLink in bio 🔗\n#cozyvibes #fireplacediffuser #snowday #humidifier #fireplace",
+  "texts_by_network": {
+   "facebook": "Sandalwood drop, orange flames 🧡\nAdd a drop of any essential oil 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270121\n#cozyvibes #fireplacediffuser #snowday #humidifier #fireplace",
+   "youtube": "Sandalwood drop, orange flames 🧡\nAdd a drop of any essential oil 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270121\n#cozyvibes #fireplacediffuser #snowday #humidifier #fireplace"
+  },
+  "networks": [
+   "facebook",
+   "instagram",
+   "pinterest",
+   "tiktok",
+   "youtube"
+  ],
+  "end_text": "Bio link, top of page",
+  "track": [
+   "t10_anastasia_original.mp3",
+   0.0
+  ],
+  "first_scene": "O",
+  "pieces": [
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/flame/raw/f7.mp4",
+    "a": 7.6,
+    "dur": 2.941,
+    "speed": 0.85,
+    "flip": false,
+    "scene": "O"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/flame/raw/f1.mp4",
+    "a": 6.871,
+    "dur": 2.6,
+    "speed": 1.0,
+    "flip": false,
+    "scene": "T3"
+   },
+   {
+    "src": "/tmp/claude-0/-home-user-makeugc-mcp/e7efdb44-b248-5b3f-90ba-86f3d4f0b585/scratchpad/lite/assets/flame/raw/f7.mp4",
+    "a": 12.2,
+    "dur": 3.0,
+    "speed": 0.927,
+    "flip": false,
+    "scene": "LIT",
+    "crop": "460:818:60:300"
+   }
+  ],
+  "old_hook": "Sandalwood and blue flames tonight 💙",
+  "replaces": "запис 2027-01-21 14:00 у projects/flame_w0116/plan.json (ще не заплановано)",
+  "pinterest": {
+   "boardId": "905927349984171958",
+   "pinTitle": "Sandalwood drop, orange flames | Flame Fireplace Diffuser",
+   "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_20270121"
+  }
+ }
+]

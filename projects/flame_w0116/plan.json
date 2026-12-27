@@ -937,12 +937,12 @@
    "hour": "14:00",
    "type": "reel",
    "media_kind": "video",
-   "file": "media/flame/w0116/reels/r17_01-21_14.mp4",
-   "hook": "Sandalwood and blue flames tonight 💙",
-   "text": "Sandalwood and blue flames tonight 💙\nDrop in any essential oil 🌿\nLink in bio 🔗\n#winternight #humidifier #winterdecor #bedroomdecor #roomdecor",
+   "file": "media/flame/w0116r/r17_01-21_14.mp4",
+   "hook": "Sandalwood drop, orange flames 🧡",
+   "text": "Sandalwood drop, orange flames 🧡\nAdd a drop of any essential oil 🌿\nLink in bio 🔗\n#cozyvibes #fireplacediffuser #snowday #humidifier #fireplace",
    "texts_by_network": {
-    "facebook": "Sandalwood and blue flames tonight 💙\nDrop in any essential oil 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270121\n#winternight #humidifier #winterdecor #bedroomdecor #roomdecor",
-    "youtube": "Sandalwood and blue flames tonight 💙\nDrop in any essential oil 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270121\n#winternight #humidifier #winterdecor #bedroomdecor #roomdecor"
+    "facebook": "Sandalwood drop, orange flames 🧡\nAdd a drop of any essential oil 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=facebook&utm_medium=social&utm_campaign=flame_20270121\n#cozyvibes #fireplacediffuser #snowday #humidifier #fireplace",
+    "youtube": "Sandalwood drop, orange flames 🧡\nAdd a drop of any essential oil 🌿\n👉 https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=youtube&utm_medium=social&utm_campaign=flame_20270121\n#cozyvibes #fireplacediffuser #snowday #humidifier #fireplace"
    },
    "networks": [
     "facebook",
@@ -951,13 +951,17 @@
     "tiktok",
     "youtube"
    ],
-   "end_text": "Shop via bio link",
+   "end_text": "Bio link, top of page",
+   "first_scene": "O",
+   "old_hook": "Sandalwood and blue flames tonight 💙",
+   "replaces": "запис 2027-01-21 14:00 у projects/flame_w0116/plan.json (ще не заплановано)",
    "pinterest": {
     "boardId": "905927349984171958",
-    "pinTitle": "Sandalwood and blue flames tonight | Flame Fireplace Diffuser",
+    "pinTitle": "Sandalwood drop, orange flames | Flame Fireplace Diffuser",
     "pinLink": "https://luvinor.store/products/new-flame-aromatherapy-machine-colorful-essential-oil-diffuser-home-large-fog-volume-flame-humidifier-3d-flame-fireplace-machine?utm_source=pinterest&utm_medium=social&utm_campaign=flame_20270121"
    },
-   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/7fb057d25ef61ed9b4403a0556872fc11a3082f8/media/flame/w0116/reels/r17_01-21_14.mp4"
+   "url": "https://raw.githubusercontent.com/kozoschka-droid/makeugc-mcp/55a21fe251a104207fe828590355479e029d3d77/media/flame/w0116r/r17_01-21_14.mp4",
+   "revised": "27.12: перероблено з redoItems (хук = кадр)"
   },
   {
    "date": "2027-01-21",
